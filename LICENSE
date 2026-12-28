@@ -1,0 +1,15 @@
+This module contains a machine translation of CRuby 4.1.0 from the WASI
+reactor built by https://github.com/syumai/ruby-wasm with Wasmify and wasm2go.
+
+Copyright (C) 1993-2013 Yukihiro Matsumoto. All rights reserved.
+Original translation support and packaging copyright (c) 2026 syumai.
+
+CRuby is available under either the Ruby License (LICENSE-RUBY) or the
+2-clause BSD license (LICENSE-BSDL). This distribution uses the BSD option
+where available. Preserve the applicable copyright notices, conditions and
+disclaimers in source and binary distributions.
+
+The Ruby terms do not cover every component. See licenses/LEGAL, the
+component notices in licenses/, and DISTRIBUTION.md. Original project code
+is covered by LICENSE-MIT. Keep LICENSE.wasmify and LICENSE.wasm2go with
+the corresponding generated support code.
