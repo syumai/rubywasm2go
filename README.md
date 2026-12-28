@@ -22,7 +22,7 @@ split the translated functions into smaller Go compilation units.
 
 ## Verification
 
-Run `make build` to compile all packages and `make verify` to check the generated sources and license files against
+Use Go 1.27.5 or newer. Run `make build` to compile all packages and `make verify` to check the generated sources and license files against
 [ruby_wasm2go.sha256](ruby_wasm2go.sha256). [ruby.sha256](ruby.sha256)
 identifies the input reactor. The manifest checks file integrity and does
 not constitute a signed build attestation.

@@ -1,3 +1,3 @@
 module github.com/syumai/rubywasm2go
 
-go 1.26.0
+go 1.27.5
