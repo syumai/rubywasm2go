@@ -549,7 +549,6 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	return m
 }
 func initData_0(m *base.Module) {
-	wasm2goData_data_bin := initialImage()
 	copy(m.Memory[16777216:], wasm2goData_data_bin[0:1923476])
 }
 
@@ -757,5 +756,5 @@ func ReleaseMemory(m *base.Module) {
 	base.ReleaseMemory(m)
 }
 
-//go:embed data.bin.gz
-var compressedImage []byte
+//go:embed data.bin
+var wasm2goData_data_bin []byte

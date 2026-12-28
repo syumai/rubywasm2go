@@ -10,9 +10,19 @@ Use [go-ruby](https://github.com/syumai/go-ruby) for the Go API, standard
 library, Rack adapter and gruby command. This low-level module only supplies
 the generated interpreter, its initial memory image and runtime support.
 
+## Generated files
+
+Like perlwasm2go, this module keeps wasm2go’s `data.bin` beside
+`wasm2go.go`. It contains the initial bytes for CRuby’s linear memory.
+Go embeds it at build time with `//go:embed`. Each interpreter copies those
+bytes into its own memory. No separate data file is needed at runtime.
+
+The `base/` package provides runtime support. The numbered `p*/` packages
+split the translated functions into smaller Go compilation units.
+
 ## Verification
 
-Run `make verify` to check the generated sources and license files against
+Run `make build` to compile all packages and `make verify` to check the generated sources and license files against
 [ruby_wasm2go.sha256](ruby_wasm2go.sha256). [ruby.sha256](ruby.sha256)
 identifies the input reactor. The manifest checks file integrity and does
 not constitute a signed build attestation.
