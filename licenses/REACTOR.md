@@ -32,6 +32,10 @@ ruby-worker.wasm, ruby-stdlib.zip and runtimes translated into other languages.
   is Copyright (c) 2008-2015 Sadayuki Furuhashi, Apache-2.0. Retain the
   license and relevant attribution, pass on applicable NOTICE content and
   mark changed files when modifying Apache-licensed sources.
+* The standard build also links bcrypt 3.1.22 and Racc 1.8.1. Include
+  licenses/native/bcrypt-3.1.22/COPYING and the COPYING and BSDL files
+  in licenses/native/racc-1.8.1. Custom builds carry notices for the
+  versions selected by their lockfile.
 * licenses/wasi records the WASI SDK 31 runtime provenance, including
   [wasi-libc](https://github.com/WebAssembly/wasi-libc/tree/2fc32bc81b9f)
   and LLVM. Consult its component-specific notices for linked runtime code.
