@@ -1,5 +1,8 @@
 # rubywasm2go
 
+This branch supplies the gruby -purego build profile. Its reactor contains
+CRuby and its standard library, with no external gem archives linked.
+
 [CRuby 4.1.0](https://github.com/ruby/ruby) compiled to WASI by
 [ruby-wasm](https://github.com/syumai/ruby-wasm) and translated into Go
 with [Wasmify](https://github.com/goccy/wasmify) and

@@ -25,17 +25,9 @@ ruby-worker.wasm, ruby-stdlib.zip and runtimes translated into other languages.
   the license of the whole runtime. Check the actual files and exceptions.
   This build patches CRuby for WASI, registers static extensions and transforms
   the reactor for execution. The Worker build also adds metering.
-* See licenses/bigdecimal, prism, libyaml (0.2.5), zlib (1.3.1), sqlite3
-  and msgpack. The [SQLite engine](https://www.sqlite.org/copyright.html)
-  is public domain. The sqlite3 Ruby binding carries a BSD notice. The
-  standard build uses sqlite3 2.12.0 and msgpack 1.8.8. MessagePack for Ruby
-  is Copyright (c) 2008-2015 Sadayuki Furuhashi, Apache-2.0. Retain the
-  license and relevant attribution, pass on applicable NOTICE content and
-  mark changed files when modifying Apache-licensed sources.
-* The standard build also links bcrypt 3.1.22 and Racc 1.8.1. Include
-  licenses/native/bcrypt-3.1.22/COPYING and the COPYING and BSDL files
-  in licenses/native/racc-1.8.1. Custom builds carry notices for the
-  versions selected by their lockfile.
+* See licenses/bigdecimal, prism, libyaml and zlib. This reactor omits
+  all external gem archives. The gruby purego profile uses the Ruby
+  parser from Racc and separate Go dependencies with their own notices.
 * licenses/wasi records the WASI SDK 31 runtime provenance, including
   [wasi-libc](https://github.com/WebAssembly/wasi-libc/tree/2fc32bc81b9f)
   and LLVM. Consult its component-specific notices for linked runtime code.

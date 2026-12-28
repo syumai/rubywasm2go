@@ -1,4 +1,0 @@
-msgpack 1.8.8 c7eab4ba08d2b272bf1d8bf1c2f9342b90d8e7a230efd2bf66389052f123320e ext/msgpack msgpack/msgpack
-sqlite3 2.12.0 7ab9cba9abd35ad1348d0c7f873041f2a7867c1f46dda295218556e75063207c ext/sqlite3 sqlite3/sqlite3_native
-bcrypt 3.1.22 1f0072e88c2d705d94aff7f2c5cb02eb3f1ec4b8368671e19112527489f29032 ext/mri bcrypt_ext
-racc 1.8.1 4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f ext/racc/cparse racc/cparse
