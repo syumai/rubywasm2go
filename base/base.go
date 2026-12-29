@@ -1834,6 +1834,7 @@ const memDev = 1
 
 // memNode is a file or directory in a MemFS tree.
 type memNode struct {
+	shared   bool // data belongs to an immutable external image
 	ino      uint64
 	name     string
 	dir      bool
@@ -1999,7 +2000,8 @@ func (fsys *MemFS) OpenFile(name string, flag int, perm os.FileMode) (File, erro
 			return nil, &fs.PathError{Op: "open", Path: name, Err: syscall.EISDIR}
 		}
 		if flag&os.O_TRUNC != 0 && !node.dir {
-			node.data = node.data[:0]
+			node.data = nil
+			node.shared = false
 			node.modTime = time.Now()
 		}
 	}
@@ -2252,6 +2254,23 @@ func (fsys *MemFS) MkdirAll(name string, perm os.FileMode) error {
 // needed; perm is the mode of a file it creates. Exposed for pre-populating
 // the FS.
 func (fsys *MemFS) WriteFile(name string, data []byte, perm os.FileMode) error {
+	return fsys.putFile(name, data, perm, false)
+}
+
+// ShareFile mounts immutable bytes. The caller must never change data.
+// Each MemFS owns its directory entries and detaches data before mutation.
+func (fsys *MemFS) ShareFile(name string, data []byte, perm os.FileMode) error {
+	return fsys.putFile(name, data, perm, true)
+}
+
+func (n *memNode) detach() {
+	if n.shared {
+		n.data = append([]byte(nil), n.data...)
+		n.shared = false
+	}
+}
+
+func (fsys *MemFS) putFile(name string, data []byte, perm os.FileMode, shared bool) error {
 	if parts := memSplit(name); len(parts) > 1 {
 		if err := fsys.MkdirAll(strings.Join(parts[:len(parts)-1], "/"), 0o755); err != nil {
 			return err
@@ -2263,17 +2282,19 @@ func (fsys *MemFS) WriteFile(name string, data []byte, perm os.FileMode) error {
 	if err != nil {
 		return &fs.PathError{Op: "writefile", Path: name, Err: err}
 	}
-	cp := make([]byte, len(data))
-	copy(cp, data)
+	cp := data
+	if !shared {
+		cp = append([]byte(nil), data...)
+	}
 
 	if n, ok := parent.children[base]; ok {
 		if n.dir {
 			return &fs.PathError{Op: "writefile", Path: name, Err: syscall.EISDIR}
 		}
-		n.data, n.modTime = cp, time.Now()
+		n.data, n.modTime, n.shared = cp, time.Now(), shared
 		return nil
 	}
-	parent.children[base] = &memNode{ino: fsys.newIno(), name: base, mode: perm & 0o777, modTime: time.Now(), data: cp, parent: parent}
+	parent.children[base] = &memNode{ino: fsys.newIno(), name: base, mode: perm & 0o777, modTime: time.Now(), data: cp, shared: shared, parent: parent}
 	return nil
 }
 
@@ -2447,6 +2468,7 @@ func (f *memFile) writeAt(p []byte, off int64) (int, error) {
 	if len(p) == 0 {
 		return 0, err
 	}
+	f.node.detach()
 	end := off + int64(len(p))
 	if end > int64(len(f.node.data)) {
 		f.node.data = append(f.node.data, make([]byte, end-int64(len(f.node.data)))...)
@@ -2508,6 +2530,7 @@ func (f *memFile) Truncate(size int64) error {
 	case size > f.fsys.maxFileSize:
 		return &fs.PathError{Op: "truncate", Path: f.node.name, Err: syscall.EFBIG}
 	default:
+		f.node.detach()
 		f.node.data = append(f.node.data, make([]byte, size-int64(len(f.node.data)))...)
 	}
 	f.node.modTime = time.Now()
