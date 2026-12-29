@@ -9743,6 +9743,28 @@ func (w *WasiStubs) fdTell(m *Module, fd int32, offsetPtr uint64) int32 {
 }
 
 func (w *WasiStubs) Fd_write(m *Module, fd, iovs, iovsLen, nwrittenPtr int32) int32 {
+	// CRuby issues a synchronous call with a single wasm32 frame.
+	if fd == 0x47525542 {
+		host, ok := w.cfg.FS.(interface{ GrubyNative([]byte, []byte) int32 })
+		if !ok || iovsLen != 1 {
+			return _wasiEBADF
+		}
+		vec := w.memBytes(m, zext(iovs), 8)
+		result := w.memBytes(m, zext(nwrittenPtr), 4)
+		if vec == nil || result == nil {
+			return _wasiEFAULT
+		}
+		frame := w.memBytes(m, uint64(binary.LittleEndian.Uint32(vec)), uint64(binary.LittleEndian.Uint32(vec[4:])))
+		if frame == nil {
+			return _wasiEFAULT
+		}
+		n := host.GrubyNative(w.guestMemory(m), frame)
+		if n <= 0 {
+			return _wasiEINVAL
+		}
+		binary.LittleEndian.PutUint32(result, uint32(n))
+		return _wasiESUCCESS
+	}
 	return w.fdWrite(m, wasiABI32, fd, zext(iovs), zext(iovsLen), zext(nwrittenPtr))
 }
 
