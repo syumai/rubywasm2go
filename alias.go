@@ -5,13 +5,13 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn36 github.com/syumai/rubywasm2go/p104.Fn36
+//go:linkname Fn36 github.com/syumai/rubywasm2go/p170.Fn36
 func Fn36(*base.Module)
 
-//go:linkname Fn37 github.com/syumai/rubywasm2go/p170.Fn37
+//go:linkname Fn37 github.com/syumai/rubywasm2go/p171.Fn37
 func Fn37(*base.Module, int32) int32
 
-//go:linkname Fn38 github.com/syumai/rubywasm2go/p170.Fn38
+//go:linkname Fn38 github.com/syumai/rubywasm2go/p171.Fn38
 func Fn38(*base.Module, int32)
 
 //go:linkname Fn39 github.com/syumai/rubywasm2go/p122.Fn39
@@ -26,26 +26,26 @@ func Fn45(*base.Module, int32, int32) int64
 //go:linkname Fn46 github.com/syumai/rubywasm2go/p147.Fn46
 func Fn46(*base.Module, int32, int32) int64
 
-//go:linkname Fn48 github.com/syumai/rubywasm2go/p170.Fn48
+//go:linkname Fn48 github.com/syumai/rubywasm2go/p171.Fn48
 func Fn48(*base.Module) int32
 
 //go:linkname Fn49 github.com/syumai/rubywasm2go/p67.Fn49
 func Fn49(*base.Module)
 
-//go:linkname Fn12617 github.com/syumai/rubywasm2go/p170.Fn12617
-func Fn12617(*base.Module, int32)
+//go:linkname Fn12655 github.com/syumai/rubywasm2go/p171.Fn12655
+func Fn12655(*base.Module, int32)
 
-//go:linkname Fn12618 github.com/syumai/rubywasm2go/p170.Fn12618
-func Fn12618(*base.Module)
+//go:linkname Fn12656 github.com/syumai/rubywasm2go/p171.Fn12656
+func Fn12656(*base.Module)
 
-//go:linkname Fn12619 github.com/syumai/rubywasm2go/p170.Fn12619
-func Fn12619(*base.Module, int32)
+//go:linkname Fn12657 github.com/syumai/rubywasm2go/p148.Fn12657
+func Fn12657(*base.Module, int32)
 
-//go:linkname Fn12620 github.com/syumai/rubywasm2go/p170.Fn12620
-func Fn12620(*base.Module)
+//go:linkname Fn12658 github.com/syumai/rubywasm2go/p171.Fn12658
+func Fn12658(*base.Module)
 
-//go:linkname Fn12621 github.com/syumai/rubywasm2go/p170.Fn12621
-func Fn12621(*base.Module) int32
+//go:linkname Fn12659 github.com/syumai/rubywasm2go/p171.Fn12659
+func Fn12659(*base.Module) int32
 
 //go:linkname InitElemSeg_100_0 github.com/syumai/rubywasm2go/p100.InitElemSeg_100_0
 func InitElemSeg_100_0(m *base.Module)
@@ -266,8 +266,11 @@ func InitElemSeg_170_0(m *base.Module)
 //go:linkname InitElemSeg_170_1 github.com/syumai/rubywasm2go/p170.InitElemSeg_170_1
 func InitElemSeg_170_1(m *base.Module)
 
-//go:linkname InitElemSeg_170_2 github.com/syumai/rubywasm2go/p170.InitElemSeg_170_2
-func InitElemSeg_170_2(m *base.Module)
+//go:linkname InitElemSeg_171_0 github.com/syumai/rubywasm2go/p171.InitElemSeg_171_0
+func InitElemSeg_171_0(m *base.Module)
+
+//go:linkname InitElemSeg_171_1 github.com/syumai/rubywasm2go/p171.InitElemSeg_171_1
+func InitElemSeg_171_1(m *base.Module)
 
 //go:linkname InitElemSeg_18_0 github.com/syumai/rubywasm2go/p18.InitElemSeg_18_0
 func InitElemSeg_18_0(m *base.Module)
