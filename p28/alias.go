@@ -5,305 +5,299 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn416 github.com/syumai/rubywasm2go/p74.Fn416
-func Fn416(*base.Module, int32, int32, int32) int32
+//go:linkname Fn505 github.com/syumai/rubywasm2go/p37.Fn505
+func Fn505(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn452 github.com/syumai/rubywasm2go/p120.Fn452
-func Fn452(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn509 github.com/syumai/rubywasm2go/p106.Fn509
+func Fn509(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn1658 github.com/syumai/rubywasm2go/p22.Fn1658
-func Fn1658(*base.Module, int32, int32, int32)
+//go:linkname Fn523 github.com/syumai/rubywasm2go/p119.Fn523
+func Fn523(*base.Module, int32, int32) int32
 
-//go:linkname Fn1660 github.com/syumai/rubywasm2go/p34.Fn1660
-func Fn1660(*base.Module, int32, int32)
+//go:linkname Fn524 github.com/syumai/rubywasm2go/p119.Fn524
+func Fn524(*base.Module, int32, int32) int32
 
-//go:linkname Fn1663 github.com/syumai/rubywasm2go/p150.Fn1663
-func Fn1663(*base.Module, int32, int32)
+//go:linkname Fn2166 github.com/syumai/rubywasm2go/p27.Fn2166
+func Fn2166(*base.Module, int32, int32)
 
-//go:linkname Fn1665 github.com/syumai/rubywasm2go/p113.Fn1665
-func Fn1665(*base.Module, int32, int32)
+//go:linkname Fn2190 github.com/syumai/rubywasm2go/p15.Fn2190
+func Fn2190(*base.Module, int32, int64) int32
 
-//go:linkname Fn1668 github.com/syumai/rubywasm2go/p22.Fn1668
-func Fn1668(*base.Module) int32
+//go:linkname Fn2234 github.com/syumai/rubywasm2go/p15.Fn2234
+func Fn2234(*base.Module, int32, int32, int32)
 
-//go:linkname Fn1669 github.com/syumai/rubywasm2go/p125.Fn1669
-func Fn1669(*base.Module, int64) int32
+//go:linkname Fn2389 github.com/syumai/rubywasm2go/p54.Fn2389
+func Fn2389(*base.Module, int32, int32) int32
 
-//go:linkname Fn1673 github.com/syumai/rubywasm2go/p22.Fn1673
-func Fn1673(*base.Module, int32, int32, int32)
+//go:linkname Fn2391 github.com/syumai/rubywasm2go/p152.Fn2391
+func Fn2391(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn1684 github.com/syumai/rubywasm2go/p22.Fn1684
-func Fn1684(*base.Module, int32, int64) int32
+//go:linkname Fn2393 github.com/syumai/rubywasm2go/p129.Fn2393
+func Fn2393(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn1691 github.com/syumai/rubywasm2go/p86.Fn1691
-func Fn1691(*base.Module, int32, int32)
+//go:linkname Fn2405 github.com/syumai/rubywasm2go/p158.Fn2405
+func Fn2405(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn1725 github.com/syumai/rubywasm2go/p22.Fn1725
-func Fn1725(*base.Module, int32, int32, int32)
+//go:linkname Fn2437 github.com/syumai/rubywasm2go/p102.Fn2437
+func Fn2437(*base.Module, int32, int32) int32
 
-//go:linkname Fn1740 github.com/syumai/rubywasm2go/p128.Fn1740
-func Fn1740(*base.Module, int32, int32, int32) int32
+//go:linkname Fn2465 github.com/syumai/rubywasm2go/p83.Fn2465
+func Fn2465(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn1742 github.com/syumai/rubywasm2go/p119.Fn1742
-func Fn1742(*base.Module, int32) int32
+//go:linkname Fn2499 github.com/syumai/rubywasm2go/p112.Fn2499
+func Fn2499(*base.Module, int32, int32) int32
 
-//go:linkname Fn1748 github.com/syumai/rubywasm2go/p104.Fn1748
-func Fn1748(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn2968 github.com/syumai/rubywasm2go/p130.Fn2968
+func Fn2968(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn1840 github.com/syumai/rubywasm2go/p55.Fn1840
-func Fn1840(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn2970 github.com/syumai/rubywasm2go/p142.Fn2970
+func Fn2970(*base.Module, int32, int32, int32)
 
-//go:linkname Fn1844 github.com/syumai/rubywasm2go/p59.Fn1844
-func Fn1844(*base.Module, int32, int32) int32
+//go:linkname Fn2993 github.com/syumai/rubywasm2go/p36.Fn2993
+func Fn2993(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn1845 github.com/syumai/rubywasm2go/p136.Fn1845
-func Fn1845(*base.Module, int32) int32
+//go:linkname Fn3069 github.com/syumai/rubywasm2go/p100.Fn3069
+func Fn3069(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn1848 github.com/syumai/rubywasm2go/p126.Fn1848
-func Fn1848(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn3077 github.com/syumai/rubywasm2go/p71.Fn3077
+func Fn3077(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn1858 github.com/syumai/rubywasm2go/p148.Fn1858
-func Fn1858(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn3110 github.com/syumai/rubywasm2go/p90.Fn3110
+func Fn3110(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn1862 github.com/syumai/rubywasm2go/p70.Fn1862
-func Fn1862(*base.Module, int32, int32, int32)
+//go:linkname Fn3158 github.com/syumai/rubywasm2go/p135.Fn3158
+func Fn3158(*base.Module, int32, int32, int32)
 
-//go:linkname Fn1864 github.com/syumai/rubywasm2go/p34.Fn1864
-func Fn1864(*base.Module, int32, int32)
+//go:linkname Fn3185 github.com/syumai/rubywasm2go/p92.Fn3185
+func Fn3185(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn1969 github.com/syumai/rubywasm2go/p60.Fn1969
-func Fn1969(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn3186 github.com/syumai/rubywasm2go/p100.Fn3186
+func Fn3186(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn1986 github.com/syumai/rubywasm2go/p109.Fn1986
-func Fn1986(*base.Module, int32, int32, int32) int32
+//go:linkname Fn3187 github.com/syumai/rubywasm2go/p101.Fn3187
+func Fn3187(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn1994 github.com/syumai/rubywasm2go/p104.Fn1994
-func Fn1994(*base.Module, int32, int32, int32) int32
+//go:linkname Fn3189 github.com/syumai/rubywasm2go/p104.Fn3189
+func Fn3189(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn2003 github.com/syumai/rubywasm2go/p126.Fn2003
-func Fn2003(*base.Module, int32, int32)
+//go:linkname Fn3192 github.com/syumai/rubywasm2go/p66.Fn3192
+func Fn3192(*base.Module, int32, int32) int32
 
-//go:linkname Fn2004 github.com/syumai/rubywasm2go/p87.Fn2004
-func Fn2004(*base.Module, int32, int32, int32, int64) int32
+//go:linkname Fn3193 github.com/syumai/rubywasm2go/p128.Fn3193
+func Fn3193(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn2005 github.com/syumai/rubywasm2go/p135.Fn2005
-func Fn2005(*base.Module, int32, int64)
+//go:linkname Fn3194 github.com/syumai/rubywasm2go/p128.Fn3194
+func Fn3194(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn2119 github.com/syumai/rubywasm2go/p34.Fn2119
-func Fn2119(*base.Module, int32, int32)
+//go:linkname Fn3195 github.com/syumai/rubywasm2go/p101.Fn3195
+func Fn3195(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn2120 github.com/syumai/rubywasm2go/p34.Fn2120
-func Fn2120(*base.Module, int32, int32, int32)
+//go:linkname Fn3196 github.com/syumai/rubywasm2go/p90.Fn3196
+func Fn3196(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn2223 github.com/syumai/rubywasm2go/p106.Fn2223
-func Fn2223(*base.Module, int32, int32)
+//go:linkname Fn3197 github.com/syumai/rubywasm2go/p102.Fn3197
+func Fn3197(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn2240 github.com/syumai/rubywasm2go/p17.Fn2240
-func Fn2240(*base.Module, int32, int32, int32) int32
+//go:linkname Fn3198 github.com/syumai/rubywasm2go/p81.Fn3198
+func Fn3198(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn2289 github.com/syumai/rubywasm2go/p126.Fn2289
-func Fn2289(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn3200 github.com/syumai/rubywasm2go/p40.Fn3200
+func Fn3200(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn2290 github.com/syumai/rubywasm2go/p117.Fn2290
-func Fn2290(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn3201 github.com/syumai/rubywasm2go/p97.Fn3201
+func Fn3201(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn2291 github.com/syumai/rubywasm2go/p136.Fn2291
-func Fn2291(*base.Module, int32, int32, int32)
+//go:linkname Fn3202 github.com/syumai/rubywasm2go/p113.Fn3202
+func Fn3202(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn2292 github.com/syumai/rubywasm2go/p141.Fn2292
-func Fn2292(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn3204 github.com/syumai/rubywasm2go/p121.Fn3204
+func Fn3204(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn2301 github.com/syumai/rubywasm2go/p118.Fn2301
-func Fn2301(*base.Module, int32, int32) int32
+//go:linkname Fn3205 github.com/syumai/rubywasm2go/p119.Fn3205
+func Fn3205(*base.Module, int32, int32, int32, int32, int32, int32, int32)
 
-//go:linkname Fn2302 github.com/syumai/rubywasm2go/p134.Fn2302
-func Fn2302(*base.Module, int32, int32) int32
+//go:linkname Fn3907 github.com/syumai/rubywasm2go/p145.Fn3907
+func Fn3907(*base.Module, int32, int32) int32
 
-//go:linkname Fn2306 github.com/syumai/rubywasm2go/p94.Fn2306
-func Fn2306(*base.Module, int32, int32, int32)
+//go:linkname Fn4097 github.com/syumai/rubywasm2go/p131.Fn4097
+func Fn4097(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn2324 github.com/syumai/rubywasm2go/p80.Fn2324
-func Fn2324(*base.Module, int32, int32) int32
+//go:linkname Fn4140 github.com/syumai/rubywasm2go/p159.Fn4140
+func Fn4140(*base.Module, int64) int32
 
-//go:linkname Fn2394 github.com/syumai/rubywasm2go/p107.Fn2394
-func Fn2394(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn4283 github.com/syumai/rubywasm2go/p152.Fn4283
+func Fn4283(*base.Module, int32, int32, int32)
 
-//go:linkname Fn2396 github.com/syumai/rubywasm2go/p124.Fn2396
-func Fn2396(*base.Module, int32, int32, int32) int32
+//go:linkname Fn4314 github.com/syumai/rubywasm2go/p87.Fn4314
+func Fn4314(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn2398 github.com/syumai/rubywasm2go/p127.Fn2398
-func Fn2398(*base.Module, int32, int32)
+//go:linkname Fn4322 github.com/syumai/rubywasm2go/p86.Fn4322
+func Fn4322(*base.Module, int32, int32, int32)
 
-//go:linkname Fn2400 github.com/syumai/rubywasm2go/p105.Fn2400
-func Fn2400(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn4325 github.com/syumai/rubywasm2go/p87.Fn4325
+func Fn4325(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn2402 github.com/syumai/rubywasm2go/p111.Fn2402
-func Fn2402(*base.Module, int32, int32)
+//go:linkname Fn4361 github.com/syumai/rubywasm2go/p167.Fn4361
+func Fn4361(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn2404 github.com/syumai/rubywasm2go/p109.Fn2404
-func Fn2404(*base.Module, int32)
+//go:linkname Fn4502 github.com/syumai/rubywasm2go/p170.Fn4502
+func Fn4502(*base.Module) int32
 
-//go:linkname Fn2405 github.com/syumai/rubywasm2go/p134.Fn2405
-func Fn2405(*base.Module, int32, int32, int32)
+//go:linkname Fn4959 github.com/syumai/rubywasm2go/p162.Fn4959
+func Fn4959(*base.Module, int32, int32, int32)
 
-//go:linkname Fn2412 github.com/syumai/rubywasm2go/p93.Fn2412
-func Fn2412(*base.Module, int32, int32, int32)
+//go:linkname Fn4962 github.com/syumai/rubywasm2go/p163.Fn4962
+func Fn4962(*base.Module, int32, int32)
 
-//go:linkname Fn2413 github.com/syumai/rubywasm2go/p103.Fn2413
-func Fn2413(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn4967 github.com/syumai/rubywasm2go/p141.Fn4967
+func Fn4967(*base.Module, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn2414 github.com/syumai/rubywasm2go/p32.Fn2414
-func Fn2414(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn4972 github.com/syumai/rubywasm2go/p132.Fn4972
+func Fn4972(*base.Module, int32, int32)
 
-//go:linkname Fn2415 github.com/syumai/rubywasm2go/p50.Fn2415
-func Fn2415(*base.Module, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn4973 github.com/syumai/rubywasm2go/p157.Fn4973
+func Fn4973(*base.Module, int32) int32
 
-//go:linkname Fn2417 github.com/syumai/rubywasm2go/p98.Fn2417
-func Fn2417(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32, int32)
+//go:linkname Fn4987 github.com/syumai/rubywasm2go/p106.Fn4987
+func Fn4987(*base.Module, int32, int32)
 
-//go:linkname Fn2419 github.com/syumai/rubywasm2go/p132.Fn2419
-func Fn2419(*base.Module, int32, int32, int32) int32
+//go:linkname Fn4989 github.com/syumai/rubywasm2go/p167.Fn4989
+func Fn4989(*base.Module, int32, int32)
 
-//go:linkname Fn2421 github.com/syumai/rubywasm2go/p133.Fn2421
-func Fn2421(*base.Module, int32, int32, int32)
+//go:linkname Fn4990 github.com/syumai/rubywasm2go/p170.Fn4990
+func Fn4990(*base.Module)
 
-//go:linkname Fn2422 github.com/syumai/rubywasm2go/p27.Fn2422
-func Fn2422(*base.Module, int32, int32, int32) int32
+//go:linkname Fn4995 github.com/syumai/rubywasm2go/p167.Fn4995
+func Fn4995(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn2437 github.com/syumai/rubywasm2go/p130.Fn2437
-func Fn2437(*base.Module, int32, int32, int32)
+//go:linkname Fn5519 github.com/syumai/rubywasm2go/p125.Fn5519
+func Fn5519(*base.Module, int32, int32, int32, int32, int32, int32) int32
 
-//go:linkname Fn2458 github.com/syumai/rubywasm2go/p122.Fn2458
-func Fn2458(*base.Module, int32, int32, int32, int32, int32)
+//go:linkname Fn5520 github.com/syumai/rubywasm2go/p123.Fn5520
+func Fn5520(*base.Module, int32)
 
-//go:linkname Fn2472 github.com/syumai/rubywasm2go/p63.Fn2472
-func Fn2472(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn5522 github.com/syumai/rubywasm2go/p146.Fn5522
+func Fn5522(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn2503 github.com/syumai/rubywasm2go/p124.Fn2503
-func Fn2503(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn5638 github.com/syumai/rubywasm2go/p169.Fn5638
+func Fn5638(*base.Module, int32)
 
-//go:linkname Fn2602 github.com/syumai/rubywasm2go/p129.Fn2602
-func Fn2602(*base.Module, int32, int32, int32)
+//go:linkname Fn5894 github.com/syumai/rubywasm2go/p138.Fn5894
+func Fn5894(*base.Module, int32, int32) int32
 
-//go:linkname Fn2604 github.com/syumai/rubywasm2go/p124.Fn2604
-func Fn2604(*base.Module, int32, int32) int32
+//go:linkname Fn5901 github.com/syumai/rubywasm2go/p113.Fn5901
+func Fn5901(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn3252 github.com/syumai/rubywasm2go/p126.Fn3252
-func Fn3252(*base.Module, int32, int32, int32) int32
+//go:linkname Fn5910 github.com/syumai/rubywasm2go/p118.Fn5910
+func Fn5910(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn3993 github.com/syumai/rubywasm2go/p151.Fn3993
-func Fn3993(*base.Module, int32, int32, int32)
+//go:linkname Fn6669 github.com/syumai/rubywasm2go/p118.Fn6669
+func Fn6669(*base.Module, int32) int32
 
-//go:linkname Fn4004 github.com/syumai/rubywasm2go/p120.Fn4004
-func Fn4004(*base.Module, int32, int32, int32)
+//go:linkname Fn6900 github.com/syumai/rubywasm2go/p106.Fn6900
+func Fn6900(*base.Module, int32, int32) int32
 
-//go:linkname Fn4760 github.com/syumai/rubywasm2go/p133.Fn4760
-func Fn4760(*base.Module, int32, int32) int32
+//go:linkname Fn6901 github.com/syumai/rubywasm2go/p80.Fn6901
+func Fn6901(*base.Module, int32, int32) int32
 
-//go:linkname Fn4775 github.com/syumai/rubywasm2go/p115.Fn4775
-func Fn4775(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7039 github.com/syumai/rubywasm2go/p164.Fn7039
+func Fn7039(*base.Module, int32, int32, int32)
 
-//go:linkname Fn6077 github.com/syumai/rubywasm2go/p155.Fn6077
-func Fn6077(*base.Module, int32) int32
+//go:linkname Fn7494 github.com/syumai/rubywasm2go/p169.Fn7494
+func Fn7494(*base.Module, int32) int32
 
-//go:linkname Fn6870 github.com/syumai/rubywasm2go/p120.Fn6870
-func Fn6870(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7510 github.com/syumai/rubywasm2go/p155.Fn7510
+func Fn7510(*base.Module, int32) int32
 
-//go:linkname Fn6973 github.com/syumai/rubywasm2go/p106.Fn6973
-func Fn6973(*base.Module, int32, int32, int32) int32
+//go:linkname Fn7517 github.com/syumai/rubywasm2go/p167.Fn7517
+func Fn7517(*base.Module, int32) int32
 
-//go:linkname Fn7102 github.com/syumai/rubywasm2go/p152.Fn7102
-func Fn7102(*base.Module, int32, int32, int32) int32
+//go:linkname Fn8678 github.com/syumai/rubywasm2go/p135.Fn8678
+func Fn8678(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn7105 github.com/syumai/rubywasm2go/p151.Fn7105
-func Fn7105(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn8680 github.com/syumai/rubywasm2go/p165.Fn8680
+func Fn8680(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn7158 github.com/syumai/rubywasm2go/p154.Fn7158
-func Fn7158(*base.Module, int32)
+//go:linkname Fn9298 github.com/syumai/rubywasm2go/p113.Fn9298
+func Fn9298(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn7167 github.com/syumai/rubywasm2go/p129.Fn7167
-func Fn7167(*base.Module, int32, int32)
+//go:linkname Fn9301 github.com/syumai/rubywasm2go/p99.Fn9301
+func Fn9301(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn7168 github.com/syumai/rubywasm2go/p37.Fn7168
-func Fn7168(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn9366 github.com/syumai/rubywasm2go/p96.Fn9366
+func Fn9366(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn7169 github.com/syumai/rubywasm2go/p113.Fn7169
-func Fn7169(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn9392 github.com/syumai/rubywasm2go/p136.Fn9392
+func Fn9392(*base.Module, int32) int32
 
-//go:linkname Fn7174 github.com/syumai/rubywasm2go/p68.Fn7174
-func Fn7174(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn9418 github.com/syumai/rubywasm2go/p166.Fn9418
+func Fn9418(*base.Module, int32, int32) int32
 
-//go:linkname Fn7175 github.com/syumai/rubywasm2go/p66.Fn7175
-func Fn7175(*base.Module, int32, int32, int32)
+//go:linkname Fn9419 github.com/syumai/rubywasm2go/p142.Fn9419
+func Fn9419(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn7176 github.com/syumai/rubywasm2go/p66.Fn7176
-func Fn7176(*base.Module, int32, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn9425 github.com/syumai/rubywasm2go/p111.Fn9425
+func Fn9425(*base.Module, int32, int32) int32
 
-//go:linkname Fn7183 github.com/syumai/rubywasm2go/p42.Fn7183
-func Fn7183(*base.Module, int32, int32, int32, int32, int32, int32) int32
+//go:linkname Fn9433 github.com/syumai/rubywasm2go/p161.Fn9433
+func Fn9433(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn7184 github.com/syumai/rubywasm2go/p150.Fn7184
-func Fn7184(*base.Module, int32, int32, int32) int32
+//go:linkname Fn9860 github.com/syumai/rubywasm2go/p166.Fn9860
+func Fn9860(*base.Module, int32, int32) int32
 
-//go:linkname Fn7185 github.com/syumai/rubywasm2go/p63.Fn7185
-func Fn7185(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn9861 github.com/syumai/rubywasm2go/p166.Fn9861
+func Fn9861(*base.Module, int32) int32
 
-//go:linkname Fn7187 github.com/syumai/rubywasm2go/p85.Fn7187
-func Fn7187(*base.Module, int32, int32, int32, int32, int32) int32
+//go:linkname Fn9868 github.com/syumai/rubywasm2go/p164.Fn9868
+func Fn9868(*base.Module, int32) int32
 
-//go:linkname Fn7188 github.com/syumai/rubywasm2go/p124.Fn7188
-func Fn7188(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn9885 github.com/syumai/rubywasm2go/p128.Fn9885
+func Fn9885(*base.Module, int32) int32
 
-//go:linkname Fn7189 github.com/syumai/rubywasm2go/p136.Fn7189
-func Fn7189(*base.Module, int32, int32, int32) int32
+//go:linkname Fn9948 github.com/syumai/rubywasm2go/p170.Fn9948
+func Fn9948(*base.Module, int32)
 
-//go:linkname Fn7191 github.com/syumai/rubywasm2go/p147.Fn7191
-func Fn7191(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn9966 github.com/syumai/rubywasm2go/p170.Fn9966
+func Fn9966(*base.Module, int32, int32)
 
-//go:linkname Fn7192 github.com/syumai/rubywasm2go/p70.Fn7192
-func Fn7192(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10460 github.com/syumai/rubywasm2go/p161.Fn10460
+func Fn10460(*base.Module, int32) int32
 
-//go:linkname Fn7452 github.com/syumai/rubywasm2go/p130.Fn7452
-func Fn7452(*base.Module, int32, int32) int32
+//go:linkname Fn10463 github.com/syumai/rubywasm2go/p96.Fn10463
+func Fn10463(*base.Module, int32)
 
-//go:linkname Fn7464 github.com/syumai/rubywasm2go/p112.Fn7464
-func Fn7464(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10639 github.com/syumai/rubywasm2go/p142.Fn10639
+func Fn10639(*base.Module, int32, int32, int32)
 
-//go:linkname Fn7467 github.com/syumai/rubywasm2go/p99.Fn7467
-func Fn7467(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10737 github.com/syumai/rubywasm2go/p133.Fn10737
+func Fn10737(*base.Module, int32, int32, int32, int32) int32
 
-//go:linkname Fn7527 github.com/syumai/rubywasm2go/p114.Fn7527
-func Fn7527(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn10778 github.com/syumai/rubywasm2go/p115.Fn10778
+func Fn10778(*base.Module, int32, int32, int32, int32)
 
-//go:linkname Fn7621 github.com/syumai/rubywasm2go/p154.Fn7621
-func Fn7621(*base.Module, int32, int32, int32) int32
+//go:linkname Fn10817 github.com/syumai/rubywasm2go/p151.Fn10817
+func Fn10817(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn7938 github.com/syumai/rubywasm2go/p128.Fn7938
-func Fn7938(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn10818 github.com/syumai/rubywasm2go/p48.Fn10818
+func Fn10818(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn7939 github.com/syumai/rubywasm2go/p154.Fn7939
-func Fn7939(*base.Module, int32, int32) int32
+//go:linkname Fn10879 github.com/syumai/rubywasm2go/p170.Fn10879
+func Fn10879(*base.Module) int32
 
-//go:linkname Fn7945 github.com/syumai/rubywasm2go/p154.Fn7945
-func Fn7945(*base.Module, int32) int32
+//go:linkname Fn10880 github.com/syumai/rubywasm2go/p168.Fn10880
+func Fn10880(*base.Module, int32, int32, int32)
 
-//go:linkname Fn8625 github.com/syumai/rubywasm2go/p130.Fn8625
-func Fn8625(*base.Module, int32, int32, int32, int32) int32
+//go:linkname Fn10974 github.com/syumai/rubywasm2go/p149.Fn10974
+func Fn10974(*base.Module, int32)
 
-//go:linkname Fn8653 github.com/syumai/rubywasm2go/p113.Fn8653
-func Fn8653(*base.Module, int32, int32, int32, int32)
+//go:linkname Fn10996 github.com/syumai/rubywasm2go/p170.Fn10996
+func Fn10996(*base.Module) int32
 
-//go:linkname Fn8806 github.com/syumai/rubywasm2go/p142.Fn8806
-func Fn8806(*base.Module, int32)
+//go:linkname Fn11001 github.com/syumai/rubywasm2go/p148.Fn11001
+func Fn11001(*base.Module, int32) int32
 
-//go:linkname Fn9840 github.com/syumai/rubywasm2go/p155.Fn9840
-func Fn9840(*base.Module, int32) int32
+//go:linkname Fn11339 github.com/syumai/rubywasm2go/p148.Fn11339
+func Fn11339(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn9848 github.com/syumai/rubywasm2go/p51.Fn9848
-func Fn9848(*base.Module, int32) int32
-
-//go:linkname Fn9849 github.com/syumai/rubywasm2go/p91.Fn9849
-func Fn9849(*base.Module, int32)
-
-//go:linkname Fn9851 github.com/syumai/rubywasm2go/p107.Fn9851
-func Fn9851(*base.Module, int32, int32) int32
+//go:linkname Fn12595 github.com/syumai/rubywasm2go/p107.Fn12595
+func Fn12595(*base.Module, int32, int32) int32
