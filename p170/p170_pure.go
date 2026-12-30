@@ -48937,7 +48937,7 @@ func Fn12254(m *base.Module, l0 int32, l1 int32) {
 	c = int32(*(*uint8)(unsafe.Add(a, uint32(l0)+uint32(_consts[250]))))
 	if c == 1 {
 		m.G1 = 0
-		d = m.G2
+		d = dynamicOffset(m.G2)
 		e = *(*int32)(unsafe.Add(a, uint32(d)))
 		f = m.G2
 		g = *(*int32)(unsafe.Add(a, uint32(f)+4))
@@ -48956,7 +48956,7 @@ func Fn12254(m *base.Module, l0 int32, l1 int32) {
 		*(*int32)(unsafe.Add(a, _consts[252])) = b
 		m.G1 = 1
 		m.G2 = b
-		i = m.G2
+		i = dynamicOffset(m.G2)
 		j = *(*int32)(unsafe.Add(a, uint32(i)))
 		k = m.G2
 		l = *(*int32)(unsafe.Add(a, uint32(k)+4))
@@ -49018,7 +49018,7 @@ func Fn12256(m *base.Module, l0 int32) {
 		*(*int32)(unsafe.Add(a, _consts[252])) = c
 		m.G1 = d
 		m.G2 = c
-		h = m.G2
+		h = dynamicOffset(m.G2)
 		i = *(*int32)(unsafe.Add(a, uint32(h)))
 		j = m.G2
 		k = *(*int32)(unsafe.Add(a, uint32(j)+4))
@@ -49032,7 +49032,7 @@ func Fn12256(m *base.Module, l0 int32) {
 		}
 	} else {
 		m.G1 = 0
-		l = m.G2
+		l = dynamicOffset(m.G2)
 		n = *(*int32)(unsafe.Add(a, uint32(l)))
 		o = m.G2
 		p = *(*int32)(unsafe.Add(a, uint32(o)+4))
@@ -53935,7 +53935,7 @@ func Fn12617(m *base.Module, l0 int32) {
 	var b, c, d, e int32
 	m.G1 = 1
 	m.G2 = l0
-	b = m.G2
+	b = dynamicOffset(m.G2)
 	c = *(*int32)(unsafe.Add(a, uint32(b)))
 	d = m.G2
 	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
@@ -53951,7 +53951,7 @@ func Fn12618(m *base.Module) {
 	a := m.M
 	var b, c, d, e int32
 	m.G1 = 0
-	b = m.G2
+	b = dynamicOffset(m.G2)
 	c = *(*int32)(unsafe.Add(a, uint32(b)))
 	d = m.G2
 	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
@@ -53968,7 +53968,7 @@ func Fn12619(m *base.Module, l0 int32) {
 	var b, c, d, e int32
 	m.G1 = 2
 	m.G2 = l0
-	b = m.G2
+	b = dynamicOffset(m.G2)
 	c = *(*int32)(unsafe.Add(a, uint32(b)))
 	d = m.G2
 	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
@@ -53984,7 +53984,7 @@ func Fn12620(m *base.Module) {
 	a := m.M
 	var b, c, d, e int32
 	m.G1 = 0
-	b = m.G2
+	b = dynamicOffset(m.G2)
 	c = *(*int32)(unsafe.Add(a, uint32(b)))
 	d = m.G2
 	e = *(*int32)(unsafe.Add(a, uint32(d)+4))
@@ -54001,3 +54001,6 @@ func Fn12621(m *base.Module) int32 {
 	a = m.G1
 	return a
 }
+
+//go:noinline
+func dynamicOffset(i int32) int32 { return i }

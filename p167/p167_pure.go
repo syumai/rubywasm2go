@@ -48846,7 +48846,7 @@ i:
 	q = 0
 	*(*int32)(unsafe.Add(a, _consts[84])) = q
 	m.G1 = q
-	G = m.G2
+	G = dynamicOffset(m.G2)
 	H = *(*int32)(unsafe.Add(a, uint32(G)))
 	I = m.G2
 	J = *(*int32)(unsafe.Add(a, uint32(I)+4))
@@ -48940,7 +48940,7 @@ B:
 a:
 	m.G1 = 2
 	m.G2 = o
-	aA = m.G2
+	aA = dynamicOffset(m.G2)
 	aB = *(*int32)(unsafe.Add(a, uint32(aA)))
 	aC = m.G2
 	aD = *(*int32)(unsafe.Add(a, uint32(aC)+4))
@@ -51234,3 +51234,6 @@ c:
 	m.StepsLeft = a
 	return 0
 }
+
+//go:noinline
+func dynamicOffset(i int32) int32 { return i }

@@ -56423,7 +56423,7 @@ a:
 	t = *(*int32)(unsafe.Add(a, uint32(l0)+uint32(_consts[116])))
 	m.G1 = 1
 	m.G2 = t
-	u = m.G2
+	u = dynamicOffset(m.G2)
 	v = *(*int32)(unsafe.Add(a, uint32(u)))
 	w = m.G2
 	x = *(*int32)(unsafe.Add(a, uint32(w)+4))
@@ -56565,3 +56565,6 @@ u:
 	for {
 	}
 }
+
+//go:noinline
+func dynamicOffset(i int32) int32 { return i }

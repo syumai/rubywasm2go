@@ -52182,7 +52182,7 @@ h:
 		b = base.StepsOut(m, b)
 	}
 	m.G1 = 0
-	q = m.G2
+	q = dynamicOffset(m.G2)
 	r = *(*int32)(unsafe.Add(a, uint32(q)))
 	s = m.G2
 	t = *(*int32)(unsafe.Add(a, uint32(s)+4))
@@ -54131,3 +54131,6 @@ i:
 	m.StepsLeft = b
 	return o
 }
+
+//go:noinline
+func dynamicOffset(i int32) int32 { return i }
