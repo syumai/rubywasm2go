@@ -25,6 +25,9 @@ ruby-worker.wasm, ruby-stdlib.zip and runtimes translated into other languages.
   the license of the whole runtime. Check the actual files and exceptions.
   This build patches CRuby for WASI, registers static extensions and transforms
   the reactor for execution. The Worker build also adds metering.
+* DBM 1.1.0 uses the SDBM 1.0.0 backend with WASI access flag adapters.
+  Include licenses/dbm/NOTICE and both upstream license texts in
+  licenses/dbm and licenses/sdbm.
 * See licenses/bigdecimal, prism, libyaml (0.2.5), zlib (1.3.1), sqlite3
   and msgpack. The [SQLite engine](https://www.sqlite.org/copyright.html)
   is public domain. The sqlite3 Ruby binding carries a BSD notice. The

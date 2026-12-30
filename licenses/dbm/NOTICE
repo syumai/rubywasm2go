@@ -1,0 +1,9 @@
+ruby/dbm v1.1.0, ext/dbm/dbm.c
+Copyright (C) 1995-2001 Yukihiro Matsumoto
+https://github.com/ruby/dbm/tree/v1.1.0
+dbm-1.1.0.gem SHA256 3bbc86d4bd84f464de4c9bcf2c3b897001239c2368e980fe0b797c175ee107fc
+
+ruby/sdbm v1.0.0, ext/sdbm/_sdbm.c and ext/sdbm/sdbm.h
+The SDBM core identifies itself as public domain, author oz@nexus.yorku.ca.
+https://github.com/ruby/sdbm/tree/v1.0.0
+sdbm-1.0.0.gem SHA256 e79f74343ed20d3a474b7957113544ee408b17dd2f6c664a9d5f89bd297e5060
