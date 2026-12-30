@@ -38,7 +38,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	m.Memory = base.InitLinearMemory(m, uint64(28770304), uint64(__memcap))
 	m.MemSize.Store(28770304)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 5351)
+	m.T0 = make([]any, 5352)
 	m.G0 = int32(25165824)
 	m.G1 = int32(0)
 	m.G2 = int32(0)
@@ -194,7 +194,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_171_1(m)
 	InitElemSeg_172_0(m)
 	InitElemSeg_172_1(m)
-	m.DataEnd = 28475700
+	m.DataEnd = 28475748
 	initData_0(m)
 	return m
 }
@@ -240,7 +240,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 5351)
+	m.T0 = make([]any, 5352)
 	m.G0 = int32(25165824)
 	m.G1 = int32(0)
 	m.G2 = int32(0)
@@ -396,7 +396,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	InitElemSeg_171_1(m)
 	InitElemSeg_172_0(m)
 	InitElemSeg_172_1(m)
-	m.DataEnd = 28475700
+	m.DataEnd = 28475748
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, memory []byte, memSize uint64, globals []uint64) *base.Module {
@@ -421,7 +421,7 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	m.Memory = base.AdoptCallerMemory(m, memory, memSize, false)
 	m.MemSize.Store(memSize)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
-	m.T0 = make([]any, 5351)
+	m.T0 = make([]any, 5352)
 	m.G0 = int32(25165824)
 	m.G1 = int32(0)
 	m.G2 = int32(0)
@@ -577,12 +577,12 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_171_1(m)
 	InitElemSeg_172_0(m)
 	InitElemSeg_172_1(m)
-	m.DataEnd = 28475700
+	m.DataEnd = 28475748
 	base.RestoreGlobals(m, globals)
 	return m
 }
 func initData_0(m *base.Module) {
-	copy(m.Memory[25165824:], wasm2goData_data_bin[0:3309876])
+	copy(m.Memory[25165824:], wasm2goData_data_bin[0:3309924])
 }
 
 // InstallDataSegments copies the module's active data segments into
@@ -655,7 +655,7 @@ func AsyncifyStartUnwind(m *base.Module, l0 int32) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12732(m, l0)
+	Fn12734(m, l0)
 }
 func AsyncifyStopUnwind(m *base.Module) {
 	defer func(old bool) {
@@ -664,7 +664,7 @@ func AsyncifyStopUnwind(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12733(m)
+	Fn12735(m)
 }
 func AsyncifyStartRewind(m *base.Module, l0 int32) {
 	defer func(old bool) {
@@ -673,7 +673,7 @@ func AsyncifyStartRewind(m *base.Module, l0 int32) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12734(m, l0)
+	Fn12736(m, l0)
 }
 func AsyncifyStopRewind(m *base.Module) {
 	defer func(old bool) {
@@ -682,7 +682,7 @@ func AsyncifyStopRewind(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12735(m)
+	Fn12737(m)
 }
 func AsyncifyGetState(m *base.Module) int32 {
 	defer func(old bool) {
@@ -691,7 +691,7 @@ func AsyncifyGetState(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn12736(m)
+	return Fn12738(m)
 }
 func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
