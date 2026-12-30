@@ -34,7 +34,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	m.MemMu = &sync.Mutex{}
 	m.MemSize = &atomic.Uint64{}
 	m.Threads = &base.ThreadPool{}
-	m.MaxMem = 268435456
+	m.MaxMem = 1073741824
 	m.Memory = base.InitLinearMemory(m, uint64(20381696), uint64(__memcap))
 	m.MemSize.Store(20381696)
 	m.M = unsafe.Pointer(unsafe.SliceData(m.Memory))
