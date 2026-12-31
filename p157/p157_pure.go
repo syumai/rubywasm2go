@@ -157,7 +157,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 25588928 {
+	if n == 25589056 {
 		goto p
 	}
 	u = *(*int32)(unsafe.Add(a, uint32(n)+52))
@@ -168,7 +168,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 25588928)
+	Fn5106(m, h, 25589056)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -208,7 +208,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25217236)
+	Fn5107(m, c, 25217303)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -225,1066 +225,201 @@ t:
 	for {
 	}
 }
-func Fn181(m *base.Module, l0 int32) int32 {
+func Fn246(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
 	a := m.M
-	var f, C, D, E, F, G, k, H, I, J, c, e, p, K, L, N int32
-	var O, P, Q, R, l, S, d, T, U, q, r, s, g, h, V, n int32
-	var t, W, u, X, Y, Z, v, aa, w, ab, x, i, j, ac, y, ad int32
-	var ae, z, A, B, af, ag, ah, ai, aj, ak, o, al, am, an int32
+	var f, x, y, z, A, B, g, C, D, E, F, c, p, q, r, G int32
+	var H, I, J, K, L, N, i, O, P, s, Q, j, d, R, S, T int32
+	var U, V, W, X, e, k, Y, t, Z, u, aa, ab, l, ac, n, ad int32
+	var ae, af, o, ag, ah, ai, v, w, aj, ak, al, am, an, ao, h, ap int32
+	var aq, ar int32
+	_ = ag
 	f = 0
-	C = m.G1
-	if C == 2 {
+	x = m.G1
+	if x == 2 {
 		goto c
 	}
 	c = l0
-	e = f
 	p = f
+	q = f
+	r = f
 d:
-	K = m.G1
-	if K == 2 {
+	G = m.G1
+	if G == 2 {
 		goto e
 	}
-	l = f
+	i = f
 f:
-	S = m.G1
-	if S != 0 {
+	O = m.G1
+	if O == 0 {
 		goto g
 	}
-	d = base.B2i32(c == 0)
+	j = p
+	d = q
 h:
-	T = m.G1
-	if T == 0 {
+	R = m.G1
+	if R == 0 {
 		goto i
 	}
-	s = f
-	g = e
-	h = d
+	e = j
+	k = r
 j:
-	V = m.G1
-	if V == 0 {
+	Y = m.G1
+	if e != 0 {
 		goto k
 	}
+	t = 1
 l:
-	W = m.G1
-	u = 0
-	if base.B2i32(W == u)|base.B2i32(l == u) != 0 {
+	if t != 0 {
 		goto m
 	}
+	n = e
 n:
-	Y = m.G1
-	if Y == 0 {
+	ad = m.G1
+	if ad == 0 {
 		goto o
 	}
 p:
-	Z = m.G1
-	if Z == 0 {
+	af = m.G1
+	if base.B2i32(af == 0)|base.B2i32(i == 1) != 0 {
 		goto q
 	}
-	i = g
-	j = h
 a:
-	ac = m.G1
-	if base.B2i32(ac == 0)|base.B2i32(l == 1) != 0 {
+	ai = m.G1
+	if ai == 0 {
 		goto r
 	}
 s:
-	ae = m.G1
-	if ae == 0 {
-		goto t
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	D = m.G2
-	E = m.G2
-	F = *(*int32)(unsafe.Add(a, uint32(E)))
-	*(*int32)(unsafe.Add(a, uint32(D))) = F - 12
-	G = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(G)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	J = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	c = H
-	e = J
-	p = I
-	goto d
-b:
-	af = m.G2
-	ag = *(*int32)(unsafe.Add(a, uint32(af)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = B
-	ah = m.G2
-	ai = m.G2
-	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
-	*(*int32)(unsafe.Add(a, uint32(ah))) = aj + 4
-	ak = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(ak)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = c
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = A
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = z
-	al = m.G2
-	am = m.G2
-	an = *(*int32)(unsafe.Add(a, uint32(am)))
-	*(*int32)(unsafe.Add(a, uint32(al))) = an + 12
-	m.StepsLeft = b
-	return 0
-e:
-	L = m.G2
-	N = m.G2
-	O = *(*int32)(unsafe.Add(a, uint32(N)))
-	*(*int32)(unsafe.Add(a, uint32(L))) = O - 4
-	P = m.G2
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	R = *(*int32)(unsafe.Add(a, uint32(Q)))
-	l = R
-	goto f
-g:
-	d = p
-	goto h
-i:
-	if d != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	if c&3 != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	U = *(*int32)(unsafe.Add(a, uint32(c)))
-	if U&31 != 12 {
-		i = e
-		j = d
-		goto a
-	}
-	q = *(*int32)(unsafe.Add(a, uint32(c)+16))
-	r = q & -2
-	s = r
-	g = q
-	h = r
-	goto j
-k:
-	n = s
-u:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if n == 25588992 {
-		goto p
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
-	if t != 0 {
-		n = t
-		goto u
-	}
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Fn5091(m, h, 25588992)
-	a = m.M
-	b = m.StepsLeft
-	X = m.G1
-	if X == 1 {
-		z = g
-		A = h
-		B = 0
-		goto b
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	v = c + 20
-	if g&1 != 0 {
-		goto v
-	}
-	aa = *(*int32)(unsafe.Add(a, uint32(v)))
-	w = aa
-w:
-	ab = int32(*(*uint8)(unsafe.Add(a, uint32(w)+39)))
-	if ab != 0 {
-		goto x
-	}
-	x = 0
-y:
-	m.StepsLeft = b
-	return x
-v:
-	w = v
-	goto w
-x:
-	x = 6
-	goto y
-r:
-	m.StepsLeft = b - 1
-	Fn5092(m, c, 25258656)
-	a = m.M
-	b = m.StepsLeft
-	y = 1
-	ad = m.G1
-	if ad == y {
-		z = i
-		A = j
-		B = y
-		goto b
-	}
-	goto s
-t:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn183(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var f, C, D, E, F, G, k, H, I, J, c, e, p, K, L, N int32
-	var O, P, Q, R, l, S, d, T, U, q, r, s, g, h, V, n int32
-	var t, W, u, X, Y, Z, v, aa, w, ab, x, i, j, ac, y, ad int32
-	var ae, z, A, B, af, ag, ah, ai, aj, ak, o, al, am, an int32
-	f = 0
-	C = m.G1
-	if C == 2 {
-		goto c
-	}
-	c = l0
-	e = f
-	p = f
-d:
-	K = m.G1
-	if K == 2 {
-		goto e
-	}
-	l = f
-f:
-	S = m.G1
-	if S != 0 {
-		goto g
-	}
-	d = base.B2i32(c == 0)
-h:
-	T = m.G1
-	if T == 0 {
-		goto i
-	}
-	s = f
-	g = e
-	h = d
-j:
-	V = m.G1
-	if V == 0 {
-		goto k
-	}
-l:
-	W = m.G1
-	u = 0
-	if base.B2i32(W == u)|base.B2i32(l == u) != 0 {
-		goto m
-	}
-n:
-	Y = m.G1
-	if Y == 0 {
-		goto o
-	}
-p:
-	Z = m.G1
-	if Z == 0 {
-		goto q
-	}
-	i = g
-	j = h
-a:
-	ac = m.G1
-	if base.B2i32(ac == 0)|base.B2i32(l == 1) != 0 {
-		goto r
-	}
-s:
-	ae = m.G1
-	if ae == 0 {
-		goto t
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	D = m.G2
-	E = m.G2
-	F = *(*int32)(unsafe.Add(a, uint32(E)))
-	*(*int32)(unsafe.Add(a, uint32(D))) = F - 12
-	G = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(G)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	J = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	c = H
-	e = J
-	p = I
-	goto d
-b:
-	af = m.G2
-	ag = *(*int32)(unsafe.Add(a, uint32(af)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = B
-	ah = m.G2
-	ai = m.G2
-	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
-	*(*int32)(unsafe.Add(a, uint32(ah))) = aj + 4
-	ak = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(ak)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = c
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = A
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = z
-	al = m.G2
-	am = m.G2
-	an = *(*int32)(unsafe.Add(a, uint32(am)))
-	*(*int32)(unsafe.Add(a, uint32(al))) = an + 12
-	m.StepsLeft = b
-	return 0
-e:
-	L = m.G2
-	N = m.G2
-	O = *(*int32)(unsafe.Add(a, uint32(N)))
-	*(*int32)(unsafe.Add(a, uint32(L))) = O - 4
-	P = m.G2
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	R = *(*int32)(unsafe.Add(a, uint32(Q)))
-	l = R
-	goto f
-g:
-	d = p
-	goto h
-i:
-	if d != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	if c&3 != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	U = *(*int32)(unsafe.Add(a, uint32(c)))
-	if U&31 != 12 {
-		i = e
-		j = d
-		goto a
-	}
-	q = *(*int32)(unsafe.Add(a, uint32(c)+16))
-	r = q & -2
-	s = r
-	g = q
-	h = r
-	goto j
-k:
-	n = s
-u:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if n == 25588992 {
-		goto p
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
-	if t != 0 {
-		n = t
-		goto u
-	}
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Fn5091(m, h, 25588992)
-	a = m.M
-	b = m.StepsLeft
-	X = m.G1
-	if X == 1 {
-		z = g
-		A = h
-		B = 0
-		goto b
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	v = c + 20
-	if g&1 != 0 {
-		goto v
-	}
-	aa = *(*int32)(unsafe.Add(a, uint32(v)))
-	w = aa
-w:
-	ab = int32(*(*uint8)(unsafe.Add(a, uint32(w)+40)))
-	if ab != 0 {
-		goto x
-	}
-	x = 0
-y:
-	m.StepsLeft = b
-	return x
-v:
-	w = v
-	goto w
-x:
-	x = 6
-	goto y
-r:
-	m.StepsLeft = b - 1
-	Fn5092(m, c, 25258656)
-	a = m.M
-	b = m.StepsLeft
-	y = 1
-	ad = m.G1
-	if ad == y {
-		z = i
-		A = j
-		B = y
-		goto b
-	}
-	goto s
-t:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn245(m *base.Module, l0 int32, l1 int32) {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var O, am, an, ao, ap, aq, v, ar, as, at, w, c, P, au, av, aw int32
-	var ax, ay, az, aA, d, aB, aC, k, aD, Q, aE, aF, R, aG, aH, f int32
-	var aI, S, aJ, aK, aL, aM, aN, x, aO, aP, aQ, y, z, T, aR, aS int32
-	var aT, aU, aV, aW, aX, A, aY, aZ, g, a0, l, n, a1, U, a2, a3 int32
-	var V, a4, o, a5, B, a6, a7, W, a8, X, Y, a9, ba, bb, bc, bd int32
-	var be, C, bf, bg, bh, Z, aa, bi, e, bj, ab, bk, bl, bm, bn, bo int32
-	var D, bp, bq, br, p, q, ac, bs, bt, bu, bv, bw, bx, by, ad, bz int32
-	var bA, r, bB, bC, s, bD, ae, bE, bF, E, bG, af, bH, bI, bJ, bK int32
-	var bL, bM, bN, F, bO, bP, bQ, ag, bR, t, bS, bT, bU, bV, bW, bX int32
-	var G, bY, bZ, b0, u, H, I, b1, b2, b3, b4, b5, b6, b7, J, b8 int32
-	var ah, b9, ca, cb, ai, cc, cd, aj, ce, cf, cg, ch, ci, cj, K, ck int32
-	var cl, cm, cn, co, cp, cq, cr, cs, ct, cu, cv, L, cw, cx, cy, cz int32
-	var cA, cB, cC, cD, ak, cE, cF, cG, cH, cI, cJ, cK, al, cL, cM, cN int32
-	var cO, cP, cQ, cR, h, i, j, cS, cT, cU, cV, cW, cX, N, cY, cZ int32
-	var c0 int32
-	_ = cb
-	O = 0
-	am = m.G1
-	if am == 2 {
-		goto g
-	}
-	w = l0
-	c = l1
-	P = O
-h:
-	au = m.G1
-	if au == 2 {
-		goto i
-	}
-	d = O
-j:
-	aB = m.G1
-	if aB == 0 {
-		goto k
-	}
-	k = P
-l:
-	aD = m.G1
-	Q = 0
-	if base.B2i32(aD == Q)|base.B2i32(d == Q) != 0 {
-		goto m
-	}
-	R = k
-n:
-	aG = m.G1
-	if aG == 0 {
-		goto o
-	}
-	f = R
-p:
-	aI = m.G1
-	if base.B2i32(aI == 0)|base.B2i32(d == 1) != 0 {
-		goto q
-	}
-	e = c
-r:
-	bj = m.G1
-	if base.B2i32(bj == 0)|base.B2i32(d == 2) != 0 {
-		goto s
-	}
-	t = f
-t:
-	bS = m.G1
-	if base.B2i32(bS == 0)|base.B2i32(d == 3) != 0 {
-		goto u
-	}
-v:
-	co = m.G1
-	if base.B2i32(co == 0)|base.B2i32(d == 4) != 0 {
-		goto w
-	}
-x:
-	cR = m.G1
-	if cR == 0 {
-		goto y
-	}
 	m.StepsLeft = b
 	return
-g:
-	an = m.G2
+c:
+	y = m.G2
+	z = m.G2
+	A = *(*int32)(unsafe.Add(a, uint32(z)))
+	*(*int32)(unsafe.Add(a, uint32(y))) = A - 16
+	B = m.G2
+	g = *(*int32)(unsafe.Add(a, uint32(B)))
+	C = *(*int32)(unsafe.Add(a, uint32(g)))
+	D = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	E = *(*int32)(unsafe.Add(a, uint32(g)+12))
+	F = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	c = C
+	p = F
+	q = D
+	r = E
+	goto d
+b:
+	aj = m.G2
+	ak = *(*int32)(unsafe.Add(a, uint32(aj)))
+	*(*int32)(unsafe.Add(a, uint32(ak))) = w
+	al = m.G2
+	am = m.G2
+	an = *(*int32)(unsafe.Add(a, uint32(am)))
+	*(*int32)(unsafe.Add(a, uint32(al))) = an + 4
 	ao = m.G2
-	ap = *(*int32)(unsafe.Add(a, uint32(ao)))
-	*(*int32)(unsafe.Add(a, uint32(an))) = ap - 12
+	h = *(*int32)(unsafe.Add(a, uint32(ao)))
+	*(*int32)(unsafe.Add(a, uint32(h))) = c
+	*(*int32)(unsafe.Add(a, uint32(h)+4)) = v
+	*(*int32)(unsafe.Add(a, uint32(h)+8)) = d
+	*(*int32)(unsafe.Add(a, uint32(h)+12)) = k
+	ap = m.G2
 	aq = m.G2
-	v = *(*int32)(unsafe.Add(a, uint32(aq)))
-	ar = *(*int32)(unsafe.Add(a, uint32(v)))
-	as = *(*int32)(unsafe.Add(a, uint32(v)+8))
-	at = *(*int32)(unsafe.Add(a, uint32(v)+4))
-	w = ar
-	c = at
-	P = as
-	goto h
-a:
-	cS = m.G2
-	cT = *(*int32)(unsafe.Add(a, uint32(cS)))
-	*(*int32)(unsafe.Add(a, uint32(cT))) = j
-	cU = m.G2
-	cV = m.G2
-	cW = *(*int32)(unsafe.Add(a, uint32(cV)))
-	*(*int32)(unsafe.Add(a, uint32(cU))) = cW + 4
-	cX = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(cX)))
-	*(*int32)(unsafe.Add(a, uint32(N))) = w
-	*(*int32)(unsafe.Add(a, uint32(N)+4)) = h
-	*(*int32)(unsafe.Add(a, uint32(N)+8)) = i
-	cY = m.G2
-	cZ = m.G2
-	c0 = *(*int32)(unsafe.Add(a, uint32(cZ)))
-	*(*int32)(unsafe.Add(a, uint32(cY))) = c0 + 12
+	ar = *(*int32)(unsafe.Add(a, uint32(aq)))
+	*(*int32)(unsafe.Add(a, uint32(ap))) = ar + 16
 	m.StepsLeft = b
 	return
+e:
+	H = m.G2
+	I = m.G2
+	J = *(*int32)(unsafe.Add(a, uint32(I)))
+	*(*int32)(unsafe.Add(a, uint32(H))) = J - 4
+	K = m.G2
+	L = *(*int32)(unsafe.Add(a, uint32(K)))
+	N = *(*int32)(unsafe.Add(a, uint32(L)))
+	i = N
+	goto f
+g:
+	P = m.G0
+	s = P - 16
+	m.G0 = s
+	Q = int32(*(*uint8)(unsafe.Add(a, uint32(c)+13)))
+	j = Q
+	d = s
+	goto h
 i:
-	av = m.G2
-	aw = m.G2
-	ax = *(*int32)(unsafe.Add(a, uint32(aw)))
-	*(*int32)(unsafe.Add(a, uint32(av))) = ax - 4
-	ay = m.G2
-	az = *(*int32)(unsafe.Add(a, uint32(ay)))
-	aA = *(*int32)(unsafe.Add(a, uint32(az)))
-	d = aA
-	goto j
-k:
-	aC = *(*int32)(unsafe.Add(a, _consts[0]))
-	k = aC
-	goto l
-m:
-	m.StepsLeft = b - 1
-	aE = Fn4608(m, c, k)
-	a = m.M
-	b = m.StepsLeft
-	aF = m.G1
-	if aF == 1 {
-		h = c
-		i = k
-		j = 0
+	if j != 0 {
 		goto a
 	}
-	R = aE
+	S = 1
+	*(*uint8)(unsafe.Add(a, uint32(c)+13)) = uint8(S)
+	T = *(*int32)(unsafe.Add(a, uint32(c)+4))
+	U = *(*int32)(unsafe.Add(a, uint32(T)+8))
+	V = int32(*(*uint8)(unsafe.Add(a, uint32(U)+36)))
+	if V != 0 {
+		goto a
+	}
+	W = *(*int32)(unsafe.Add(a, _consts[0]))
+	X = *(*int32)(unsafe.Add(a, _consts[1]))
+	e = X
+	k = W
+	goto j
+k:
+	t = Y
+	goto l
+m:
+	Z = m.G1
+	u = 0
+	if base.B2i32(Z == u)|base.B2i32(i == u) != 0 {
+		goto t
+	}
+	l = e
+u:
+	ac = m.G1
+	if ac == 0 {
+		goto v
+	}
+w:
+	n = l
 	goto n
+t:
+	m.StepsLeft = b - 1
+	aa = Fn9977(m, 25247014, 18)
+	a = m.M
+	b = m.StepsLeft
+	ab = m.G1
+	if ab == 1 {
+		v = e
+		w = 0
+		goto b
+	}
+	l = aa
+	goto u
+v:
+	*(*int32)(unsafe.Add(a, _consts[1])) = l
+	goto w
 o:
-	aH = *(*int32)(unsafe.Add(a, _consts[1]))
-	f = aH
+	ae = *(*int32)(unsafe.Add(a, uint32(c)))
+	*(*int32)(unsafe.Add(a, uint32(d))) = ae
 	goto p
 q:
-	S = 0
-	aJ = m.G1
-	if aJ == 2 {
-		goto z
-	}
-	y = f
-	z = c
-	T = S
-A:
-	aR = m.G1
-	if aR == 2 {
-		goto B
-	}
-	A = S
-C:
-	aY = m.G1
-	if aY == 0 {
-		goto D
-	}
-	l = z
-	n = T
-E:
-	a1 = m.G1
-	U = 0
-	if base.B2i32(a1 == U)|base.B2i32(A == U) != 0 {
-		goto F
-	}
-	V = l
-G:
-	a4 = m.G1
-	if a4 != 0 {
-		goto H
-	}
-	o = n + 8
-I:
-	a5 = m.G1
-	if base.B2i32(a5 == 0)|base.B2i32(A == 1) != 0 {
-		goto J
-	}
-	W = o
-K:
-	a8 = m.G1
-	if a8 == 0 {
-		goto L
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-b:
-	aa = 1
-	bi = m.G1
-	if bi == aa {
-		h = c
-		i = f
-		j = aa
-		goto a
-	}
-	e = Z
-	goto r
-z:
-	aK = m.G2
-	aL = m.G2
-	aM = *(*int32)(unsafe.Add(a, uint32(aL)))
-	*(*int32)(unsafe.Add(a, uint32(aK))) = aM - 12
-	aN = m.G2
-	x = *(*int32)(unsafe.Add(a, uint32(aN)))
-	aO = *(*int32)(unsafe.Add(a, uint32(x)))
-	aP = *(*int32)(unsafe.Add(a, uint32(x)+8))
-	aQ = *(*int32)(unsafe.Add(a, uint32(x)+4))
-	y = aO
-	z = aQ
-	T = aP
-	goto A
-c:
-	a9 = m.G2
-	ba = *(*int32)(unsafe.Add(a, uint32(a9)))
-	*(*int32)(unsafe.Add(a, uint32(ba))) = Y
-	bb = m.G2
-	bc = m.G2
-	bd = *(*int32)(unsafe.Add(a, uint32(bc)))
-	*(*int32)(unsafe.Add(a, uint32(bb))) = bd + 4
-	be = m.G2
-	C = *(*int32)(unsafe.Add(a, uint32(be)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = y
-	*(*int32)(unsafe.Add(a, uint32(C)+4)) = X
-	*(*int32)(unsafe.Add(a, uint32(C)+8)) = n
-	bf = m.G2
-	bg = m.G2
-	bh = *(*int32)(unsafe.Add(a, uint32(bg)))
-	*(*int32)(unsafe.Add(a, uint32(bf))) = bh + 12
-	Z = 0
-	goto b
-B:
-	aS = m.G2
-	aT = m.G2
-	aU = *(*int32)(unsafe.Add(a, uint32(aT)))
-	*(*int32)(unsafe.Add(a, uint32(aS))) = aU - 4
-	aV = m.G2
-	aW = *(*int32)(unsafe.Add(a, uint32(aV)))
-	aX = *(*int32)(unsafe.Add(a, uint32(aW)))
-	A = aX
-	goto C
-D:
-	aZ = m.G0
-	g = aZ - 16
-	m.G0 = g
-	*(*int32)(unsafe.Add(a, uint32(g)+8)) = z
+	o = 1
 	m.StepsLeft = b - 1
-	a0 = Fn11109(m)
+	ag = Fn10865(m, k, n, o, d)
 	a = m.M
 	b = m.StepsLeft
-	*(*int32)(unsafe.Add(a, uint32(g)+12)) = a0
-	l = g + 8
-	n = g
-	goto E
-F:
-	m.StepsLeft = b - 1
-	a2 = Fn9584(m, l)
-	a = m.M
-	b = m.StepsLeft
-	a3 = m.G1
-	if a3 == 1 {
-		X = l
-		Y = 0
-		goto c
+	ah = m.G1
+	if ah == o {
+		v = n
+		w = o
+		goto b
 	}
-	V = a2
-	goto G
-H:
-	o = V
-	goto I
-J:
-	B = 1
-	m.StepsLeft = b - 1
-	a6 = Fn7628(m, B, o, y)
-	a = m.M
-	b = m.StepsLeft
-	a7 = m.G1
-	if a7 == B {
-		X = o
-		Y = B
-		goto c
-	}
-	W = a6
-	goto K
-L:
-	m.G0 = n + 16
-	Z = W
-	goto b
-s:
-	ab = 0
-	bk = m.G1
-	if bk == 2 {
-		goto M
-	}
-	p = 28476252
-	q = 25186396
-	ac = ab
-N:
-	bs = m.G1
-	if bs == 2 {
-		goto O
-	}
-	ad = ab
-P:
-	bz = m.G1
-	if bz == 0 {
-		goto Q
-	}
-	r = ac
-R:
-	bB = m.G1
-	if bB == 0 {
-		goto S
-	}
-	s = r
-T:
-	bD = m.G1
-	ae = 0
-	if base.B2i32(bD == ae)|base.B2i32(ad == ae) != 0 {
-		goto U
-	}
-	E = s
-V:
-	bG = m.G1
-	if bG == 0 {
-		goto W
-	}
-X:
-	af = E
-Y:
-	bH = m.G1
-	if bH == 0 {
-		goto Z
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-d:
-	bR = m.G1
-	if bR == 1 {
-		h = e
-		i = f
-		j = 2
-		goto a
-	}
-	t = ag
-	goto t
-M:
-	bl = m.G2
-	bm = m.G2
-	bn = *(*int32)(unsafe.Add(a, uint32(bm)))
-	*(*int32)(unsafe.Add(a, uint32(bl))) = bn - 12
-	bo = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(bo)))
-	bp = *(*int32)(unsafe.Add(a, uint32(D)))
-	bq = *(*int32)(unsafe.Add(a, uint32(D)+4))
-	br = *(*int32)(unsafe.Add(a, uint32(D)+8))
-	p = bp
-	q = bq
-	ac = br
-	goto N
-aa:
-	bI = m.G2
-	bJ = *(*int32)(unsafe.Add(a, uint32(bI)))
-	*(*int32)(unsafe.Add(a, uint32(bJ))) = 0
-	bK = m.G2
-	bL = m.G2
-	bM = *(*int32)(unsafe.Add(a, uint32(bL)))
-	*(*int32)(unsafe.Add(a, uint32(bK))) = bM + 4
-	bN = m.G2
-	F = *(*int32)(unsafe.Add(a, uint32(bN)))
-	*(*int32)(unsafe.Add(a, uint32(F))) = p
-	*(*int32)(unsafe.Add(a, uint32(F)+4)) = q
-	*(*int32)(unsafe.Add(a, uint32(F)+8)) = s
-	bO = m.G2
-	bP = m.G2
-	bQ = *(*int32)(unsafe.Add(a, uint32(bP)))
-	*(*int32)(unsafe.Add(a, uint32(bO))) = bQ + 12
-	ag = 0
-	goto d
-O:
-	bt = m.G2
-	bu = m.G2
-	bv = *(*int32)(unsafe.Add(a, uint32(bu)))
-	*(*int32)(unsafe.Add(a, uint32(bt))) = bv - 4
-	bw = m.G2
-	bx = *(*int32)(unsafe.Add(a, uint32(bw)))
-	by = *(*int32)(unsafe.Add(a, uint32(bx)))
-	ad = by
-	goto P
-Q:
-	bA = *(*int32)(unsafe.Add(a, uint32(p)))
-	r = bA
-	goto R
-S:
-	if r != 0 {
-		af = r
-		goto Y
-	}
-	m.StepsLeft = b - 1
-	bC = Fn12693(m, q)
-	a = m.M
-	b = m.StepsLeft
-	s = bC
-	goto T
-U:
-	m.StepsLeft = b - 1
-	bE = Fn9962(m, q, s)
-	a = m.M
-	b = m.StepsLeft
-	bF = m.G1
-	if bF == 1 {
-		goto aa
-	}
-	E = bE
-	goto V
-W:
-	*(*int32)(unsafe.Add(a, uint32(p))) = E
-	goto X
-Z:
-	ag = af
-	goto d
-u:
-	bT = m.G1
-	if bT == 2 {
-		goto ab
-	}
-	u = e
-	H = t
-	I = w
-ac:
-	b1 = m.G1
-	if b1 == 2 {
-		goto ad
-	}
-	J = 0
-ae:
-	b8 = m.G1
-	ah = 0
-	if base.B2i32(b8 == ah)|base.B2i32(J == ah) != 0 {
-		goto af
-	}
-ag:
-	ca = m.G1
-	if base.B2i32(ca == 0)|base.B2i32(J == 1) != 0 {
-		goto ah
-	}
-ai:
-	cd = m.G1
-	if cd == 0 {
-		goto e
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-e:
-	cn = m.G1
-	if cn == 1 {
-		h = e
-		i = t
-		j = 3
-		goto a
-	}
-	goto v
-ab:
-	bU = m.G2
-	bV = m.G2
-	bW = *(*int32)(unsafe.Add(a, uint32(bV)))
-	*(*int32)(unsafe.Add(a, uint32(bU))) = bW - 12
-	bX = m.G2
-	G = *(*int32)(unsafe.Add(a, uint32(bX)))
-	bY = *(*int32)(unsafe.Add(a, uint32(G)))
-	bZ = *(*int32)(unsafe.Add(a, uint32(G)+4))
-	b0 = *(*int32)(unsafe.Add(a, uint32(G)+8))
-	u = bY
-	H = bZ
-	I = b0
-	goto ac
-f:
-	ce = m.G2
-	cf = *(*int32)(unsafe.Add(a, uint32(ce)))
-	*(*int32)(unsafe.Add(a, uint32(cf))) = aj
-	cg = m.G2
-	ch = m.G2
-	ci = *(*int32)(unsafe.Add(a, uint32(ch)))
-	*(*int32)(unsafe.Add(a, uint32(cg))) = ci + 4
-	cj = m.G2
-	K = *(*int32)(unsafe.Add(a, uint32(cj)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = u
-	*(*int32)(unsafe.Add(a, uint32(K)+4)) = H
-	*(*int32)(unsafe.Add(a, uint32(K)+8)) = I
-	ck = m.G2
-	cl = m.G2
-	cm = *(*int32)(unsafe.Add(a, uint32(cl)))
-	*(*int32)(unsafe.Add(a, uint32(ck))) = cm + 12
-	goto e
-ad:
-	b2 = m.G2
-	b3 = m.G2
-	b4 = *(*int32)(unsafe.Add(a, uint32(b3)))
-	*(*int32)(unsafe.Add(a, uint32(b2))) = b4 - 4
-	b5 = m.G2
-	b6 = *(*int32)(unsafe.Add(a, uint32(b5)))
-	b7 = *(*int32)(unsafe.Add(a, uint32(b6)))
-	J = b7
-	goto ae
-af:
-	m.StepsLeft = b - 1
-	Fn10674(m, u)
-	a = m.M
-	b = m.StepsLeft
-	b9 = m.G1
-	if b9 == 1 {
-		aj = 0
-		goto f
-	}
-	goto ag
-ah:
-	m.StepsLeft = b - 1
-	cb = Fn10678(m, u, H, I)
-	a = m.M
-	b = m.StepsLeft
-	ai = 1
-	cc = m.G1
-	if cc == ai {
-		aj = ai
-		goto f
-	}
-	goto ai
-w:
-	cp = m.G1
-	if cp == 2 {
-		goto aj
-	}
-	L = e
-ak:
-	cw = m.G1
-	cx = m.G1
-	if cx == 2 {
-		goto al
-	}
-	ak = 0
-am:
-	if base.B2i32(cw == 0)|base.B2i32(ak == 0) != 0 {
-		goto an
-	}
-ao:
-	cF = m.G1
-	if cF == 0 {
-		goto ap
-	}
-aq:
-	cQ = m.G1
-	if cQ == 1 {
-		h = e
-		i = t
-		j = 4
-		goto a
-	}
-	goto x
-aj:
-	cq = m.G2
-	cr = m.G2
-	cs = *(*int32)(unsafe.Add(a, uint32(cr)))
-	*(*int32)(unsafe.Add(a, uint32(cq))) = cs - 4
-	ct = m.G2
-	cu = *(*int32)(unsafe.Add(a, uint32(ct)))
-	cv = *(*int32)(unsafe.Add(a, uint32(cu)))
-	L = cv
-	goto ak
-ar:
-	cG = m.G2
-	cH = *(*int32)(unsafe.Add(a, uint32(cG)))
-	*(*int32)(unsafe.Add(a, uint32(cH))) = 0
-	cI = m.G2
-	cJ = m.G2
-	cK = *(*int32)(unsafe.Add(a, uint32(cJ)))
-	al = 4
-	*(*int32)(unsafe.Add(a, uint32(cI))) = cK + al
-	cL = m.G2
-	cM = *(*int32)(unsafe.Add(a, uint32(cL)))
-	*(*int32)(unsafe.Add(a, uint32(cM))) = L
-	cN = m.G2
-	cO = m.G2
-	cP = *(*int32)(unsafe.Add(a, uint32(cO)))
-	*(*int32)(unsafe.Add(a, uint32(cN))) = cP + al
-	goto aq
-al:
-	cy = m.G2
-	cz = m.G2
-	cA = *(*int32)(unsafe.Add(a, uint32(cz)))
-	*(*int32)(unsafe.Add(a, uint32(cy))) = cA - 4
-	cB = m.G2
-	cC = *(*int32)(unsafe.Add(a, uint32(cB)))
-	cD = *(*int32)(unsafe.Add(a, uint32(cC)))
-	ak = cD
-	goto am
-an:
-	m.StepsLeft = b - 1
-	Fn5249(m, L, 6, 10)
-	a = m.M
-	b = m.StepsLeft
-	cE = m.G1
-	if cE == 1 {
-		goto ar
-	}
-	goto ao
-ap:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-y:
-	base.Wasm_trap_unreachable()
-	for {
-	}
+	goto a
+r:
+	m.G0 = d + 16
+	goto s
 }
 func Fn270(m *base.Module, l0 int32) {
 	b := m.StepsLeft
@@ -1423,7 +558,7 @@ u:
 		goto a
 	}
 	m.StepsLeft = b - 1
-	Fn12710(m, i)
+	Fn12725(m, i)
 	a = m.M
 	b = m.StepsLeft
 	e = i
@@ -1435,7 +570,7 @@ t:
 		goto a
 	}
 	m.StepsLeft = b - 1
-	Fn12710(m, h)
+	Fn12725(m, h)
 	a = m.M
 	b = m.StepsLeft
 	e = h
@@ -1518,14 +653,14 @@ z:
 	d = ai - 16
 	m.G0 = d
 	*(*int32)(unsafe.Add(a, uint32(d)+12)) = 586
-	*(*int32)(unsafe.Add(a, uint32(d)+8)) = 25258392
-	*(*int32)(unsafe.Add(a, uint32(d)+4)) = 25298981
-	*(*int32)(unsafe.Add(a, uint32(d))) = 25236463
+	*(*int32)(unsafe.Add(a, uint32(d)+8)) = 25258493
+	*(*int32)(unsafe.Add(a, uint32(d)+4)) = 25299098
+	*(*int32)(unsafe.Add(a, uint32(d))) = 25236564
 	j = d
 	goto A
 B:
 	m.StepsLeft = b - 1
-	ak = Fn12645(m, 28475392, 25402282, j)
+	ak = Fn12660(m, 28479104, 25402416, j)
 	a = m.M
 	b = m.StepsLeft
 	al = m.G1
@@ -1535,7 +670,7 @@ B:
 	goto C
 D:
 	m.StepsLeft = b - 1
-	Fn12498(m)
+	Fn12513(m)
 	a = m.M
 	b = m.StepsLeft
 	base.Wasm_trap_unreachable()
@@ -1554,7 +689,7 @@ m:
 	goto n
 p:
 	m.StepsLeft = b - 1
-	Fn12710(m, y)
+	Fn12725(m, y)
 	a = m.M
 	b = m.StepsLeft
 	goto b
@@ -1567,7 +702,7 @@ q:
 	*(*int64)(unsafe.Add(a, uint32(c))) = f
 	goto r
 }
-func Fn323(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn334(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -1694,7 +829,7 @@ f:
 	goto g
 h:
 	m.StepsLeft = b - 1
-	aa = Fn322(m, f, g, g)
+	aa = Fn333(m, f, g, g)
 	a = m.M
 	b = m.StepsLeft
 	ab = m.G1
@@ -1724,7 +859,7 @@ l:
 	goto m
 n:
 	m.StepsLeft = b - 1
-	Fn5051(m, h, 25183916, 0)
+	Fn5066(m, h, 25183966, 0)
 	a = m.M
 	b = m.StepsLeft
 	w = 1
@@ -1745,7 +880,7 @@ r:
 	goto s
 t:
 	m.StepsLeft = b - 1
-	Fn5051(m, i, 25250720, 0)
+	Fn5066(m, i, 25250821, 0)
 	a = m.M
 	b = m.StepsLeft
 	am = m.G1
@@ -1878,7 +1013,7 @@ E:
 	goto F
 G:
 	m.StepsLeft = b - 1
-	Fn11468(m, 4775, 1024, 2, 5)
+	Fn11483(m, 4786, 1024, 2, 5)
 	a = m.M
 	b = m.StepsLeft
 	aI = m.G1
@@ -1902,7 +1037,7 @@ U:
 	goto N
 T:
 	m.StepsLeft = b - 1
-	Fn11468(m, 4776, 2048, 2, 5)
+	Fn11483(m, 4787, 2048, 2, 5)
 	a = m.M
 	b = m.StepsLeft
 	F = 1
@@ -1927,7 +1062,7 @@ W:
 	goto c
 V:
 	m.StepsLeft = b - 1
-	Fn11468(m, 4777, 8, q, 5)
+	Fn11483(m, 4788, 8, q, 5)
 	a = m.M
 	b = m.StepsLeft
 	aQ = m.G1
@@ -1942,7 +1077,7 @@ z:
 	m.StepsLeft = b
 	return I
 }
-func Fn749(m *base.Module) int32 {
+func Fn760(m *base.Module) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -2095,7 +1230,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if o == 25612656 {
+	if o == 25614832 {
 		goto p
 	}
 	v = *(*int32)(unsafe.Add(a, uint32(o)+52))
@@ -2106,7 +1241,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, g, 25612656)
+	Fn5106(m, g, 25614832)
 	a = m.M
 	b = m.StepsLeft
 	Y = m.G1
@@ -2136,7 +1271,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25241899)
+	Fn5107(m, c, 25242000)
 	a = m.M
 	b = m.StepsLeft
 	z = 1
@@ -2153,7 +1288,7 @@ t:
 	for {
 	}
 }
-func Fn760(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn771(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.StepsLeft
 	if a < 0 {
 		a = base.StepsOut(m, a)
@@ -2181,7 +1316,7 @@ b:
 	e = q
 d:
 	m.StepsLeft = a - 1
-	c = Fn12707(m, int32(int64(int32(4)<<(uint(e)%32))+int64(int32(20))))
+	c = Fn12722(m, int32(int64(int32(4)<<(uint(e)%32))+int64(int32(20))))
 	b = m.M
 	a = m.StepsLeft
 	if c == 0 {
@@ -2227,7 +1362,7 @@ i:
 a:
 	*(*int32)(unsafe.Add(b, uint32(c)+16)) = p
 	m.StepsLeft = a - 1
-	Fn12710(m, l0)
+	Fn12725(m, l0)
 	b = m.M
 	a = m.StepsLeft
 	m.StepsLeft = a
@@ -2252,7 +1387,7 @@ j:
 	goto d
 e:
 	m.StepsLeft = a - 1
-	Fn12710(m, l0)
+	Fn12725(m, l0)
 	b = m.M
 	a = m.StepsLeft
 	m.StepsLeft = a
@@ -2288,7 +1423,7 @@ m:
 	B = z
 	goto n
 }
-func Fn824(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn835(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -2428,7 +1563,7 @@ A:
 	goto l
 z:
 	m.StepsLeft = b - 1
-	au = Fn7422(m, e)
+	au = Fn7437(m, e)
 	a = m.M
 	b = m.StepsLeft
 	av = m.G1
@@ -2516,7 +1651,7 @@ q:
 	if aA == 2 {
 		goto L
 	}
-	n = 25253134
+	n = 25253235
 M:
 	aH = m.G1
 	if aH == 2 {
@@ -2589,7 +1724,7 @@ N:
 	goto O
 P:
 	m.StepsLeft = b - 1
-	aP = Fn5183(m, n)
+	aP = Fn5198(m, n)
 	a = m.M
 	b = m.StepsLeft
 	aQ = m.G1
@@ -2602,7 +1737,7 @@ P:
 	goto Q
 R:
 	m.StepsLeft = b - 1
-	Fn5225(m, t)
+	Fn5240(m, t)
 	a = m.M
 	b = m.StepsLeft
 	J = 1
@@ -2724,7 +1859,7 @@ Z:
 ab:
 	w = 1
 	m.StepsLeft = b - 1
-	bq = Fn4189(m, o, w, w)
+	bq = Fn4204(m, o, w, w)
 	a = m.M
 	b = m.StepsLeft
 	br = m.G1
@@ -2763,7 +1898,7 @@ y:
 	m.StepsLeft = b
 	return ab
 }
-func Fn904(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
+func Fn915(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
 	h := m.StepsLeft
 	e := m.M
 	var n, p, o, a, b, c, q, r, s, t, u, x, v, g, d, f int32
@@ -2905,7 +2040,7 @@ h:
 	i = d ^ 57344
 	goto i
 }
-func Fn999(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn1010(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -3050,7 +2185,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	ay = Fn9399(m, t, j, u)
+	ay = Fn9414(m, t, j, u)
 	a = m.M
 	b = m.StepsLeft
 	az = m.G1
@@ -3201,7 +2336,7 @@ x:
 z:
 	P = 0
 	m.StepsLeft = b - 1
-	Fn5051(m, o, 25235150, P)
+	Fn5066(m, o, 25235251, P)
 	a = m.M
 	b = m.StepsLeft
 	aV = m.G1
@@ -3221,11 +2356,11 @@ B:
 D:
 	aY = *(*int32)(unsafe.Add(a, _consts[13]))
 	m.StepsLeft = b - 1
-	aZ = Fn12693(m, f)
+	aZ = Fn12708(m, f)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	a0 = Fn4594(m)
+	a0 = Fn4609(m)
 	a = m.M
 	b = m.StepsLeft
 	B = aZ
@@ -3234,7 +2369,7 @@ D:
 	goto E
 F:
 	m.StepsLeft = b - 1
-	a2 = Fn9489(m, D, f, B, C)
+	a2 = Fn9504(m, D, f, B, C)
 	a = m.M
 	b = m.StepsLeft
 	Q = 1
@@ -3257,359 +2392,7 @@ s:
 	m.StepsLeft = b
 	return g
 }
-func Fn1001(m *base.Module, l0 int32, l1 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var i, ac, ad, ae, af, ag, d, ah, ai, aj, ak, al, E, j, F, G int32
-	var H, am, an, ao, ap, aq, ar, as, q, at, au, I, J, e, r, s int32
-	var c, av, aw, t, u, ax, K, ay, az, v, aA, L, N, w, aB, k int32
-	var aC, aD, aE, aF, aG, l, aH, aI, aJ, aK, n, x, y, z, aL, aM int32
-	var aN, aO, aP, aQ, aR, A, aS, aT, o, aU, O, P, aV, aW, f, aX int32
-	var aY, aZ, a0, B, C, D, a1, a2, Q, a3, R, a4, S, T, U, V int32
-	var W, a5, a6, a7, a8, a9, ba, p, bb, bc, bd, X, Y, be, Z, g int32
-	var bf, aa, ab, bg, bh, bi, bj, bk, bl, h, bm, bn, bo int32
-	i = 0
-	ac = m.G1
-	if ac == 2 {
-		goto e
-	}
-	E = l0
-	j = l1
-	F = i
-	G = i
-	H = i
-f:
-	am = m.G1
-	if am == 2 {
-		goto g
-	}
-	q = i
-h:
-	at = m.G1
-	if at == 0 {
-		goto i
-	}
-	e = E
-	r = F
-	s = G
-	c = H
-j:
-	av = m.G1
-	if av == 0 {
-		goto k
-	}
-	t = r
-	u = s
-l:
-	ax = m.G1
-	K = 0
-	if base.B2i32(ax == K)|base.B2i32(q == K) != 0 {
-		goto m
-	}
-	v = j
-n:
-	aA = m.G1
-	if aA == 0 {
-		goto o
-	}
-	w = v
-p:
-	aB = m.G1
-	if base.B2i32(aB == 0)|base.B2i32(q == 1) != 0 {
-		goto q
-	}
-	Z = c
-r:
-	g = Z
-a:
-	bf = m.G1
-	if bf == 0 {
-		goto s
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-e:
-	ad = m.G2
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(ad))) = af - 20
-	ag = m.G2
-	d = *(*int32)(unsafe.Add(a, uint32(ag)))
-	ah = *(*int32)(unsafe.Add(a, uint32(d)))
-	ai = *(*int32)(unsafe.Add(a, uint32(d)+8))
-	aj = *(*int32)(unsafe.Add(a, uint32(d)+12))
-	ak = *(*int32)(unsafe.Add(a, uint32(d)+16))
-	al = *(*int32)(unsafe.Add(a, uint32(d)+4))
-	E = ah
-	j = al
-	F = ai
-	G = aj
-	H = ak
-	goto f
-b:
-	bg = m.G2
-	bh = *(*int32)(unsafe.Add(a, uint32(bg)))
-	*(*int32)(unsafe.Add(a, uint32(bh))) = ab
-	bi = m.G2
-	bj = m.G2
-	bk = *(*int32)(unsafe.Add(a, uint32(bj)))
-	*(*int32)(unsafe.Add(a, uint32(bi))) = bk + 4
-	bl = m.G2
-	h = *(*int32)(unsafe.Add(a, uint32(bl)))
-	*(*int32)(unsafe.Add(a, uint32(h))) = e
-	*(*int32)(unsafe.Add(a, uint32(h)+4)) = aa
-	*(*int32)(unsafe.Add(a, uint32(h)+8)) = t
-	*(*int32)(unsafe.Add(a, uint32(h)+12)) = u
-	*(*int32)(unsafe.Add(a, uint32(h)+16)) = c
-	bm = m.G2
-	bn = m.G2
-	bo = *(*int32)(unsafe.Add(a, uint32(bn)))
-	*(*int32)(unsafe.Add(a, uint32(bm))) = bo + 20
-	m.StepsLeft = b
-	return 0
-g:
-	an = m.G2
-	ao = m.G2
-	ap = *(*int32)(unsafe.Add(a, uint32(ao)))
-	*(*int32)(unsafe.Add(a, uint32(an))) = ap - 4
-	aq = m.G2
-	ar = *(*int32)(unsafe.Add(a, uint32(aq)))
-	as = *(*int32)(unsafe.Add(a, uint32(ar)))
-	q = as
-	goto h
-i:
-	au = m.G0
-	I = au - 16
-	m.G0 = I
-	J = *(*int32)(unsafe.Add(a, _consts[11]))
-	e = I
-	r = J
-	s = base.B2i32(J == 0)
-	c = 2
-	goto j
-k:
-	if s != 0 {
-		g = c
-		goto a
-	}
-	aw = *(*int32)(unsafe.Add(a, uint32(r)+12))
-	t = aw
-	u = e + 12
-	goto l
-m:
-	m.StepsLeft = b - 1
-	ay = Fn9399(m, t, j, u)
-	a = m.M
-	b = m.StepsLeft
-	az = m.G1
-	if az == 1 {
-		aa = j
-		ab = 0
-		goto b
-	}
-	v = ay
-	goto n
-o:
-	if v == 0 {
-		g = c
-		goto a
-	}
-	L = *(*int32)(unsafe.Add(a, uint32(e)+12))
-	if L == 0 {
-		g = c
-		goto a
-	}
-	N = *(*int32)(unsafe.Add(a, uint32(L)+20))
-	if N == 0 {
-		g = c
-		goto a
-	}
-	w = N
-	goto p
-q:
-	k = 0
-	aC = m.G1
-	if aC == 2 {
-		goto t
-	}
-	n = w
-	x = k
-	y = k
-	z = k
-u:
-	aL = m.G1
-	if aL == 2 {
-		goto v
-	}
-	A = k
-w:
-	aS = m.G1
-	if aS == 0 {
-		goto x
-	}
-	o = n
-y:
-	aU = m.G1
-	O = 0
-	if base.B2i32(aU == O)|base.B2i32(A == O) != 0 {
-		goto z
-	}
-A:
-	aW = m.G1
-	if aW == 0 {
-		goto B
-	}
-	f = o
-C:
-	aX = m.G1
-	if aX == 0 {
-		goto D
-	}
-	B = x
-	C = y
-	D = z
-E:
-	a1 = m.G1
-	if base.B2i32(a1 == 0)|base.B2i32(A == 1) != 0 {
-		goto F
-	}
-	R = f
-G:
-	a4 = m.G1
-	if a4 == 0 {
-		goto H
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	Y = 1
-	be = m.G1
-	if be == Y {
-		aa = w
-		ab = Y
-		goto b
-	}
-	Z = X
-	goto r
-t:
-	aD = m.G2
-	aE = m.G2
-	aF = *(*int32)(unsafe.Add(a, uint32(aE)))
-	*(*int32)(unsafe.Add(a, uint32(aD))) = aF - 16
-	aG = m.G2
-	l = *(*int32)(unsafe.Add(a, uint32(aG)))
-	aH = *(*int32)(unsafe.Add(a, uint32(l)))
-	aI = *(*int32)(unsafe.Add(a, uint32(l)+4))
-	aJ = *(*int32)(unsafe.Add(a, uint32(l)+8))
-	aK = *(*int32)(unsafe.Add(a, uint32(l)+12))
-	n = aH
-	x = aK
-	y = aI
-	z = aJ
-	goto u
-d:
-	a5 = m.G2
-	a6 = *(*int32)(unsafe.Add(a, uint32(a5)))
-	*(*int32)(unsafe.Add(a, uint32(a6))) = W
-	a7 = m.G2
-	a8 = m.G2
-	a9 = *(*int32)(unsafe.Add(a, uint32(a8)))
-	*(*int32)(unsafe.Add(a, uint32(a7))) = a9 + 4
-	ba = m.G2
-	p = *(*int32)(unsafe.Add(a, uint32(ba)))
-	*(*int32)(unsafe.Add(a, uint32(p))) = S
-	*(*int32)(unsafe.Add(a, uint32(p)+4)) = U
-	*(*int32)(unsafe.Add(a, uint32(p)+8)) = V
-	*(*int32)(unsafe.Add(a, uint32(p)+12)) = T
-	bb = m.G2
-	bc = m.G2
-	bd = *(*int32)(unsafe.Add(a, uint32(bc)))
-	*(*int32)(unsafe.Add(a, uint32(bb))) = bd + 16
-	X = 0
-	goto c
-v:
-	aM = m.G2
-	aN = m.G2
-	aO = *(*int32)(unsafe.Add(a, uint32(aN)))
-	*(*int32)(unsafe.Add(a, uint32(aM))) = aO - 4
-	aP = m.G2
-	aQ = *(*int32)(unsafe.Add(a, uint32(aP)))
-	aR = *(*int32)(unsafe.Add(a, uint32(aQ)))
-	A = aR
-	goto w
-x:
-	if n != 0 {
-		f = n
-		goto C
-	}
-	aT = *(*int32)(unsafe.Add(a, _consts[12]))
-	o = aT
-	goto y
-z:
-	P = 0
-	m.StepsLeft = b - 1
-	Fn5051(m, o, 25235150, P)
-	a = m.M
-	b = m.StepsLeft
-	aV = m.G1
-	if aV == 1 {
-		S = o
-		T = x
-		U = y
-		V = z
-		W = P
-		goto d
-	}
-	goto A
-B:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-D:
-	aY = *(*int32)(unsafe.Add(a, _consts[13]))
-	m.StepsLeft = b - 1
-	aZ = Fn12693(m, f)
-	a = m.M
-	b = m.StepsLeft
-	m.StepsLeft = b - 1
-	a0 = Fn4594(m)
-	a = m.M
-	b = m.StepsLeft
-	B = aZ
-	C = a0
-	D = aY
-	goto E
-F:
-	m.StepsLeft = b - 1
-	a2 = Fn9489(m, D, f, B, C)
-	a = m.M
-	b = m.StepsLeft
-	Q = 1
-	a3 = m.G1
-	if a3 == Q {
-		S = f
-		T = B
-		U = C
-		V = D
-		W = Q
-		goto d
-	}
-	R = a2
-	goto G
-H:
-	X = R
-	goto c
-s:
-	m.G0 = e + 16
-	m.StepsLeft = b
-	return g
-}
-func Fn1039(m *base.Module, l0 int32, l1 int32) {
+func Fn1050(m *base.Module, l0 int32, l1 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -3747,7 +2530,7 @@ k:
 	if A != 0 {
 		goto v
 	}
-	B = 25226874
+	B = 25226975
 w:
 	j = B
 	goto l
@@ -3846,11 +2629,11 @@ z:
 	goto A
 B:
 	m.StepsLeft = b - 1
-	aB = Fn12693(m, f)
+	aB = Fn12708(m, f)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	aC = Fn4628(m)
+	aC = Fn4643(m)
 	a = m.M
 	b = m.StepsLeft
 	q = aB
@@ -3859,7 +2642,7 @@ B:
 D:
 	H = 0
 	m.StepsLeft = b - 1
-	aE = Fn9961(m, f, q, r, H)
+	aE = Fn9976(m, f, q, r, H)
 	a = m.M
 	b = m.StepsLeft
 	aF = m.G1
@@ -3874,7 +2657,7 @@ F:
 o:
 	if g&1 == 0 {
 		m.StepsLeft = b - 1
-		aS = Fn9970(m, g)
+		aS = Fn9985(m, g)
 		a = m.M
 		b = m.StepsLeft
 		L = aS
@@ -3886,7 +2669,7 @@ o:
 	goto c
 q:
 	m.StepsLeft = b - 1
-	aU = Fn5989(m, h, d)
+	aU = Fn6004(m, h, d)
 	a = m.M
 	b = m.StepsLeft
 	N = 1
@@ -3913,7 +2696,7 @@ H:
 	goto I
 u:
 	m.StepsLeft = b - 1
-	aY = Fn6005(m, h, d, t)
+	aY = Fn6020(m, h, d, t)
 	a = m.M
 	b = m.StepsLeft
 	aZ = m.G1
@@ -3926,7 +2709,7 @@ u:
 	goto a
 	goto a
 }
-func Fn1136(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn1147(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -4052,7 +2835,7 @@ f:
 h:
 	t = 0
 	m.StepsLeft = b - 1
-	Fn7770(m, e, 25171932, t)
+	Fn7785(m, e, 25171932, t)
 	a = m.M
 	b = m.StepsLeft
 	U = m.G1
@@ -4099,7 +2882,7 @@ u:
 	goto v
 w:
 	m.StepsLeft = b - 1
-	Fn7770(m, e, 25297250, f)
+	Fn7785(m, e, 25297367, f)
 	a = m.M
 	b = m.StepsLeft
 	w = 1
@@ -4120,7 +2903,7 @@ y:
 	goto z
 p:
 	m.StepsLeft = b - 1
-	Fn7770(m, e, 25404256, 0)
+	Fn7785(m, e, 25404390, 0)
 	a = m.M
 	b = m.StepsLeft
 	ad = m.G1
@@ -4134,7 +2917,7 @@ r:
 	m.G0 = f + 16
 	goto s
 }
-func Fn1153(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+func Fn1164(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -4241,7 +3024,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	O = Fn7381(m, i, 82, 48, 4)
+	O = Fn7396(m, i, 82, 48, 4)
 	a = m.M
 	c = m.StepsLeft
 	P = m.G1
@@ -4275,7 +3058,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn1154(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+func Fn1165(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -4382,7 +3165,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	O = Fn7381(m, i, 83, 48, 4)
+	O = Fn7396(m, i, 83, 48, 4)
 	a = m.M
 	c = m.StepsLeft
 	P = m.G1
@@ -4416,7 +3199,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn1203(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn1214(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -4520,7 +3303,7 @@ d:
 	goto e
 f:
 	m.StepsLeft = c - 1
-	Fn1306(m, d, h)
+	Fn1317(m, d, h)
 	a = m.M
 	c = m.StepsLeft
 	N = m.G1
@@ -4536,7 +3319,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = c - 1
-	R = Fn7381(m, i, 103, 36, 4)
+	R = Fn7396(m, i, 103, 36, 4)
 	a = m.M
 	c = m.StepsLeft
 	p = 1
@@ -4570,7 +3353,7 @@ l:
 	m.StepsLeft = c
 	return b
 }
-func Fn1210(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+func Fn1221(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -4677,7 +3460,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	O = Fn7381(m, i, 90, 48, 4)
+	O = Fn7396(m, i, 90, 48, 4)
 	a = m.M
 	c = m.StepsLeft
 	P = m.G1
@@ -4711,7 +3494,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn1211(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+func Fn1222(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -4818,7 +3601,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	O = Fn7381(m, i, 91, 48, 4)
+	O = Fn7396(m, i, 91, 48, 4)
 	a = m.M
 	c = m.StepsLeft
 	P = m.G1
@@ -4852,7 +3635,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn1221(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn1232(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -4955,7 +3738,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	L = Fn7381(m, i, 79, 52, 4)
+	L = Fn7396(m, i, 79, 52, 4)
 	a = m.M
 	c = m.StepsLeft
 	N = m.G1
@@ -4992,7 +3775,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn1236(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn1247(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -5128,7 +3911,7 @@ m:
 		goto v
 	default:
 	}
-	P = 25312927
+	P = 25313044
 	switch c - 113 {
 	case 0:
 		p = P
@@ -5140,7 +3923,7 @@ m:
 	y = P
 	goto n
 w:
-	p = 25308355
+	p = 25308472
 	goto b
 v:
 	*(*int32)(unsafe.Add(a, uint32(n)+28)) = l2
@@ -5244,7 +4027,7 @@ B:
 	V = aS - 16
 	m.G0 = V
 	m.StepsLeft = b - 1
-	aT = Fn7379(m, c)
+	aT = Fn7394(m, c)
 	a = m.M
 	b = m.StepsLeft
 	o = aT
@@ -5258,7 +4041,7 @@ D:
 	goto E
 F:
 	m.StepsLeft = b - 1
-	Fn5081(m, 25297173, e)
+	Fn5096(m, 25297290, e)
 	a = m.M
 	b = m.StepsLeft
 	aW = m.G1
@@ -5284,7 +4067,7 @@ s:
 		goto L
 	}
 	q = w
-	r = 25207139
+	r = 25207206
 	g = d
 	aa = A
 	B = A
@@ -5406,7 +4189,7 @@ P:
 	goto Q
 R:
 	m.StepsLeft = b - 1
-	bv = Fn9381(m, r, g)
+	bv = Fn9396(m, r, g)
 	a = m.M
 	b = m.StepsLeft
 	bw = m.G1
@@ -5421,7 +4204,7 @@ R:
 	goto S
 T:
 	m.StepsLeft = b - 1
-	by = Fn1354(m, q)
+	by = Fn1365(m, q)
 	a = m.M
 	b = m.StepsLeft
 	bz = *(*int32)(unsafe.Add(a, _consts[14]))
@@ -5447,7 +4230,7 @@ ah:
 	goto Y
 ae:
 	m.StepsLeft = b - 1
-	bC = Fn9962(m, 25213077, 13)
+	bC = Fn9977(m, 25213144, 13)
 	a = m.M
 	b = m.StepsLeft
 	ad = 1
@@ -5470,7 +4253,7 @@ Z:
 ab:
 	ae = 1
 	m.StepsLeft = b - 1
-	bH = Fn10850(m, u, E, ae, h)
+	bH = Fn10865(m, u, E, ae, h)
 	a = m.M
 	b = m.StepsLeft
 	bI = m.G1
@@ -5484,7 +4267,7 @@ ab:
 	goto ac
 ad:
 	m.StepsLeft = b - 1
-	Fn1305(m, q)
+	Fn1316(m, q)
 	a = m.M
 	b = m.StepsLeft
 	m.G0 = h + 16
@@ -5493,7 +4276,7 @@ t:
 	m.G0 = d + 16
 	goto u
 }
-func Fn1265(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn1276(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -5594,7 +4377,7 @@ d:
 f:
 	o = 0
 	m.StepsLeft = c - 1
-	N = Fn1147(m, d, g, h, o, e)
+	N = Fn1158(m, d, g, h, o, e)
 	a = m.M
 	c = m.StepsLeft
 	O = m.G1
@@ -5612,7 +4395,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = c - 1
-	S = Fn7381(m, j, 11, 32, 4)
+	S = Fn7396(m, j, 11, 32, 4)
 	a = m.M
 	c = m.StepsLeft
 	p = 1
@@ -5647,7 +4430,7 @@ l:
 	m.StepsLeft = c
 	return b
 }
-func Fn1273(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+func Fn1284(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -5754,7 +4537,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	O = Fn7381(m, i, 23, 48, 4)
+	O = Fn7396(m, i, 23, 48, 4)
 	a = m.M
 	c = m.StepsLeft
 	P = m.G1
@@ -5788,7 +4571,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn1276(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+func Fn1287(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -5895,7 +4678,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	Q = Fn7381(m, j, 107, 40, 4)
+	Q = Fn7396(m, j, 107, 40, 4)
 	a = m.M
 	c = m.StepsLeft
 	R = m.G1
@@ -5943,7 +4726,7 @@ m:
 	r = h
 	goto n
 }
-func Fn1417(m *base.Module, l0 int32) int32 {
+func Fn1428(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -6093,7 +4876,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 25739512 {
+	if n == 25741688 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
@@ -6104,7 +4887,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 25739512)
+	Fn5106(m, h, 25741688)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -6144,7 +4927,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25217302)
+	Fn5107(m, c, 25217369)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -6161,7 +4944,7 @@ t:
 	for {
 	}
 }
-func Fn1419(m *base.Module, l0 int32) int32 {
+func Fn1430(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -6311,7 +5094,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 25739512 {
+	if n == 25741688 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
@@ -6322,7 +5105,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 25739512)
+	Fn5106(m, h, 25741688)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -6362,7 +5145,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25217302)
+	Fn5107(m, c, 25217369)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -6379,7 +5162,7 @@ t:
 	for {
 	}
 }
-func Fn1423(m *base.Module, l0 int32) int32 {
+func Fn1434(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -6529,7 +5312,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 25739512 {
+	if n == 25741688 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
@@ -6540,7 +5323,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 25739512)
+	Fn5106(m, h, 25741688)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -6580,7 +5363,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25217302)
+	Fn5107(m, c, 25217369)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -6597,217 +5380,7 @@ t:
 	for {
 	}
 }
-func Fn1431(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
-	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
-	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
-	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
-	f = 0
-	B = m.G1
-	if B == 2 {
-		goto c
-	}
-	c = l0
-	e = f
-	p = f
-d:
-	J = m.G1
-	if J == 2 {
-		goto e
-	}
-	l = f
-f:
-	R = m.G1
-	if R != 0 {
-		goto g
-	}
-	d = base.B2i32(c == 0)
-h:
-	S = m.G1
-	if S == 0 {
-		goto i
-	}
-	s = f
-	g = e
-	h = d
-j:
-	U = m.G1
-	if U == 0 {
-		goto k
-	}
-l:
-	V = m.G1
-	u = 0
-	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
-		goto m
-	}
-n:
-	X = m.G1
-	if X == 0 {
-		goto o
-	}
-p:
-	Y = m.G1
-	if Y == 0 {
-		goto q
-	}
-	i = g
-	j = h
-a:
-	ab = m.G1
-	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
-		goto r
-	}
-s:
-	ad = m.G1
-	if ad == 0 {
-		goto t
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
-	F = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(k)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	c = G
-	e = I
-	p = H
-	goto d
-b:
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(af))) = A
-	ag = m.G2
-	ah = m.G2
-	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
-	aj = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = c
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
-	m.StepsLeft = b
-	return 0
-e:
-	K = m.G2
-	L = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(L)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	l = Q
-	goto f
-g:
-	d = p
-	goto h
-i:
-	if d != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	if c&3 != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	T = *(*int32)(unsafe.Add(a, uint32(c)))
-	if T&31 != 12 {
-		i = e
-		j = d
-		goto a
-	}
-	q = *(*int32)(unsafe.Add(a, uint32(c)+16))
-	r = q & -2
-	s = r
-	g = q
-	h = r
-	goto j
-k:
-	n = s
-u:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if n == 25739512 {
-		goto p
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
-	if t != 0 {
-		n = t
-		goto u
-	}
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Fn5091(m, h, 25739512)
-	a = m.M
-	b = m.StepsLeft
-	W = m.G1
-	if W == 1 {
-		y = g
-		z = h
-		A = 0
-		goto b
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	v = c + 20
-	if g&1 != 0 {
-		goto v
-	}
-	Z = *(*int32)(unsafe.Add(a, uint32(v)))
-	w = Z
-w:
-	aa = *(*int32)(unsafe.Add(a, uint32(w)))
-	*(*int32)(unsafe.Add(a, uint32(aa)+264)) = 2
-	m.StepsLeft = b
-	return 2
-v:
-	w = v
-	goto w
-r:
-	m.StepsLeft = b - 1
-	Fn5092(m, c, 25217302)
-	a = m.M
-	b = m.StepsLeft
-	x = 1
-	ac = m.G1
-	if ac == x {
-		y = i
-		z = j
-		A = x
-		goto b
-	}
-	goto s
-t:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn1491(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn1502(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -6939,13 +5512,13 @@ m:
 	A = aV - z
 	m.G0 = A
 	m.StepsLeft = b - 1
-	ae = Fn11109(m)
+	ae = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(A)+12)) = ae
 	aW = *(*int32)(unsafe.Add(a, uint32(ae+8)))
 	m.StepsLeft = b - 1
-	aX = Fn10797(m, aW)
+	aX = Fn10812(m, aW)
 	a = m.M
 	b = m.StepsLeft
 	m.G0 = A + z
@@ -7107,7 +5680,7 @@ c:
 J:
 	H = 0
 	m.StepsLeft = b - 1
-	bj = Fn10850(m, c, 3473, H, H)
+	bj = Fn10865(m, c, 3473, H, H)
 	a = m.M
 	b = m.StepsLeft
 	bk = m.G1
@@ -7138,7 +5711,7 @@ f:
 	goto O
 P:
 	m.StepsLeft = b - 1
-	bp = Fn7610(m, c)
+	bp = Fn7625(m, c)
 	a = m.M
 	b = m.StepsLeft
 	al = 1
@@ -7164,7 +5737,7 @@ B:
 	if bE == 2 {
 		goto T
 	}
-	n = 25293452
+	n = 25293569
 	g = f
 	ar = r
 	as = r
@@ -7287,7 +5860,7 @@ X:
 	at = bW - 16
 	m.G0 = at
 	m.StepsLeft = b - 1
-	bX = Fn10992(m)
+	bX = Fn11007(m)
 	a = m.M
 	b = m.StepsLeft
 	bY = *(*int32)(unsafe.Add(a, uint32(bX)))
@@ -7303,7 +5876,7 @@ Z:
 	goto aa
 ab:
 	m.StepsLeft = b - 1
-	b1 = Fn11114(m, t)
+	b1 = Fn11129(m, t)
 	a = m.M
 	b = m.StepsLeft
 	b2 = m.G1
@@ -7323,7 +5896,7 @@ ad:
 	goto ae
 af:
 	m.StepsLeft = b - 1
-	b6 = Fn5059(m, 0, u, v, n, g)
+	b6 = Fn5074(m, 0, u, v, n, g)
 	a = m.M
 	b = m.StepsLeft
 	av = 1
@@ -7349,7 +5922,7 @@ ah:
 aj:
 	aw = 1
 	m.StepsLeft = b - 1
-	cc = Fn10969(m, P, Q, aw, R)
+	cc = Fn10984(m, P, Q, aw, R)
 	a = m.M
 	b = m.StepsLeft
 	cd = m.G1
@@ -7371,13 +5944,13 @@ s:
 	X = cq - az
 	m.G0 = X
 	m.StepsLeft = b - 1
-	aA = Fn11109(m)
+	aA = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(X)+12)) = aA
 	cr = *(*int32)(unsafe.Add(a, uint32(aA+8)))
 	m.StepsLeft = b - 1
-	cs = Fn10796(m, cr)
+	cs = Fn10811(m, cr)
 	a = m.M
 	b = m.StepsLeft
 	m.G0 = X + az
@@ -7385,7 +5958,7 @@ s:
 	goto t
 u:
 	m.StepsLeft = b - 1
-	cu = Fn7627(m, x, y, i, Y)
+	cu = Fn7642(m, x, y, i, Y)
 	a = m.M
 	b = m.StepsLeft
 	cv = m.G1
@@ -7401,7 +5974,7 @@ w:
 	m.StepsLeft = b
 	return aB
 }
-func Fn1493(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn1504(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -7523,7 +6096,7 @@ j:
 		goto u
 	}
 	c = g
-	d = 25743788
+	d = 25745964
 	i = n
 	I = n
 v:
@@ -7687,7 +6260,7 @@ O:
 	goto D
 E:
 	m.StepsLeft = b - 1
-	Fn5091(m, q, d)
+	Fn5106(m, q, d)
 	a = m.M
 	b = m.StepsLeft
 	aQ = m.G1
@@ -7722,7 +6295,7 @@ J:
 	goto K
 L:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, B)
+	Fn5107(m, c, B)
 	a = m.M
 	b = m.StepsLeft
 	R = 1
@@ -7758,7 +6331,7 @@ U:
 	goto o
 R:
 	m.StepsLeft = b - 1
-	bb = Fn5790(m, 24)
+	bb = Fn5805(m, 24)
 	a = m.M
 	b = m.StepsLeft
 	Y = 1
@@ -7853,7 +6426,7 @@ X:
 Z:
 	ab = 0
 	m.StepsLeft = b - 1
-	bu = Fn10952(m, E, F, ab)
+	bu = Fn10967(m, E, F, ab)
 	a = m.M
 	b = m.StepsLeft
 	bv = m.G1
@@ -7863,7 +6436,7 @@ Z:
 	goto aa
 r:
 	m.StepsLeft = b - 1
-	bI = Fn1546(m, l, x, g)
+	bI = Fn1557(m, l, x, g)
 	a = m.M
 	b = m.StepsLeft
 	bJ = m.G1
@@ -7878,7 +6451,7 @@ t:
 	m.StepsLeft = b
 	return ad
 }
-func Fn1513(m *base.Module, l0 int32) int32 {
+func Fn1524(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -8040,7 +6613,7 @@ p:
 	goto q
 r:
 	m.StepsLeft = b - 1
-	Fn9533(m, c)
+	Fn9548(m, c)
 	a = m.M
 	b = m.StepsLeft
 	ap = m.G1
@@ -8057,7 +6630,7 @@ t:
 		goto F
 	}
 	d = c
-	e = 25743788
+	e = 25745964
 	i = k
 	F = k
 G:
@@ -8222,7 +6795,7 @@ Z:
 	goto O
 P:
 	m.StepsLeft = b - 1
-	Fn5091(m, o, e)
+	Fn5106(m, o, e)
 	a = m.M
 	b = m.StepsLeft
 	aM = m.G1
@@ -8257,7 +6830,7 @@ U:
 	goto V
 W:
 	m.StepsLeft = b - 1
-	Fn5092(m, d, y)
+	Fn5107(m, d, y)
 	a = m.M
 	b = m.StepsLeft
 	O = 1
@@ -8284,7 +6857,7 @@ v:
 	return 1
 w:
 	m.StepsLeft = b - 1
-	Fn5195(m, g)
+	Fn5210(m, g)
 	a = m.M
 	b = m.StepsLeft
 	a7 = m.G1
@@ -8304,7 +6877,7 @@ A:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	Fn5051(m, z, 25238232, 0)
+	Fn5066(m, z, 25238333, 0)
 	a = m.M
 	b = m.StepsLeft
 	bc = m.G1
@@ -8319,7 +6892,7 @@ E:
 	for {
 	}
 }
-func Fn1535(m *base.Module, l0 int32) int32 {
+func Fn1546(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -8466,7 +7039,7 @@ n:
 		goto G
 	}
 	c = k
-	e = 25743788
+	e = 25745964
 	h = l
 	V = l
 H:
@@ -8631,7 +7204,7 @@ aa:
 	goto P
 Q:
 	m.StepsLeft = b - 1
-	Fn5091(m, p, e)
+	Fn5106(m, p, e)
 	a = m.M
 	b = m.StepsLeft
 	bg = m.G1
@@ -8666,7 +7239,7 @@ V:
 	goto W
 X:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, F)
+	Fn5107(m, c, F)
 	a = m.M
 	b = m.StepsLeft
 	ad = 1
@@ -8801,7 +7374,7 @@ ah:
 	goto ai
 aj:
 	m.StepsLeft = b - 1
-	bU = Fn4576(m, w)
+	bU = Fn4591(m, w)
 	a = m.M
 	b = m.StepsLeft
 	bV = m.G1
@@ -8949,7 +7522,7 @@ aA:
 aB:
 	cs = *(*int32)(unsafe.Add(a, _consts[20]))
 	m.StepsLeft = b - 1
-	N = Fn4009(m, cs, L)
+	N = Fn4024(m, cs, L)
 	a = m.M
 	b = m.StepsLeft
 	if N != 2 {
@@ -8960,7 +7533,7 @@ aB:
 	goto aC
 av:
 	m.StepsLeft = b - 1
-	Fn5081(m, 25183973, j)
+	Fn5096(m, 25184023, j)
 	a = m.M
 	b = m.StepsLeft
 	cu = m.G1
@@ -8985,7 +7558,7 @@ B:
 	goto C
 D:
 	m.StepsLeft = b - 1
-	Fn5051(m, R, 25238232, 0)
+	Fn5066(m, R, 25238333, 0)
 	a = m.M
 	b = m.StepsLeft
 	cL = m.G1
@@ -9001,2210 +7574,7 @@ F:
 	for {
 	}
 }
-func Fn1622(m *base.Module) {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var du, dv, dw, dx, dy, dz, dA, c, dB, ca, z, dC, dD, dE, dF, dG int32
-	var A, dH, dI, dJ, dK, dL, p, cb, cc, cd, ce, dM, dN, dO, dP, dQ int32
-	var dR, dS, ae, dT, dU, cf, dV, dW, dX, af, e, ag, ah, dY, ai, dZ int32
-	var cg, d0, a2, d1, d2, ch, d3, a3, d4, a4, d5, d6, d7, a5, ci, d8 int32
-	var d9, ea, a6, a7, a8, eb, ec, ed, ee, ef, eg, B, eh, ei, ej, ek int32
-	var el, C, em, en, eo, ep, eq, D, er, es, et, eu, ev, q, cj, ck int32
-	var cl, cm, ew, ex, ey, ez, eA, eB, eC, aj, eD, eE, cn, eF, eG, eH int32
-	var ak, f, al, am, eI, an, eJ, co, eK, a9, eL, eM, cp, eN, ba, eO int32
-	var bb, eP, eQ, eR, bc, cq, eS, eT, eU, bd, be, bf, eV, eW, eX, eY int32
-	var eZ, e0, E, e1, e2, e3, cr, e4, e5, F, e6, e7, e8, e9, fa, G int32
-	var fb, fc, fd, fe, ff, r, cs, ct, cu, cv, fg, fh, fi, fj, fk, fl int32
-	var fm, ao, fn, fo, cw, fp, fq, fr, ap, g, aq, ar, fs, as, ft, cx int32
-	var fu, bg, fv, fw, cy, fx, bh, fy, bi, fz, fA, fB, bj, cz, fC, fD int32
-	var fE, bk, bl, bm, fF, fG, fH, fI, fJ, fK, H, fL, fM, fN, fO, fP int32
-	var I, fQ, fR, fS, fT, fU, J, fV, fW, fX, fY, fZ, s, cA, cB, cC int32
-	var cD, f0, f1, f2, f3, f4, f5, f6, at, f7, f8, cE, f9, ga, gb, au int32
-	var h, av, aw, gc, ax, gd, cF, ge, bn, gf, gg, cG, gh, bo, gi, bp int32
-	var gj, gk, gl, bq, cH, gm, gn, gp, br, bs, bt, gq, gr, gs, gt, gu int32
-	var gv, K, gw, gx, gy, gz, gA, L, gB, gC, gD, gE, gF, N, gG, gH int32
-	var gI, gJ, gK, t, cI, cJ, cK, cL, gL, gM, gN, gO, gP, gQ, gR, ay int32
-	var gS, gT, cM, gU, gV, gW, az, i, aA, aB, gX, aC, gY, cN, gZ, bu int32
-	var g0, g1, cO, g2, bv, g3, bw, g4, g5, g6, bx, cP, g7, g8, g9, by int32
-	var bz, bA, ha, hb, hc, hd, he, hf, O, hg, hh, hi, hj, hk, P, hl int32
-	var hm, hn, ho, hp, Q, hq, hr, hs, ht, hu, u, cQ, cR, cS, cT, hv int32
-	var hw, hx, hy, hz, hA, hB, aD, hC, hD, cU, hE, hF, hG, aE, j, aF int32
-	var aG, hH, aH, hI, cV, hJ, bB, hK, hL, cW, hM, bC, hN, bD, hO, hP int32
-	var hQ, bE, cX, hR, hS, hT, bF, bG, bH, hU, hV, hW, hX, hY, hZ, R int32
-	var h0, h1, h2, h3, h4, S, h5, h6, h7, h8, h9, T, ia, ib, ic, id int32
-	var ie, v, cY, cZ, c0, c1, ig, ih, ii, ij, ik, il, im, aI, in, io int32
-	var c2, ip, iq, ir, aJ, k, aK, aL, is, aM, it, c3, iu, bI, iv, iw int32
-	var c4, ix, bJ, iy, bK, iz, iA, iB, bL, c5, iC, iD, iE, bM, bN, bO int32
-	var iF, iG, iH, iI, iJ, iK, U, iL, iM, iN, iO, iP, V, iQ, iR, iS int32
-	var iT, iU, W, iV, iW, iX, iY, iZ, w, c6, c7, c8, c9, i0, i1, i2 int32
-	var i3, i4, i5, i6, aN, i7, i8, da, i9, ja, jb, aO, l, aP, aQ, jc int32
-	var aR, jd, db, je, bP, jf, jg, dc, jh, bQ, ji, bR, jj, jk, jl, bS int32
-	var dd, jm, jn, jo, bT, bU, bV, jp, jq, jr, js, jt, ju, X, jv, jw int32
-	var jx, jy, jz, Y, jA, jB, jC, jD, jE, Z, jF, jG, jH, jI, jJ, x int32
-	var de, df, dg, dh, jK, jL, jM, jN, jO, jP, jQ, aS, jR, jS, di, jT int32
-	var jU, jV, aT, n, aU, aV, jW, aW, jX, dj, jY, bW, jZ, j0, dk, j1 int32
-	var bX, j2, bY, j3, j4, j5, bZ, dl, j6, j7, j8, b0, b1, b2, j9, ka int32
-	var kb, kc, kd, ke, aa, kf, kg, kh, ki, kj, ab, kk, kl, km, kn, ko int32
-	var ac, kp, kq, kr, ks, kt, y, dm, dn, do, dp, ku, kv, kw, kx, ky int32
-	var kz, kA, aX, kB, kC, dq, kD, kE, kF, aY, o, aZ, a0, kG, a1, kH int32
-	var dr, kI, b3, kJ, kK, ds, kL, b4, kM, b5, kN, kO, kP, b6, dt, kQ int32
-	var kR, kS, b7, b8, b9, kT, kU, kV, kW, kX, kY, ad, kZ, k0, k1, k2 int32
-	var d, k3, k4, k5, k6, k7 int32
-	du = m.G1
-	if du == 2 {
-		goto v
-	}
-	c = 0
-w:
-	dB = m.G1
-	ca = 0
-	if base.B2i32(dB == ca)|base.B2i32(c == ca) != 0 {
-		goto x
-	}
-y:
-	el = m.G1
-	if base.B2i32(el == 0)|base.B2i32(c == 1) != 0 {
-		goto z
-	}
-A:
-	e5 = m.G1
-	if base.B2i32(e5 == 0)|base.B2i32(c == 2) != 0 {
-		goto B
-	}
-C:
-	fP = m.G1
-	if base.B2i32(fP == 0)|base.B2i32(c == 3) != 0 {
-		goto D
-	}
-E:
-	gA = m.G1
-	if base.B2i32(gA == 0)|base.B2i32(c == 4) != 0 {
-		goto F
-	}
-G:
-	hk = m.G1
-	if base.B2i32(hk == 0)|base.B2i32(c == 5) != 0 {
-		goto H
-	}
-I:
-	h4 = m.G1
-	if base.B2i32(h4 == 0)|base.B2i32(c == 6) != 0 {
-		goto J
-	}
-K:
-	iP = m.G1
-	if base.B2i32(iP == 0)|base.B2i32(c == 7) != 0 {
-		goto L
-	}
-M:
-	jz = m.G1
-	if base.B2i32(jz == 0)|base.B2i32(c == 8) != 0 {
-		goto N
-	}
-O:
-	kj = m.G1
-	if base.B2i32(kj == 0)|base.B2i32(c == 9) != 0 {
-		goto P
-	}
-Q:
-	m.StepsLeft = b
-	return
-a:
-	k3 = m.G2
-	k4 = *(*int32)(unsafe.Add(a, uint32(k3)))
-	*(*int32)(unsafe.Add(a, uint32(k4))) = d
-	k5 = m.G2
-	k6 = m.G2
-	k7 = *(*int32)(unsafe.Add(a, uint32(k6)))
-	*(*int32)(unsafe.Add(a, uint32(k5))) = k7 + 4
-	m.StepsLeft = b
-	return
-v:
-	dv = m.G2
-	dw = m.G2
-	dx = *(*int32)(unsafe.Add(a, uint32(dw)))
-	*(*int32)(unsafe.Add(a, uint32(dv))) = dx - 4
-	dy = m.G2
-	dz = *(*int32)(unsafe.Add(a, uint32(dy)))
-	dA = *(*int32)(unsafe.Add(a, uint32(dz)))
-	c = dA
-	goto w
-x:
-	z = 0
-	dC = m.G1
-	if dC == 2 {
-		goto R
-	}
-	p = 25743916
-	cb = z
-	cc = z
-	cd = z
-	ce = z
-S:
-	dM = m.G1
-	if dM == 2 {
-		goto T
-	}
-	ae = z
-U:
-	dT = m.G1
-	if dT == 0 {
-		goto V
-	}
-	af = cb
-	e = cc
-	ag = cd
-	ah = ce
-W:
-	dY = m.G1
-	if dY == 0 {
-		goto X
-	}
-	ai = af
-Y:
-	dZ = m.G1
-	cg = 0
-	if base.B2i32(dZ == cg)|base.B2i32(ae == cg) != 0 {
-		goto Z
-	}
-aa:
-	a2 = ai
-ab:
-	d1 = m.G1
-	if base.B2i32(d1 == 0)|base.B2i32(ae == 1) != 0 {
-		goto ac
-	}
-	a3 = a2
-ad:
-	d4 = m.G1
-	if d4 == 0 {
-		goto ae
-	}
-	a5 = p
-	ci = a3
-af:
-	d8 = m.G1
-	if base.B2i32(d8 == 0)|base.B2i32(ae == 2) != 0 {
-		goto ag
-	}
-ah:
-	ea = m.G1
-	if ea == 0 {
-		goto ai
-	}
-l:
-	ek = m.G1
-	if ek == 1 {
-		d = 0
-		goto a
-	}
-	goto y
-R:
-	dD = m.G2
-	dE = m.G2
-	dF = *(*int32)(unsafe.Add(a, uint32(dE)))
-	*(*int32)(unsafe.Add(a, uint32(dD))) = dF - 20
-	dG = m.G2
-	A = *(*int32)(unsafe.Add(a, uint32(dG)))
-	dH = *(*int32)(unsafe.Add(a, uint32(A)))
-	dI = *(*int32)(unsafe.Add(a, uint32(A)+8))
-	dJ = *(*int32)(unsafe.Add(a, uint32(A)+12))
-	dK = *(*int32)(unsafe.Add(a, uint32(A)+16))
-	dL = *(*int32)(unsafe.Add(a, uint32(A)+4))
-	p = dH
-	cb = dL
-	cc = dI
-	cd = dJ
-	ce = dK
-	goto S
-b:
-	eb = m.G2
-	ec = *(*int32)(unsafe.Add(a, uint32(eb)))
-	*(*int32)(unsafe.Add(a, uint32(ec))) = a8
-	ed = m.G2
-	ee = m.G2
-	ef = *(*int32)(unsafe.Add(a, uint32(ee)))
-	*(*int32)(unsafe.Add(a, uint32(ed))) = ef + 4
-	eg = m.G2
-	B = *(*int32)(unsafe.Add(a, uint32(eg)))
-	*(*int32)(unsafe.Add(a, uint32(B))) = a6
-	*(*int32)(unsafe.Add(a, uint32(B)+4)) = a7
-	*(*int32)(unsafe.Add(a, uint32(B)+8)) = e
-	*(*int32)(unsafe.Add(a, uint32(B)+12)) = ag
-	*(*int32)(unsafe.Add(a, uint32(B)+16)) = ah
-	eh = m.G2
-	ei = m.G2
-	ej = *(*int32)(unsafe.Add(a, uint32(ei)))
-	*(*int32)(unsafe.Add(a, uint32(eh))) = ej + 20
-	goto l
-T:
-	dN = m.G2
-	dO = m.G2
-	dP = *(*int32)(unsafe.Add(a, uint32(dO)))
-	*(*int32)(unsafe.Add(a, uint32(dN))) = dP - 4
-	dQ = m.G2
-	dR = *(*int32)(unsafe.Add(a, uint32(dQ)))
-	dS = *(*int32)(unsafe.Add(a, uint32(dR)))
-	ae = dS
-	goto U
-V:
-	dU = m.G0
-	cf = dU - 16
-	m.G0 = cf
-	dV = *(*int32)(unsafe.Add(a, uint32(p+4)))
-	dW = *(*int32)(unsafe.Add(a, uint32(p)))
-	dX = *(*int32)(unsafe.Add(a, _consts[21]))
-	af = dX
-	e = cf
-	ag = dV
-	ah = dW
-	goto W
-X:
-	if af != 0 {
-		a2 = af
-		goto ab
-	}
-	ai = e + 12
-	goto Y
-Z:
-	m.StepsLeft = b - 1
-	Fn11452(m, ai)
-	a = m.M
-	b = m.StepsLeft
-	d0 = m.G1
-	if d0 == 1 {
-		a6 = p
-		a7 = ai
-		a8 = 0
-		goto b
-	}
-	goto aa
-ac:
-	m.StepsLeft = b - 1
-	d2 = Fn10465(m, ah, ag)
-	a = m.M
-	b = m.StepsLeft
-	ch = 1
-	d3 = m.G1
-	if d3 == ch {
-		a6 = p
-		a7 = a2
-		a8 = ch
-		goto b
-	}
-	a3 = d2
-	goto ad
-ae:
-	a4 = a3 + 12
-	d5 = *(*int32)(unsafe.Add(a, uint32(a4)))
-	if d5 != 0 {
-		*(*int32)(unsafe.Add(a, uint32(e))) = ah
-		*(*int32)(unsafe.Add(a, uint32(e)+4)) = ag
-		d7 = *(*int32)(unsafe.Add(a, _consts[12]))
-		a5 = d7
-		ci = a4
-		goto af
-	}
-	*(*int32)(unsafe.Add(a, uint32(a4))) = p
-	d6 = *(*int32)(unsafe.Add(a, _consts[21]))
-	if d6 == 0 {
-		goto aj
-	}
-ak:
-	m.G0 = e + 16
-	goto l
-aj:
-	m.StepsLeft = b - 1
-	Fn11456(m, e+12)
-	a = m.M
-	b = m.StepsLeft
-	goto ak
-ag:
-	m.StepsLeft = b - 1
-	Fn5051(m, a5, 25289732, e)
-	a = m.M
-	b = m.StepsLeft
-	d9 = m.G1
-	if d9 == 1 {
-		a6 = a5
-		a7 = ci
-		a8 = 2
-		goto b
-	}
-	goto ah
-ai:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-z:
-	C = 0
-	em = m.G1
-	if em == 2 {
-		goto al
-	}
-	q = 25744008
-	cj = C
-	ck = C
-	cl = C
-	cm = C
-am:
-	ew = m.G1
-	if ew == 2 {
-		goto an
-	}
-	aj = C
-ao:
-	eD = m.G1
-	if eD == 0 {
-		goto ap
-	}
-	ak = cj
-	f = ck
-	al = cl
-	am = cm
-aq:
-	eI = m.G1
-	if eI == 0 {
-		goto ar
-	}
-	an = ak
-as:
-	eJ = m.G1
-	co = 0
-	if base.B2i32(eJ == co)|base.B2i32(aj == co) != 0 {
-		goto at
-	}
-au:
-	a9 = an
-av:
-	eL = m.G1
-	if base.B2i32(eL == 0)|base.B2i32(aj == 1) != 0 {
-		goto aw
-	}
-	ba = a9
-ax:
-	eO = m.G1
-	if eO == 0 {
-		goto ay
-	}
-	bc = q
-	cq = ba
-az:
-	eS = m.G1
-	if base.B2i32(eS == 0)|base.B2i32(aj == 2) != 0 {
-		goto aA
-	}
-aB:
-	eU = m.G1
-	if eU == 0 {
-		goto aC
-	}
-m:
-	cr = 1
-	e4 = m.G1
-	if e4 == cr {
-		d = cr
-		goto a
-	}
-	goto A
-al:
-	en = m.G2
-	eo = m.G2
-	ep = *(*int32)(unsafe.Add(a, uint32(eo)))
-	*(*int32)(unsafe.Add(a, uint32(en))) = ep - 20
-	eq = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(eq)))
-	er = *(*int32)(unsafe.Add(a, uint32(D)))
-	es = *(*int32)(unsafe.Add(a, uint32(D)+8))
-	et = *(*int32)(unsafe.Add(a, uint32(D)+12))
-	eu = *(*int32)(unsafe.Add(a, uint32(D)+16))
-	ev = *(*int32)(unsafe.Add(a, uint32(D)+4))
-	q = er
-	cj = ev
-	ck = es
-	cl = et
-	cm = eu
-	goto am
-c:
-	eV = m.G2
-	eW = *(*int32)(unsafe.Add(a, uint32(eV)))
-	*(*int32)(unsafe.Add(a, uint32(eW))) = bf
-	eX = m.G2
-	eY = m.G2
-	eZ = *(*int32)(unsafe.Add(a, uint32(eY)))
-	*(*int32)(unsafe.Add(a, uint32(eX))) = eZ + 4
-	e0 = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(e0)))
-	*(*int32)(unsafe.Add(a, uint32(E))) = bd
-	*(*int32)(unsafe.Add(a, uint32(E)+4)) = be
-	*(*int32)(unsafe.Add(a, uint32(E)+8)) = f
-	*(*int32)(unsafe.Add(a, uint32(E)+12)) = al
-	*(*int32)(unsafe.Add(a, uint32(E)+16)) = am
-	e1 = m.G2
-	e2 = m.G2
-	e3 = *(*int32)(unsafe.Add(a, uint32(e2)))
-	*(*int32)(unsafe.Add(a, uint32(e1))) = e3 + 20
-	goto m
-an:
-	ex = m.G2
-	ey = m.G2
-	ez = *(*int32)(unsafe.Add(a, uint32(ey)))
-	*(*int32)(unsafe.Add(a, uint32(ex))) = ez - 4
-	eA = m.G2
-	eB = *(*int32)(unsafe.Add(a, uint32(eA)))
-	eC = *(*int32)(unsafe.Add(a, uint32(eB)))
-	aj = eC
-	goto ao
-ap:
-	eE = m.G0
-	cn = eE - 16
-	m.G0 = cn
-	eF = *(*int32)(unsafe.Add(a, uint32(q+4)))
-	eG = *(*int32)(unsafe.Add(a, uint32(q)))
-	eH = *(*int32)(unsafe.Add(a, _consts[21]))
-	ak = eH
-	f = cn
-	al = eF
-	am = eG
-	goto aq
-ar:
-	if ak != 0 {
-		a9 = ak
-		goto av
-	}
-	an = f + 12
-	goto as
-at:
-	m.StepsLeft = b - 1
-	Fn11452(m, an)
-	a = m.M
-	b = m.StepsLeft
-	eK = m.G1
-	if eK == 1 {
-		bd = q
-		be = an
-		bf = 0
-		goto c
-	}
-	goto au
-aw:
-	m.StepsLeft = b - 1
-	eM = Fn10465(m, am, al)
-	a = m.M
-	b = m.StepsLeft
-	cp = 1
-	eN = m.G1
-	if eN == cp {
-		bd = q
-		be = a9
-		bf = cp
-		goto c
-	}
-	ba = eM
-	goto ax
-ay:
-	bb = ba + 12
-	eP = *(*int32)(unsafe.Add(a, uint32(bb)))
-	if eP != 0 {
-		*(*int32)(unsafe.Add(a, uint32(f))) = am
-		*(*int32)(unsafe.Add(a, uint32(f)+4)) = al
-		eR = *(*int32)(unsafe.Add(a, _consts[12]))
-		bc = eR
-		cq = bb
-		goto az
-	}
-	*(*int32)(unsafe.Add(a, uint32(bb))) = q
-	eQ = *(*int32)(unsafe.Add(a, _consts[21]))
-	if eQ == 0 {
-		goto aD
-	}
-aE:
-	m.G0 = f + 16
-	goto m
-aD:
-	m.StepsLeft = b - 1
-	Fn11456(m, f+12)
-	a = m.M
-	b = m.StepsLeft
-	goto aE
-aA:
-	m.StepsLeft = b - 1
-	Fn5051(m, bc, 25289732, f)
-	a = m.M
-	b = m.StepsLeft
-	eT = m.G1
-	if eT == 1 {
-		bd = bc
-		be = cq
-		bf = 2
-		goto c
-	}
-	goto aB
-aC:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-B:
-	F = 0
-	e6 = m.G1
-	if e6 == 2 {
-		goto aF
-	}
-	r = 25744100
-	cs = F
-	ct = F
-	cu = F
-	cv = F
-aG:
-	fg = m.G1
-	if fg == 2 {
-		goto aH
-	}
-	ao = F
-aI:
-	fn = m.G1
-	if fn == 0 {
-		goto aJ
-	}
-	ap = cs
-	g = ct
-	aq = cu
-	ar = cv
-aK:
-	fs = m.G1
-	if fs == 0 {
-		goto aL
-	}
-	as = ap
-aM:
-	ft = m.G1
-	cx = 0
-	if base.B2i32(ft == cx)|base.B2i32(ao == cx) != 0 {
-		goto aN
-	}
-aO:
-	bg = as
-aP:
-	fv = m.G1
-	if base.B2i32(fv == 0)|base.B2i32(ao == 1) != 0 {
-		goto aQ
-	}
-	bh = bg
-aR:
-	fy = m.G1
-	if fy == 0 {
-		goto aS
-	}
-	bj = r
-	cz = bh
-aT:
-	fC = m.G1
-	if base.B2i32(fC == 0)|base.B2i32(ao == 2) != 0 {
-		goto aU
-	}
-aV:
-	fE = m.G1
-	if fE == 0 {
-		goto aW
-	}
-n:
-	fO = m.G1
-	if fO == 1 {
-		d = 2
-		goto a
-	}
-	goto C
-aF:
-	e7 = m.G2
-	e8 = m.G2
-	e9 = *(*int32)(unsafe.Add(a, uint32(e8)))
-	*(*int32)(unsafe.Add(a, uint32(e7))) = e9 - 20
-	fa = m.G2
-	G = *(*int32)(unsafe.Add(a, uint32(fa)))
-	fb = *(*int32)(unsafe.Add(a, uint32(G)))
-	fc = *(*int32)(unsafe.Add(a, uint32(G)+8))
-	fd = *(*int32)(unsafe.Add(a, uint32(G)+12))
-	fe = *(*int32)(unsafe.Add(a, uint32(G)+16))
-	ff = *(*int32)(unsafe.Add(a, uint32(G)+4))
-	r = fb
-	cs = ff
-	ct = fc
-	cu = fd
-	cv = fe
-	goto aG
-d:
-	fF = m.G2
-	fG = *(*int32)(unsafe.Add(a, uint32(fF)))
-	*(*int32)(unsafe.Add(a, uint32(fG))) = bm
-	fH = m.G2
-	fI = m.G2
-	fJ = *(*int32)(unsafe.Add(a, uint32(fI)))
-	*(*int32)(unsafe.Add(a, uint32(fH))) = fJ + 4
-	fK = m.G2
-	H = *(*int32)(unsafe.Add(a, uint32(fK)))
-	*(*int32)(unsafe.Add(a, uint32(H))) = bk
-	*(*int32)(unsafe.Add(a, uint32(H)+4)) = bl
-	*(*int32)(unsafe.Add(a, uint32(H)+8)) = g
-	*(*int32)(unsafe.Add(a, uint32(H)+12)) = aq
-	*(*int32)(unsafe.Add(a, uint32(H)+16)) = ar
-	fL = m.G2
-	fM = m.G2
-	fN = *(*int32)(unsafe.Add(a, uint32(fM)))
-	*(*int32)(unsafe.Add(a, uint32(fL))) = fN + 20
-	goto n
-aH:
-	fh = m.G2
-	fi = m.G2
-	fj = *(*int32)(unsafe.Add(a, uint32(fi)))
-	*(*int32)(unsafe.Add(a, uint32(fh))) = fj - 4
-	fk = m.G2
-	fl = *(*int32)(unsafe.Add(a, uint32(fk)))
-	fm = *(*int32)(unsafe.Add(a, uint32(fl)))
-	ao = fm
-	goto aI
-aJ:
-	fo = m.G0
-	cw = fo - 16
-	m.G0 = cw
-	fp = *(*int32)(unsafe.Add(a, uint32(r+4)))
-	fq = *(*int32)(unsafe.Add(a, uint32(r)))
-	fr = *(*int32)(unsafe.Add(a, _consts[21]))
-	ap = fr
-	g = cw
-	aq = fp
-	ar = fq
-	goto aK
-aL:
-	if ap != 0 {
-		bg = ap
-		goto aP
-	}
-	as = g + 12
-	goto aM
-aN:
-	m.StepsLeft = b - 1
-	Fn11452(m, as)
-	a = m.M
-	b = m.StepsLeft
-	fu = m.G1
-	if fu == 1 {
-		bk = r
-		bl = as
-		bm = 0
-		goto d
-	}
-	goto aO
-aQ:
-	m.StepsLeft = b - 1
-	fw = Fn10465(m, ar, aq)
-	a = m.M
-	b = m.StepsLeft
-	cy = 1
-	fx = m.G1
-	if fx == cy {
-		bk = r
-		bl = bg
-		bm = cy
-		goto d
-	}
-	bh = fw
-	goto aR
-aS:
-	bi = bh + 12
-	fz = *(*int32)(unsafe.Add(a, uint32(bi)))
-	if fz != 0 {
-		*(*int32)(unsafe.Add(a, uint32(g))) = ar
-		*(*int32)(unsafe.Add(a, uint32(g)+4)) = aq
-		fB = *(*int32)(unsafe.Add(a, _consts[12]))
-		bj = fB
-		cz = bi
-		goto aT
-	}
-	*(*int32)(unsafe.Add(a, uint32(bi))) = r
-	fA = *(*int32)(unsafe.Add(a, _consts[21]))
-	if fA == 0 {
-		goto aX
-	}
-aY:
-	m.G0 = g + 16
-	goto n
-aX:
-	m.StepsLeft = b - 1
-	Fn11456(m, g+12)
-	a = m.M
-	b = m.StepsLeft
-	goto aY
-aU:
-	m.StepsLeft = b - 1
-	Fn5051(m, bj, 25289732, g)
-	a = m.M
-	b = m.StepsLeft
-	fD = m.G1
-	if fD == 1 {
-		bk = bj
-		bl = cz
-		bm = 2
-		goto d
-	}
-	goto aV
-aW:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-D:
-	I = 0
-	fQ = m.G1
-	if fQ == 2 {
-		goto aZ
-	}
-	s = 25744192
-	cA = I
-	cB = I
-	cC = I
-	cD = I
-a0:
-	f0 = m.G1
-	if f0 == 2 {
-		goto a1
-	}
-	at = I
-a2:
-	f7 = m.G1
-	if f7 == 0 {
-		goto a3
-	}
-	au = cA
-	h = cB
-	av = cC
-	aw = cD
-a4:
-	gc = m.G1
-	if gc == 0 {
-		goto a5
-	}
-	ax = au
-a6:
-	gd = m.G1
-	cF = 0
-	if base.B2i32(gd == cF)|base.B2i32(at == cF) != 0 {
-		goto a7
-	}
-a8:
-	bn = ax
-a9:
-	gf = m.G1
-	if base.B2i32(gf == 0)|base.B2i32(at == 1) != 0 {
-		goto ba
-	}
-	bo = bn
-bb:
-	gi = m.G1
-	if gi == 0 {
-		goto bc
-	}
-	bq = s
-	cH = bo
-bd:
-	gm = m.G1
-	if base.B2i32(gm == 0)|base.B2i32(at == 2) != 0 {
-		goto be
-	}
-bf:
-	gp = m.G1
-	if gp == 0 {
-		goto bg
-	}
-o:
-	gz = m.G1
-	if gz == 1 {
-		d = 3
-		goto a
-	}
-	goto E
-aZ:
-	fR = m.G2
-	fS = m.G2
-	fT = *(*int32)(unsafe.Add(a, uint32(fS)))
-	*(*int32)(unsafe.Add(a, uint32(fR))) = fT - 20
-	fU = m.G2
-	J = *(*int32)(unsafe.Add(a, uint32(fU)))
-	fV = *(*int32)(unsafe.Add(a, uint32(J)))
-	fW = *(*int32)(unsafe.Add(a, uint32(J)+8))
-	fX = *(*int32)(unsafe.Add(a, uint32(J)+12))
-	fY = *(*int32)(unsafe.Add(a, uint32(J)+16))
-	fZ = *(*int32)(unsafe.Add(a, uint32(J)+4))
-	s = fV
-	cA = fZ
-	cB = fW
-	cC = fX
-	cD = fY
-	goto a0
-e:
-	gq = m.G2
-	gr = *(*int32)(unsafe.Add(a, uint32(gq)))
-	*(*int32)(unsafe.Add(a, uint32(gr))) = bt
-	gs = m.G2
-	gt = m.G2
-	gu = *(*int32)(unsafe.Add(a, uint32(gt)))
-	*(*int32)(unsafe.Add(a, uint32(gs))) = gu + 4
-	gv = m.G2
-	K = *(*int32)(unsafe.Add(a, uint32(gv)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = br
-	*(*int32)(unsafe.Add(a, uint32(K)+4)) = bs
-	*(*int32)(unsafe.Add(a, uint32(K)+8)) = h
-	*(*int32)(unsafe.Add(a, uint32(K)+12)) = av
-	*(*int32)(unsafe.Add(a, uint32(K)+16)) = aw
-	gw = m.G2
-	gx = m.G2
-	gy = *(*int32)(unsafe.Add(a, uint32(gx)))
-	*(*int32)(unsafe.Add(a, uint32(gw))) = gy + 20
-	goto o
-a1:
-	f1 = m.G2
-	f2 = m.G2
-	f3 = *(*int32)(unsafe.Add(a, uint32(f2)))
-	*(*int32)(unsafe.Add(a, uint32(f1))) = f3 - 4
-	f4 = m.G2
-	f5 = *(*int32)(unsafe.Add(a, uint32(f4)))
-	f6 = *(*int32)(unsafe.Add(a, uint32(f5)))
-	at = f6
-	goto a2
-a3:
-	f8 = m.G0
-	cE = f8 - 16
-	m.G0 = cE
-	f9 = *(*int32)(unsafe.Add(a, uint32(s+4)))
-	ga = *(*int32)(unsafe.Add(a, uint32(s)))
-	gb = *(*int32)(unsafe.Add(a, _consts[21]))
-	au = gb
-	h = cE
-	av = f9
-	aw = ga
-	goto a4
-a5:
-	if au != 0 {
-		bn = au
-		goto a9
-	}
-	ax = h + 12
-	goto a6
-a7:
-	m.StepsLeft = b - 1
-	Fn11452(m, ax)
-	a = m.M
-	b = m.StepsLeft
-	ge = m.G1
-	if ge == 1 {
-		br = s
-		bs = ax
-		bt = 0
-		goto e
-	}
-	goto a8
-ba:
-	m.StepsLeft = b - 1
-	gg = Fn10465(m, aw, av)
-	a = m.M
-	b = m.StepsLeft
-	cG = 1
-	gh = m.G1
-	if gh == cG {
-		br = s
-		bs = bn
-		bt = cG
-		goto e
-	}
-	bo = gg
-	goto bb
-bc:
-	bp = bo + 12
-	gj = *(*int32)(unsafe.Add(a, uint32(bp)))
-	if gj != 0 {
-		*(*int32)(unsafe.Add(a, uint32(h))) = aw
-		*(*int32)(unsafe.Add(a, uint32(h)+4)) = av
-		gl = *(*int32)(unsafe.Add(a, _consts[12]))
-		bq = gl
-		cH = bp
-		goto bd
-	}
-	*(*int32)(unsafe.Add(a, uint32(bp))) = s
-	gk = *(*int32)(unsafe.Add(a, _consts[21]))
-	if gk == 0 {
-		goto bh
-	}
-bi:
-	m.G0 = h + 16
-	goto o
-bh:
-	m.StepsLeft = b - 1
-	Fn11456(m, h+12)
-	a = m.M
-	b = m.StepsLeft
-	goto bi
-be:
-	m.StepsLeft = b - 1
-	Fn5051(m, bq, 25289732, h)
-	a = m.M
-	b = m.StepsLeft
-	gn = m.G1
-	if gn == 1 {
-		br = bq
-		bs = cH
-		bt = 2
-		goto e
-	}
-	goto bf
-bg:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-F:
-	L = 0
-	gB = m.G1
-	if gB == 2 {
-		goto bj
-	}
-	t = 25744284
-	cI = L
-	cJ = L
-	cK = L
-	cL = L
-bk:
-	gL = m.G1
-	if gL == 2 {
-		goto bl
-	}
-	ay = L
-bm:
-	gS = m.G1
-	if gS == 0 {
-		goto bn
-	}
-	az = cI
-	i = cJ
-	aA = cK
-	aB = cL
-bo:
-	gX = m.G1
-	if gX == 0 {
-		goto bp
-	}
-	aC = az
-bq:
-	gY = m.G1
-	cN = 0
-	if base.B2i32(gY == cN)|base.B2i32(ay == cN) != 0 {
-		goto br
-	}
-bs:
-	bu = aC
-bt:
-	g0 = m.G1
-	if base.B2i32(g0 == 0)|base.B2i32(ay == 1) != 0 {
-		goto bu
-	}
-	bv = bu
-bv:
-	g3 = m.G1
-	if g3 == 0 {
-		goto bw
-	}
-	bx = t
-	cP = bv
-bx:
-	g7 = m.G1
-	if base.B2i32(g7 == 0)|base.B2i32(ay == 2) != 0 {
-		goto by
-	}
-bz:
-	g9 = m.G1
-	if g9 == 0 {
-		goto bA
-	}
-p:
-	hj = m.G1
-	if hj == 1 {
-		d = 4
-		goto a
-	}
-	goto G
-bj:
-	gC = m.G2
-	gD = m.G2
-	gE = *(*int32)(unsafe.Add(a, uint32(gD)))
-	*(*int32)(unsafe.Add(a, uint32(gC))) = gE - 20
-	gF = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(gF)))
-	gG = *(*int32)(unsafe.Add(a, uint32(N)))
-	gH = *(*int32)(unsafe.Add(a, uint32(N)+8))
-	gI = *(*int32)(unsafe.Add(a, uint32(N)+12))
-	gJ = *(*int32)(unsafe.Add(a, uint32(N)+16))
-	gK = *(*int32)(unsafe.Add(a, uint32(N)+4))
-	t = gG
-	cI = gK
-	cJ = gH
-	cK = gI
-	cL = gJ
-	goto bk
-f:
-	ha = m.G2
-	hb = *(*int32)(unsafe.Add(a, uint32(ha)))
-	*(*int32)(unsafe.Add(a, uint32(hb))) = bA
-	hc = m.G2
-	hd = m.G2
-	he = *(*int32)(unsafe.Add(a, uint32(hd)))
-	*(*int32)(unsafe.Add(a, uint32(hc))) = he + 4
-	hf = m.G2
-	O = *(*int32)(unsafe.Add(a, uint32(hf)))
-	*(*int32)(unsafe.Add(a, uint32(O))) = by
-	*(*int32)(unsafe.Add(a, uint32(O)+4)) = bz
-	*(*int32)(unsafe.Add(a, uint32(O)+8)) = i
-	*(*int32)(unsafe.Add(a, uint32(O)+12)) = aA
-	*(*int32)(unsafe.Add(a, uint32(O)+16)) = aB
-	hg = m.G2
-	hh = m.G2
-	hi = *(*int32)(unsafe.Add(a, uint32(hh)))
-	*(*int32)(unsafe.Add(a, uint32(hg))) = hi + 20
-	goto p
-bl:
-	gM = m.G2
-	gN = m.G2
-	gO = *(*int32)(unsafe.Add(a, uint32(gN)))
-	*(*int32)(unsafe.Add(a, uint32(gM))) = gO - 4
-	gP = m.G2
-	gQ = *(*int32)(unsafe.Add(a, uint32(gP)))
-	gR = *(*int32)(unsafe.Add(a, uint32(gQ)))
-	ay = gR
-	goto bm
-bn:
-	gT = m.G0
-	cM = gT - 16
-	m.G0 = cM
-	gU = *(*int32)(unsafe.Add(a, uint32(t+4)))
-	gV = *(*int32)(unsafe.Add(a, uint32(t)))
-	gW = *(*int32)(unsafe.Add(a, _consts[21]))
-	az = gW
-	i = cM
-	aA = gU
-	aB = gV
-	goto bo
-bp:
-	if az != 0 {
-		bu = az
-		goto bt
-	}
-	aC = i + 12
-	goto bq
-br:
-	m.StepsLeft = b - 1
-	Fn11452(m, aC)
-	a = m.M
-	b = m.StepsLeft
-	gZ = m.G1
-	if gZ == 1 {
-		by = t
-		bz = aC
-		bA = 0
-		goto f
-	}
-	goto bs
-bu:
-	m.StepsLeft = b - 1
-	g1 = Fn10465(m, aB, aA)
-	a = m.M
-	b = m.StepsLeft
-	cO = 1
-	g2 = m.G1
-	if g2 == cO {
-		by = t
-		bz = bu
-		bA = cO
-		goto f
-	}
-	bv = g1
-	goto bv
-bw:
-	bw = bv + 12
-	g4 = *(*int32)(unsafe.Add(a, uint32(bw)))
-	if g4 != 0 {
-		*(*int32)(unsafe.Add(a, uint32(i))) = aB
-		*(*int32)(unsafe.Add(a, uint32(i)+4)) = aA
-		g6 = *(*int32)(unsafe.Add(a, _consts[12]))
-		bx = g6
-		cP = bw
-		goto bx
-	}
-	*(*int32)(unsafe.Add(a, uint32(bw))) = t
-	g5 = *(*int32)(unsafe.Add(a, _consts[21]))
-	if g5 == 0 {
-		goto bB
-	}
-bC:
-	m.G0 = i + 16
-	goto p
-bB:
-	m.StepsLeft = b - 1
-	Fn11456(m, i+12)
-	a = m.M
-	b = m.StepsLeft
-	goto bC
-by:
-	m.StepsLeft = b - 1
-	Fn5051(m, bx, 25289732, i)
-	a = m.M
-	b = m.StepsLeft
-	g8 = m.G1
-	if g8 == 1 {
-		by = bx
-		bz = cP
-		bA = 2
-		goto f
-	}
-	goto bz
-bA:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-H:
-	P = 0
-	hl = m.G1
-	if hl == 2 {
-		goto bD
-	}
-	u = 25744376
-	cQ = P
-	cR = P
-	cS = P
-	cT = P
-bE:
-	hv = m.G1
-	if hv == 2 {
-		goto bF
-	}
-	aD = P
-bG:
-	hC = m.G1
-	if hC == 0 {
-		goto bH
-	}
-	aE = cQ
-	j = cR
-	aF = cS
-	aG = cT
-bI:
-	hH = m.G1
-	if hH == 0 {
-		goto bJ
-	}
-	aH = aE
-bK:
-	hI = m.G1
-	cV = 0
-	if base.B2i32(hI == cV)|base.B2i32(aD == cV) != 0 {
-		goto bL
-	}
-bM:
-	bB = aH
-bN:
-	hK = m.G1
-	if base.B2i32(hK == 0)|base.B2i32(aD == 1) != 0 {
-		goto bO
-	}
-	bC = bB
-bP:
-	hN = m.G1
-	if hN == 0 {
-		goto bQ
-	}
-	bE = u
-	cX = bC
-bR:
-	hR = m.G1
-	if base.B2i32(hR == 0)|base.B2i32(aD == 2) != 0 {
-		goto bS
-	}
-bT:
-	hT = m.G1
-	if hT == 0 {
-		goto bU
-	}
-q:
-	h3 = m.G1
-	if h3 == 1 {
-		d = 5
-		goto a
-	}
-	goto I
-bD:
-	hm = m.G2
-	hn = m.G2
-	ho = *(*int32)(unsafe.Add(a, uint32(hn)))
-	*(*int32)(unsafe.Add(a, uint32(hm))) = ho - 20
-	hp = m.G2
-	Q = *(*int32)(unsafe.Add(a, uint32(hp)))
-	hq = *(*int32)(unsafe.Add(a, uint32(Q)))
-	hr = *(*int32)(unsafe.Add(a, uint32(Q)+8))
-	hs = *(*int32)(unsafe.Add(a, uint32(Q)+12))
-	ht = *(*int32)(unsafe.Add(a, uint32(Q)+16))
-	hu = *(*int32)(unsafe.Add(a, uint32(Q)+4))
-	u = hq
-	cQ = hu
-	cR = hr
-	cS = hs
-	cT = ht
-	goto bE
-g:
-	hU = m.G2
-	hV = *(*int32)(unsafe.Add(a, uint32(hU)))
-	*(*int32)(unsafe.Add(a, uint32(hV))) = bH
-	hW = m.G2
-	hX = m.G2
-	hY = *(*int32)(unsafe.Add(a, uint32(hX)))
-	*(*int32)(unsafe.Add(a, uint32(hW))) = hY + 4
-	hZ = m.G2
-	R = *(*int32)(unsafe.Add(a, uint32(hZ)))
-	*(*int32)(unsafe.Add(a, uint32(R))) = bF
-	*(*int32)(unsafe.Add(a, uint32(R)+4)) = bG
-	*(*int32)(unsafe.Add(a, uint32(R)+8)) = j
-	*(*int32)(unsafe.Add(a, uint32(R)+12)) = aF
-	*(*int32)(unsafe.Add(a, uint32(R)+16)) = aG
-	h0 = m.G2
-	h1 = m.G2
-	h2 = *(*int32)(unsafe.Add(a, uint32(h1)))
-	*(*int32)(unsafe.Add(a, uint32(h0))) = h2 + 20
-	goto q
-bF:
-	hw = m.G2
-	hx = m.G2
-	hy = *(*int32)(unsafe.Add(a, uint32(hx)))
-	*(*int32)(unsafe.Add(a, uint32(hw))) = hy - 4
-	hz = m.G2
-	hA = *(*int32)(unsafe.Add(a, uint32(hz)))
-	hB = *(*int32)(unsafe.Add(a, uint32(hA)))
-	aD = hB
-	goto bG
-bH:
-	hD = m.G0
-	cU = hD - 16
-	m.G0 = cU
-	hE = *(*int32)(unsafe.Add(a, uint32(u+4)))
-	hF = *(*int32)(unsafe.Add(a, uint32(u)))
-	hG = *(*int32)(unsafe.Add(a, _consts[21]))
-	aE = hG
-	j = cU
-	aF = hE
-	aG = hF
-	goto bI
-bJ:
-	if aE != 0 {
-		bB = aE
-		goto bN
-	}
-	aH = j + 12
-	goto bK
-bL:
-	m.StepsLeft = b - 1
-	Fn11452(m, aH)
-	a = m.M
-	b = m.StepsLeft
-	hJ = m.G1
-	if hJ == 1 {
-		bF = u
-		bG = aH
-		bH = 0
-		goto g
-	}
-	goto bM
-bO:
-	m.StepsLeft = b - 1
-	hL = Fn10465(m, aG, aF)
-	a = m.M
-	b = m.StepsLeft
-	cW = 1
-	hM = m.G1
-	if hM == cW {
-		bF = u
-		bG = bB
-		bH = cW
-		goto g
-	}
-	bC = hL
-	goto bP
-bQ:
-	bD = bC + 12
-	hO = *(*int32)(unsafe.Add(a, uint32(bD)))
-	if hO != 0 {
-		*(*int32)(unsafe.Add(a, uint32(j))) = aG
-		*(*int32)(unsafe.Add(a, uint32(j)+4)) = aF
-		hQ = *(*int32)(unsafe.Add(a, _consts[12]))
-		bE = hQ
-		cX = bD
-		goto bR
-	}
-	*(*int32)(unsafe.Add(a, uint32(bD))) = u
-	hP = *(*int32)(unsafe.Add(a, _consts[21]))
-	if hP == 0 {
-		goto bV
-	}
-bW:
-	m.G0 = j + 16
-	goto q
-bV:
-	m.StepsLeft = b - 1
-	Fn11456(m, j+12)
-	a = m.M
-	b = m.StepsLeft
-	goto bW
-bS:
-	m.StepsLeft = b - 1
-	Fn5051(m, bE, 25289732, j)
-	a = m.M
-	b = m.StepsLeft
-	hS = m.G1
-	if hS == 1 {
-		bF = bE
-		bG = cX
-		bH = 2
-		goto g
-	}
-	goto bT
-bU:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-J:
-	S = 0
-	h5 = m.G1
-	if h5 == 2 {
-		goto bX
-	}
-	v = 25744468
-	cY = S
-	cZ = S
-	c0 = S
-	c1 = S
-bY:
-	ig = m.G1
-	if ig == 2 {
-		goto bZ
-	}
-	aI = S
-b0:
-	in = m.G1
-	if in == 0 {
-		goto b1
-	}
-	aJ = cY
-	k = cZ
-	aK = c0
-	aL = c1
-b2:
-	is = m.G1
-	if is == 0 {
-		goto b3
-	}
-	aM = aJ
-b4:
-	it = m.G1
-	c3 = 0
-	if base.B2i32(it == c3)|base.B2i32(aI == c3) != 0 {
-		goto b5
-	}
-b6:
-	bI = aM
-b7:
-	iv = m.G1
-	if base.B2i32(iv == 0)|base.B2i32(aI == 1) != 0 {
-		goto b8
-	}
-	bJ = bI
-b9:
-	iy = m.G1
-	if iy == 0 {
-		goto ca
-	}
-	bL = v
-	c5 = bJ
-cb:
-	iC = m.G1
-	if base.B2i32(iC == 0)|base.B2i32(aI == 2) != 0 {
-		goto cc
-	}
-cd:
-	iE = m.G1
-	if iE == 0 {
-		goto ce
-	}
-r:
-	iO = m.G1
-	if iO == 1 {
-		d = 6
-		goto a
-	}
-	goto K
-bX:
-	h6 = m.G2
-	h7 = m.G2
-	h8 = *(*int32)(unsafe.Add(a, uint32(h7)))
-	*(*int32)(unsafe.Add(a, uint32(h6))) = h8 - 20
-	h9 = m.G2
-	T = *(*int32)(unsafe.Add(a, uint32(h9)))
-	ia = *(*int32)(unsafe.Add(a, uint32(T)))
-	ib = *(*int32)(unsafe.Add(a, uint32(T)+8))
-	ic = *(*int32)(unsafe.Add(a, uint32(T)+12))
-	id = *(*int32)(unsafe.Add(a, uint32(T)+16))
-	ie = *(*int32)(unsafe.Add(a, uint32(T)+4))
-	v = ia
-	cY = ie
-	cZ = ib
-	c0 = ic
-	c1 = id
-	goto bY
-h:
-	iF = m.G2
-	iG = *(*int32)(unsafe.Add(a, uint32(iF)))
-	*(*int32)(unsafe.Add(a, uint32(iG))) = bO
-	iH = m.G2
-	iI = m.G2
-	iJ = *(*int32)(unsafe.Add(a, uint32(iI)))
-	*(*int32)(unsafe.Add(a, uint32(iH))) = iJ + 4
-	iK = m.G2
-	U = *(*int32)(unsafe.Add(a, uint32(iK)))
-	*(*int32)(unsafe.Add(a, uint32(U))) = bM
-	*(*int32)(unsafe.Add(a, uint32(U)+4)) = bN
-	*(*int32)(unsafe.Add(a, uint32(U)+8)) = k
-	*(*int32)(unsafe.Add(a, uint32(U)+12)) = aK
-	*(*int32)(unsafe.Add(a, uint32(U)+16)) = aL
-	iL = m.G2
-	iM = m.G2
-	iN = *(*int32)(unsafe.Add(a, uint32(iM)))
-	*(*int32)(unsafe.Add(a, uint32(iL))) = iN + 20
-	goto r
-bZ:
-	ih = m.G2
-	ii = m.G2
-	ij = *(*int32)(unsafe.Add(a, uint32(ii)))
-	*(*int32)(unsafe.Add(a, uint32(ih))) = ij - 4
-	ik = m.G2
-	il = *(*int32)(unsafe.Add(a, uint32(ik)))
-	im = *(*int32)(unsafe.Add(a, uint32(il)))
-	aI = im
-	goto b0
-b1:
-	io = m.G0
-	c2 = io - 16
-	m.G0 = c2
-	ip = *(*int32)(unsafe.Add(a, uint32(v+4)))
-	iq = *(*int32)(unsafe.Add(a, uint32(v)))
-	ir = *(*int32)(unsafe.Add(a, _consts[21]))
-	aJ = ir
-	k = c2
-	aK = ip
-	aL = iq
-	goto b2
-b3:
-	if aJ != 0 {
-		bI = aJ
-		goto b7
-	}
-	aM = k + 12
-	goto b4
-b5:
-	m.StepsLeft = b - 1
-	Fn11452(m, aM)
-	a = m.M
-	b = m.StepsLeft
-	iu = m.G1
-	if iu == 1 {
-		bM = v
-		bN = aM
-		bO = 0
-		goto h
-	}
-	goto b6
-b8:
-	m.StepsLeft = b - 1
-	iw = Fn10465(m, aL, aK)
-	a = m.M
-	b = m.StepsLeft
-	c4 = 1
-	ix = m.G1
-	if ix == c4 {
-		bM = v
-		bN = bI
-		bO = c4
-		goto h
-	}
-	bJ = iw
-	goto b9
-ca:
-	bK = bJ + 12
-	iz = *(*int32)(unsafe.Add(a, uint32(bK)))
-	if iz != 0 {
-		*(*int32)(unsafe.Add(a, uint32(k))) = aL
-		*(*int32)(unsafe.Add(a, uint32(k)+4)) = aK
-		iB = *(*int32)(unsafe.Add(a, _consts[12]))
-		bL = iB
-		c5 = bK
-		goto cb
-	}
-	*(*int32)(unsafe.Add(a, uint32(bK))) = v
-	iA = *(*int32)(unsafe.Add(a, _consts[21]))
-	if iA == 0 {
-		goto cf
-	}
-cg:
-	m.G0 = k + 16
-	goto r
-cf:
-	m.StepsLeft = b - 1
-	Fn11456(m, k+12)
-	a = m.M
-	b = m.StepsLeft
-	goto cg
-cc:
-	m.StepsLeft = b - 1
-	Fn5051(m, bL, 25289732, k)
-	a = m.M
-	b = m.StepsLeft
-	iD = m.G1
-	if iD == 1 {
-		bM = bL
-		bN = c5
-		bO = 2
-		goto h
-	}
-	goto cd
-ce:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-L:
-	V = 0
-	iQ = m.G1
-	if iQ == 2 {
-		goto ch
-	}
-	w = 25744560
-	c6 = V
-	c7 = V
-	c8 = V
-	c9 = V
-ci:
-	i0 = m.G1
-	if i0 == 2 {
-		goto cj
-	}
-	aN = V
-ck:
-	i7 = m.G1
-	if i7 == 0 {
-		goto cl
-	}
-	aO = c6
-	l = c7
-	aP = c8
-	aQ = c9
-cm:
-	jc = m.G1
-	if jc == 0 {
-		goto cn
-	}
-	aR = aO
-co:
-	jd = m.G1
-	db = 0
-	if base.B2i32(jd == db)|base.B2i32(aN == db) != 0 {
-		goto cp
-	}
-cq:
-	bP = aR
-cr:
-	jf = m.G1
-	if base.B2i32(jf == 0)|base.B2i32(aN == 1) != 0 {
-		goto cs
-	}
-	bQ = bP
-ct:
-	ji = m.G1
-	if ji == 0 {
-		goto cu
-	}
-	bS = w
-	dd = bQ
-cv:
-	jm = m.G1
-	if base.B2i32(jm == 0)|base.B2i32(aN == 2) != 0 {
-		goto cw
-	}
-cx:
-	jo = m.G1
-	if jo == 0 {
-		goto cy
-	}
-s:
-	jy = m.G1
-	if jy == 1 {
-		d = 7
-		goto a
-	}
-	goto M
-ch:
-	iR = m.G2
-	iS = m.G2
-	iT = *(*int32)(unsafe.Add(a, uint32(iS)))
-	*(*int32)(unsafe.Add(a, uint32(iR))) = iT - 20
-	iU = m.G2
-	W = *(*int32)(unsafe.Add(a, uint32(iU)))
-	iV = *(*int32)(unsafe.Add(a, uint32(W)))
-	iW = *(*int32)(unsafe.Add(a, uint32(W)+8))
-	iX = *(*int32)(unsafe.Add(a, uint32(W)+12))
-	iY = *(*int32)(unsafe.Add(a, uint32(W)+16))
-	iZ = *(*int32)(unsafe.Add(a, uint32(W)+4))
-	w = iV
-	c6 = iZ
-	c7 = iW
-	c8 = iX
-	c9 = iY
-	goto ci
-i:
-	jp = m.G2
-	jq = *(*int32)(unsafe.Add(a, uint32(jp)))
-	*(*int32)(unsafe.Add(a, uint32(jq))) = bV
-	jr = m.G2
-	js = m.G2
-	jt = *(*int32)(unsafe.Add(a, uint32(js)))
-	*(*int32)(unsafe.Add(a, uint32(jr))) = jt + 4
-	ju = m.G2
-	X = *(*int32)(unsafe.Add(a, uint32(ju)))
-	*(*int32)(unsafe.Add(a, uint32(X))) = bT
-	*(*int32)(unsafe.Add(a, uint32(X)+4)) = bU
-	*(*int32)(unsafe.Add(a, uint32(X)+8)) = l
-	*(*int32)(unsafe.Add(a, uint32(X)+12)) = aP
-	*(*int32)(unsafe.Add(a, uint32(X)+16)) = aQ
-	jv = m.G2
-	jw = m.G2
-	jx = *(*int32)(unsafe.Add(a, uint32(jw)))
-	*(*int32)(unsafe.Add(a, uint32(jv))) = jx + 20
-	goto s
-cj:
-	i1 = m.G2
-	i2 = m.G2
-	i3 = *(*int32)(unsafe.Add(a, uint32(i2)))
-	*(*int32)(unsafe.Add(a, uint32(i1))) = i3 - 4
-	i4 = m.G2
-	i5 = *(*int32)(unsafe.Add(a, uint32(i4)))
-	i6 = *(*int32)(unsafe.Add(a, uint32(i5)))
-	aN = i6
-	goto ck
-cl:
-	i8 = m.G0
-	da = i8 - 16
-	m.G0 = da
-	i9 = *(*int32)(unsafe.Add(a, uint32(w+4)))
-	ja = *(*int32)(unsafe.Add(a, uint32(w)))
-	jb = *(*int32)(unsafe.Add(a, _consts[21]))
-	aO = jb
-	l = da
-	aP = i9
-	aQ = ja
-	goto cm
-cn:
-	if aO != 0 {
-		bP = aO
-		goto cr
-	}
-	aR = l + 12
-	goto co
-cp:
-	m.StepsLeft = b - 1
-	Fn11452(m, aR)
-	a = m.M
-	b = m.StepsLeft
-	je = m.G1
-	if je == 1 {
-		bT = w
-		bU = aR
-		bV = 0
-		goto i
-	}
-	goto cq
-cs:
-	m.StepsLeft = b - 1
-	jg = Fn10465(m, aQ, aP)
-	a = m.M
-	b = m.StepsLeft
-	dc = 1
-	jh = m.G1
-	if jh == dc {
-		bT = w
-		bU = bP
-		bV = dc
-		goto i
-	}
-	bQ = jg
-	goto ct
-cu:
-	bR = bQ + 12
-	jj = *(*int32)(unsafe.Add(a, uint32(bR)))
-	if jj != 0 {
-		*(*int32)(unsafe.Add(a, uint32(l))) = aQ
-		*(*int32)(unsafe.Add(a, uint32(l)+4)) = aP
-		jl = *(*int32)(unsafe.Add(a, _consts[12]))
-		bS = jl
-		dd = bR
-		goto cv
-	}
-	*(*int32)(unsafe.Add(a, uint32(bR))) = w
-	jk = *(*int32)(unsafe.Add(a, _consts[21]))
-	if jk == 0 {
-		goto cz
-	}
-cA:
-	m.G0 = l + 16
-	goto s
-cz:
-	m.StepsLeft = b - 1
-	Fn11456(m, l+12)
-	a = m.M
-	b = m.StepsLeft
-	goto cA
-cw:
-	m.StepsLeft = b - 1
-	Fn5051(m, bS, 25289732, l)
-	a = m.M
-	b = m.StepsLeft
-	jn = m.G1
-	if jn == 1 {
-		bT = bS
-		bU = dd
-		bV = 2
-		goto i
-	}
-	goto cx
-cy:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-N:
-	Y = 0
-	jA = m.G1
-	if jA == 2 {
-		goto cB
-	}
-	x = 25744652
-	de = Y
-	df = Y
-	dg = Y
-	dh = Y
-cC:
-	jK = m.G1
-	if jK == 2 {
-		goto cD
-	}
-	aS = Y
-cE:
-	jR = m.G1
-	if jR == 0 {
-		goto cF
-	}
-	aT = de
-	n = df
-	aU = dg
-	aV = dh
-cG:
-	jW = m.G1
-	if jW == 0 {
-		goto cH
-	}
-	aW = aT
-cI:
-	jX = m.G1
-	dj = 0
-	if base.B2i32(jX == dj)|base.B2i32(aS == dj) != 0 {
-		goto cJ
-	}
-cK:
-	bW = aW
-cL:
-	jZ = m.G1
-	if base.B2i32(jZ == 0)|base.B2i32(aS == 1) != 0 {
-		goto cM
-	}
-	bX = bW
-cN:
-	j2 = m.G1
-	if j2 == 0 {
-		goto cO
-	}
-	bZ = x
-	dl = bX
-cP:
-	j6 = m.G1
-	if base.B2i32(j6 == 0)|base.B2i32(aS == 2) != 0 {
-		goto cQ
-	}
-cR:
-	j8 = m.G1
-	if j8 == 0 {
-		goto cS
-	}
-t:
-	ki = m.G1
-	if ki == 1 {
-		d = 8
-		goto a
-	}
-	goto O
-cB:
-	jB = m.G2
-	jC = m.G2
-	jD = *(*int32)(unsafe.Add(a, uint32(jC)))
-	*(*int32)(unsafe.Add(a, uint32(jB))) = jD - 20
-	jE = m.G2
-	Z = *(*int32)(unsafe.Add(a, uint32(jE)))
-	jF = *(*int32)(unsafe.Add(a, uint32(Z)))
-	jG = *(*int32)(unsafe.Add(a, uint32(Z)+8))
-	jH = *(*int32)(unsafe.Add(a, uint32(Z)+12))
-	jI = *(*int32)(unsafe.Add(a, uint32(Z)+16))
-	jJ = *(*int32)(unsafe.Add(a, uint32(Z)+4))
-	x = jF
-	de = jJ
-	df = jG
-	dg = jH
-	dh = jI
-	goto cC
-j:
-	j9 = m.G2
-	ka = *(*int32)(unsafe.Add(a, uint32(j9)))
-	*(*int32)(unsafe.Add(a, uint32(ka))) = b2
-	kb = m.G2
-	kc = m.G2
-	kd = *(*int32)(unsafe.Add(a, uint32(kc)))
-	*(*int32)(unsafe.Add(a, uint32(kb))) = kd + 4
-	ke = m.G2
-	aa = *(*int32)(unsafe.Add(a, uint32(ke)))
-	*(*int32)(unsafe.Add(a, uint32(aa))) = b0
-	*(*int32)(unsafe.Add(a, uint32(aa)+4)) = b1
-	*(*int32)(unsafe.Add(a, uint32(aa)+8)) = n
-	*(*int32)(unsafe.Add(a, uint32(aa)+12)) = aU
-	*(*int32)(unsafe.Add(a, uint32(aa)+16)) = aV
-	kf = m.G2
-	kg = m.G2
-	kh = *(*int32)(unsafe.Add(a, uint32(kg)))
-	*(*int32)(unsafe.Add(a, uint32(kf))) = kh + 20
-	goto t
-cD:
-	jL = m.G2
-	jM = m.G2
-	jN = *(*int32)(unsafe.Add(a, uint32(jM)))
-	*(*int32)(unsafe.Add(a, uint32(jL))) = jN - 4
-	jO = m.G2
-	jP = *(*int32)(unsafe.Add(a, uint32(jO)))
-	jQ = *(*int32)(unsafe.Add(a, uint32(jP)))
-	aS = jQ
-	goto cE
-cF:
-	jS = m.G0
-	di = jS - 16
-	m.G0 = di
-	jT = *(*int32)(unsafe.Add(a, uint32(x+4)))
-	jU = *(*int32)(unsafe.Add(a, uint32(x)))
-	jV = *(*int32)(unsafe.Add(a, _consts[21]))
-	aT = jV
-	n = di
-	aU = jT
-	aV = jU
-	goto cG
-cH:
-	if aT != 0 {
-		bW = aT
-		goto cL
-	}
-	aW = n + 12
-	goto cI
-cJ:
-	m.StepsLeft = b - 1
-	Fn11452(m, aW)
-	a = m.M
-	b = m.StepsLeft
-	jY = m.G1
-	if jY == 1 {
-		b0 = x
-		b1 = aW
-		b2 = 0
-		goto j
-	}
-	goto cK
-cM:
-	m.StepsLeft = b - 1
-	j0 = Fn10465(m, aV, aU)
-	a = m.M
-	b = m.StepsLeft
-	dk = 1
-	j1 = m.G1
-	if j1 == dk {
-		b0 = x
-		b1 = bW
-		b2 = dk
-		goto j
-	}
-	bX = j0
-	goto cN
-cO:
-	bY = bX + 12
-	j3 = *(*int32)(unsafe.Add(a, uint32(bY)))
-	if j3 != 0 {
-		*(*int32)(unsafe.Add(a, uint32(n))) = aV
-		*(*int32)(unsafe.Add(a, uint32(n)+4)) = aU
-		j5 = *(*int32)(unsafe.Add(a, _consts[12]))
-		bZ = j5
-		dl = bY
-		goto cP
-	}
-	*(*int32)(unsafe.Add(a, uint32(bY))) = x
-	j4 = *(*int32)(unsafe.Add(a, _consts[21]))
-	if j4 == 0 {
-		goto cT
-	}
-cU:
-	m.G0 = n + 16
-	goto t
-cT:
-	m.StepsLeft = b - 1
-	Fn11456(m, n+12)
-	a = m.M
-	b = m.StepsLeft
-	goto cU
-cQ:
-	m.StepsLeft = b - 1
-	Fn5051(m, bZ, 25289732, n)
-	a = m.M
-	b = m.StepsLeft
-	j7 = m.G1
-	if j7 == 1 {
-		b0 = bZ
-		b1 = dl
-		b2 = 2
-		goto j
-	}
-	goto cR
-cS:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-P:
-	ab = 0
-	kk = m.G1
-	if kk == 2 {
-		goto cV
-	}
-	y = 25744744
-	dm = ab
-	dn = ab
-	do = ab
-	dp = ab
-cW:
-	ku = m.G1
-	if ku == 2 {
-		goto cX
-	}
-	aX = ab
-cY:
-	kB = m.G1
-	if kB == 0 {
-		goto cZ
-	}
-	aY = dm
-	o = dn
-	aZ = do
-	a0 = dp
-c0:
-	kG = m.G1
-	if kG == 0 {
-		goto c1
-	}
-	a1 = aY
-c2:
-	kH = m.G1
-	dr = 0
-	if base.B2i32(kH == dr)|base.B2i32(aX == dr) != 0 {
-		goto c3
-	}
-c4:
-	b3 = a1
-c5:
-	kJ = m.G1
-	if base.B2i32(kJ == 0)|base.B2i32(aX == 1) != 0 {
-		goto c6
-	}
-	b4 = b3
-c7:
-	kM = m.G1
-	if kM == 0 {
-		goto c8
-	}
-	b6 = y
-	dt = b4
-c9:
-	kQ = m.G1
-	if base.B2i32(kQ == 0)|base.B2i32(aX == 2) != 0 {
-		goto da
-	}
-db:
-	kS = m.G1
-	if kS == 0 {
-		goto dc
-	}
-u:
-	k2 = m.G1
-	if k2 == 1 {
-		d = 9
-		goto a
-	}
-	goto Q
-cV:
-	kl = m.G2
-	km = m.G2
-	kn = *(*int32)(unsafe.Add(a, uint32(km)))
-	*(*int32)(unsafe.Add(a, uint32(kl))) = kn - 20
-	ko = m.G2
-	ac = *(*int32)(unsafe.Add(a, uint32(ko)))
-	kp = *(*int32)(unsafe.Add(a, uint32(ac)))
-	kq = *(*int32)(unsafe.Add(a, uint32(ac)+8))
-	kr = *(*int32)(unsafe.Add(a, uint32(ac)+12))
-	ks = *(*int32)(unsafe.Add(a, uint32(ac)+16))
-	kt = *(*int32)(unsafe.Add(a, uint32(ac)+4))
-	y = kp
-	dm = kt
-	dn = kq
-	do = kr
-	dp = ks
-	goto cW
-k:
-	kT = m.G2
-	kU = *(*int32)(unsafe.Add(a, uint32(kT)))
-	*(*int32)(unsafe.Add(a, uint32(kU))) = b9
-	kV = m.G2
-	kW = m.G2
-	kX = *(*int32)(unsafe.Add(a, uint32(kW)))
-	*(*int32)(unsafe.Add(a, uint32(kV))) = kX + 4
-	kY = m.G2
-	ad = *(*int32)(unsafe.Add(a, uint32(kY)))
-	*(*int32)(unsafe.Add(a, uint32(ad))) = b7
-	*(*int32)(unsafe.Add(a, uint32(ad)+4)) = b8
-	*(*int32)(unsafe.Add(a, uint32(ad)+8)) = o
-	*(*int32)(unsafe.Add(a, uint32(ad)+12)) = aZ
-	*(*int32)(unsafe.Add(a, uint32(ad)+16)) = a0
-	kZ = m.G2
-	k0 = m.G2
-	k1 = *(*int32)(unsafe.Add(a, uint32(k0)))
-	*(*int32)(unsafe.Add(a, uint32(kZ))) = k1 + 20
-	goto u
-cX:
-	kv = m.G2
-	kw = m.G2
-	kx = *(*int32)(unsafe.Add(a, uint32(kw)))
-	*(*int32)(unsafe.Add(a, uint32(kv))) = kx - 4
-	ky = m.G2
-	kz = *(*int32)(unsafe.Add(a, uint32(ky)))
-	kA = *(*int32)(unsafe.Add(a, uint32(kz)))
-	aX = kA
-	goto cY
-cZ:
-	kC = m.G0
-	dq = kC - 16
-	m.G0 = dq
-	kD = *(*int32)(unsafe.Add(a, uint32(y+4)))
-	kE = *(*int32)(unsafe.Add(a, uint32(y)))
-	kF = *(*int32)(unsafe.Add(a, _consts[21]))
-	aY = kF
-	o = dq
-	aZ = kD
-	a0 = kE
-	goto c0
-c1:
-	if aY != 0 {
-		b3 = aY
-		goto c5
-	}
-	a1 = o + 12
-	goto c2
-c3:
-	m.StepsLeft = b - 1
-	Fn11452(m, a1)
-	a = m.M
-	b = m.StepsLeft
-	kI = m.G1
-	if kI == 1 {
-		b7 = y
-		b8 = a1
-		b9 = 0
-		goto k
-	}
-	goto c4
-c6:
-	m.StepsLeft = b - 1
-	kK = Fn10465(m, a0, aZ)
-	a = m.M
-	b = m.StepsLeft
-	ds = 1
-	kL = m.G1
-	if kL == ds {
-		b7 = y
-		b8 = b3
-		b9 = ds
-		goto k
-	}
-	b4 = kK
-	goto c7
-c8:
-	b5 = b4 + 12
-	kN = *(*int32)(unsafe.Add(a, uint32(b5)))
-	if kN != 0 {
-		*(*int32)(unsafe.Add(a, uint32(o))) = a0
-		*(*int32)(unsafe.Add(a, uint32(o)+4)) = aZ
-		kP = *(*int32)(unsafe.Add(a, _consts[12]))
-		b6 = kP
-		dt = b5
-		goto c9
-	}
-	*(*int32)(unsafe.Add(a, uint32(b5))) = y
-	kO = *(*int32)(unsafe.Add(a, _consts[21]))
-	if kO == 0 {
-		goto dd
-	}
-de:
-	m.G0 = o + 16
-	goto u
-dd:
-	m.StepsLeft = b - 1
-	Fn11456(m, o+12)
-	a = m.M
-	b = m.StepsLeft
-	goto de
-da:
-	m.StepsLeft = b - 1
-	Fn5051(m, b6, 25289732, o)
-	a = m.M
-	b = m.StepsLeft
-	kR = m.G1
-	if kR == 1 {
-		b7 = b6
-		b8 = dt
-		b9 = 2
-		goto k
-	}
-	goto db
-dc:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn1822(m *base.Module, l0 int32) int32 {
+func Fn1837(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -11354,7 +7724,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27705832 {
+	if n == 27709544 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
@@ -11365,7 +7735,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27705832)
+	Fn5106(m, h, 27709544)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -11404,7 +7774,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25238115)
+	Fn5107(m, c, 25238216)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -11421,7 +7791,7 @@ t:
 	for {
 	}
 }
-func Fn1862(m *base.Module, l0 int32) int32 {
+func Fn1877(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -11571,7 +7941,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27705920 {
+	if n == 27709632 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n)+52))
@@ -11582,7 +7952,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27705920)
+	Fn5106(m, h, 27709632)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -11621,7 +7991,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25269178)
+	Fn5107(m, c, 25269295)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -11638,7 +8008,7 @@ t:
 	for {
 	}
 }
-func Fn2084(m *base.Module) {
+func Fn2099(m *base.Module) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -11752,12 +8122,12 @@ f:
 	d = U
 	goto g
 h:
-	W = *(*int32)(unsafe.Add(a, _consts[22]))
+	W = *(*int32)(unsafe.Add(a, _consts[21]))
 	i = W
 	goto i
 j:
 	m.StepsLeft = b - 1
-	Y = Fn9962(m, 25245165, 11)
+	Y = Fn9977(m, 25245266, 11)
 	a = m.M
 	b = m.StepsLeft
 	Z = m.G1
@@ -11771,7 +8141,7 @@ j:
 	goto k
 l:
 	m.StepsLeft = b - 1
-	ab = Fn4411(m, i, e)
+	ab = Fn4426(m, i, e)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -11786,7 +8156,7 @@ l:
 	goto m
 n:
 	m.StepsLeft = b - 1
-	Fn1985(m, c)
+	Fn2000(m, c)
 	a = m.M
 	b = m.StepsLeft
 	ae = m.G1
@@ -11799,7 +8169,7 @@ n:
 	goto o
 p:
 	m.StepsLeft = b - 1
-	Fn2036(m, c)
+	Fn2051(m, c)
 	a = m.M
 	b = m.StepsLeft
 	ag = m.G1
@@ -11812,7 +8182,7 @@ p:
 	goto q
 r:
 	m.StepsLeft = b - 1
-	Fn2110(m, c)
+	Fn2125(m, c)
 	a = m.M
 	b = m.StepsLeft
 	ai = m.G1
@@ -11825,7 +8195,7 @@ r:
 	goto s
 t:
 	m.StepsLeft = b - 1
-	Fn2073(m, c)
+	Fn2088(m, c)
 	a = m.M
 	b = m.StepsLeft
 	ak = m.G1
@@ -11935,14 +8305,14 @@ B:
 	j = aC - 16
 	m.G0 = j
 	*(*int32)(unsafe.Add(a, uint32(j)+8)) = 0
-	*(*int32)(unsafe.Add(a, uint32(j)+4)) = 25293344
-	*(*int32)(unsafe.Add(a, uint32(j))) = 25265278
+	*(*int32)(unsafe.Add(a, uint32(j)+4)) = 25293461
+	*(*int32)(unsafe.Add(a, uint32(j))) = 25265379
 	k = j
 	goto C
 D:
 	B = 0
 	m.StepsLeft = b - 1
-	aE = Fn9893(m, B, k)
+	aE = Fn9908(m, B, k)
 	a = m.M
 	b = m.StepsLeft
 	aF = m.G1
@@ -11954,11 +8324,11 @@ D:
 	l = aE
 	goto E
 F:
-	*(*int32)(unsafe.Add(a, _consts[23])) = l
+	*(*int32)(unsafe.Add(a, _consts[22])) = l
 	goto G
 H:
 	m.StepsLeft = b - 1
-	Fn10752(m, r, 25257584, l)
+	Fn10767(m, r, 25257685, l)
 	a = m.M
 	b = m.StepsLeft
 	C = 1
@@ -11973,7 +8343,7 @@ J:
 	m.G0 = k + 16
 	goto b
 }
-func Fn2202(m *base.Module, l0 int32) int32 {
+func Fn2217(m *base.Module, l0 int32) int32 {
 	d := m.StepsLeft
 	if d < 0 {
 		d = base.StepsOut(m, d)
@@ -12071,7 +8441,7 @@ k:
 	if ae == 2 {
 		goto o
 	}
-	k = 28446128
+	k = 28449840
 	e = c
 	y = j
 	z = j
@@ -12166,7 +8536,7 @@ s:
 	goto t
 u:
 	m.StepsLeft = d - 1
-	ay = Fn12465(m, g, 1, n)
+	ay = Fn12480(m, g, 1, n)
 	a = m.M
 	d = m.StepsLeft
 	az = m.G1
@@ -12240,7 +8610,7 @@ c:
 	goto a
 	goto a
 }
-func Fn2230(m *base.Module, l0 int32) int32 {
+func Fn2245(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -12490,9 +8860,9 @@ v:
 	aX = m.G0
 	V = aX - 16
 	m.G0 = V
-	aY = *(*int32)(unsafe.Add(a, _consts[24]))
+	aY = *(*int32)(unsafe.Add(a, _consts[23]))
 	m.StepsLeft = b - 1
-	aZ = Fn5770(m, 24)
+	aZ = Fn5785(m, 24)
 	a = m.M
 	b = m.StepsLeft
 	g = aY
@@ -12519,7 +8889,7 @@ O:
 	goto A
 N:
 	m.StepsLeft = b - 1
-	a2 = Fn5617(m, g, 8199, 24)
+	a2 = Fn5632(m, g, 8199, 24)
 	a = m.M
 	b = m.StepsLeft
 	a3 = m.G1
@@ -12534,7 +8904,7 @@ N:
 	goto O
 B:
 	m.StepsLeft = b - 1
-	Y = Fn11109(m)
+	Y = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(u)+12)) = Y
@@ -12542,7 +8912,7 @@ B:
 	goto C
 D:
 	m.StepsLeft = b - 1
-	a7 = Fn5616(m, w, v, 7, 24)
+	a7 = Fn5631(m, w, v, 7, 24)
 	a = m.M
 	b = m.StepsLeft
 	Z = 1
@@ -12566,7 +8936,7 @@ F:
 	goto G
 H:
 	m.StepsLeft = b - 1
-	bb = Fn5714(m, 0, 4)
+	bb = Fn5729(m, 0, 4)
 	a = m.M
 	b = m.StepsLeft
 	bc = m.G1
@@ -12589,7 +8959,7 @@ M:
 	goto c
 k:
 	m.StepsLeft = b - 1
-	bq = Fn2229(m, p)
+	bq = Fn2244(m, p)
 	a = m.M
 	b = m.StepsLeft
 	af = 1
@@ -12637,7 +9007,7 @@ V:
 	goto p
 Q:
 	m.StepsLeft = b - 1
-	bv = Fn3999(m, c, x)
+	bv = Fn4014(m, c, x)
 	a = m.M
 	b = m.StepsLeft
 	bw = m.G1
@@ -12734,7 +9104,7 @@ aa:
 	N = bN - 16
 	m.G0 = N
 	m.StepsLeft = b - 1
-	al = Fn11109(m)
+	al = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(N)+12)) = al
@@ -12743,7 +9113,7 @@ aa:
 	goto ab
 ac:
 	m.StepsLeft = b - 1
-	Fn10161(m, O)
+	Fn10176(m, O)
 	a = m.M
 	b = m.StepsLeft
 	bP = m.G1
@@ -12756,7 +9126,7 @@ ae:
 	goto d
 U:
 	m.StepsLeft = b - 1
-	b2 = Fn2229(m, p)
+	b2 = Fn2244(m, p)
 	a = m.M
 	b = m.StepsLeft
 	b3 = m.G1
@@ -12772,218 +9142,7 @@ q:
 	m.StepsLeft = b
 	return c
 }
-func Fn2334(m *base.Module, l0 int32, l1 int32) {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var h, B, C, D, E, F, i, G, H, I, d, e, o, J, K, L int32
-	var N, O, P, Q, j, R, p, c, k, S, T, U, q, r, V, s int32
-	var W, X, Y, Z, aa, l, ab, t, ac, f, g, ad, ae, u, af, v int32
-	var ag, w, x, ah, y, z, A, ai, aj, ak, al, am, an, n, ao, ap int32
-	var aq int32
-	h = 0
-	B = m.G1
-	if B == 2 {
-		goto d
-	}
-	d = l0
-	e = l1
-	o = h
-e:
-	J = m.G1
-	if J == 2 {
-		goto f
-	}
-	j = h
-g:
-	R = m.G1
-	if R == 0 {
-		goto h
-	}
-	c = o
-	k = h
-i:
-	S = m.G1
-	T = m.G1
-	if T != 0 {
-		goto j
-	}
-	if k != 0 {
-		goto a
-	}
-	U = int32(*(*uint8)(unsafe.Add(a, uint32(c)+17)))
-	q = base.B2i32(U&144 == 0)
-k:
-	if q != 0 {
-		goto l
-	}
-	r = 1
-m:
-	if r != 0 {
-		goto n
-	}
-o:
-	Y = m.G1
-	if Y == 0 {
-		goto p
-	}
-a:
-	aa = m.G1
-	if aa != 0 {
-		goto q
-	}
-	l = base.B2i32(e == 3082)
-r:
-	ab = m.G1
-	if ab == 0 {
-		goto s
-	}
-	f = e
-	g = l
-t:
-	ad = m.G1
-	if ad|g != 0 {
-		goto u
-	}
-	x = 0
-v:
-	ah = m.G1
-	if ah == 0 {
-		goto w
-	}
-b:
-	m.StepsLeft = b
-	return
-d:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
-	F = m.G2
-	i = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(i)))
-	H = *(*int32)(unsafe.Add(a, uint32(i)+4))
-	I = *(*int32)(unsafe.Add(a, uint32(i)+8))
-	d = G
-	e = H
-	o = I
-	goto e
-c:
-	ai = m.G2
-	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
-	*(*int32)(unsafe.Add(a, uint32(aj))) = A
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 4
-	an = m.G2
-	n = *(*int32)(unsafe.Add(a, uint32(an)))
-	*(*int32)(unsafe.Add(a, uint32(n))) = d
-	*(*int32)(unsafe.Add(a, uint32(n)+4)) = y
-	*(*int32)(unsafe.Add(a, uint32(n)+8)) = z
-	ao = m.G2
-	ap = m.G2
-	aq = *(*int32)(unsafe.Add(a, uint32(ap)))
-	*(*int32)(unsafe.Add(a, uint32(ao))) = aq + 12
-	m.StepsLeft = b
-	return
-f:
-	K = m.G2
-	L = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(L)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	j = Q
-	goto g
-h:
-	p = *(*int32)(unsafe.Add(a, uint32(d)+312))
-	c = p
-	k = base.B2i32(p == 0)
-	goto i
-j:
-	q = k
-	goto k
-l:
-	r = S
-	goto m
-n:
-	V = m.G1
-	s = 0
-	if base.B2i32(V == s)|base.B2i32(j == s) != 0 {
-		goto x
-	}
-y:
-	X = m.G1
-	if X == 0 {
-		goto a
-	}
-	goto o
-x:
-	m.StepsLeft = b - 1
-	Fn2331(m, c)
-	a = m.M
-	b = m.StepsLeft
-	W = m.G1
-	if W == 1 {
-		y = e
-		z = c
-		A = 0
-		goto c
-	}
-	goto y
-p:
-	Z = 1
-	*(*uint16)(unsafe.Add(a, uint32(c)+16)) = uint16(Z)
-	goto a
-q:
-	l = c
-	goto r
-s:
-	if l != 0 {
-		goto b
-	}
-	if e&251 != 10 {
-		goto b
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(d)))
-	ac = *(*int32)(unsafe.Add(a, uint32(t)+68))
-	f = t
-	g = ac
-	goto t
-u:
-	ae = m.G1
-	if base.B2i32(ae == 0)|base.B2i32(j == 1) != 0 {
-		goto z
-	}
-	w = f
-A:
-	x = w
-	goto v
-z:
-	u = 0
-	m.StepsLeft = b - 1
-	af = m.T0[g].(func(*base.Module, int32, int32, int32) int32)(m, f, u, u)
-	a = m.M
-	b = m.StepsLeft
-	v = 1
-	ag = m.G1
-	if ag == v {
-		y = f
-		z = g
-		A = v
-		goto c
-	}
-	w = af
-	goto A
-w:
-	*(*int32)(unsafe.Add(a, uint32(d)+76)) = x
-	goto b
-}
-func Fn2361(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn2376(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -13189,7 +9348,7 @@ s:
 	m.StepsLeft = b
 	return l
 }
-func Fn2466(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn2481(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -13327,7 +9486,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = b - 1
-	Fn2255(m, e)
+	Fn2270(m, e)
 	a = m.M
 	b = m.StepsLeft
 	V = m.G1
@@ -13357,7 +9516,7 @@ p:
 	m.StepsLeft = b
 	return o
 }
-func Fn2498(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
+func Fn2513(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -13633,7 +9792,7 @@ G:
 	goto z
 F:
 	m.StepsLeft = c - 1
-	aO = Fn2497(m, b, r, s, t, u)
+	aO = Fn2512(m, b, r, s, t, u)
 	a = m.M
 	c = m.StepsLeft
 	aP = m.G1
@@ -13690,7 +9849,7 @@ l:
 	m.StepsLeft = c
 	return k
 }
-func Fn2554(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32 {
+func Fn2569(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32 {
 	e := m.StepsLeft
 	if e < 0 {
 		e = base.StepsOut(m, e)
@@ -13824,7 +9983,7 @@ h:
 j:
 	i = 0
 	m.StepsLeft = e - 1
-	ao = Fn2555(m, f, o, p, q, r, s, t, g, i, i, i)
+	ao = Fn2570(m, f, o, p, q, r, s, t, g, i, i, i)
 	a = m.M
 	e = m.StepsLeft
 	ap = m.G1
@@ -13982,7 +10141,7 @@ F:
 	goto G
 z:
 	m.StepsLeft = e - 1
-	Fn2334(m, b, 7)
+	Fn2349(m, b, 7)
 	a = m.M
 	e = m.StepsLeft
 	aO = m.G1
@@ -14001,7 +10160,7 @@ q:
 	m.StepsLeft = e
 	return O
 }
-func Fn2665(m *base.Module, l0 int32) {
+func Fn2680(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -14212,7 +10371,7 @@ s:
 	*(*int32)(unsafe.Add(a, uint32(c)+156)) = j
 	goto t
 }
-func Fn2715(m *base.Module, l0 int32) {
+func Fn2730(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -14342,7 +10501,7 @@ i:
 	if j != 0 {
 		goto a
 	}
-	Q = *(*int32)(unsafe.Add(a, _consts[25]))
+	Q = *(*int32)(unsafe.Add(a, _consts[24]))
 	e = base.B2i32(Q == 0)
 	goto j
 k:
@@ -14350,7 +10509,7 @@ k:
 		u = e
 		goto q
 	}
-	S = *(*int32)(unsafe.Add(a, _consts[27]))
+	S = *(*int32)(unsafe.Add(a, _consts[26]))
 	f = S
 	goto l
 m:
@@ -14367,17 +10526,17 @@ m:
 	k = U
 	goto n
 o:
-	X = 28480744
-	Y = *(*int32)(unsafe.Add(a, _consts[28]))
-	*(*int32)(unsafe.Add(a, _consts[28])) = Y - k
-	Z = 28480780
-	aa = *(*int32)(unsafe.Add(a, _consts[29]))
+	X = 28484472
+	Y = *(*int32)(unsafe.Add(a, _consts[27]))
+	*(*int32)(unsafe.Add(a, _consts[27])) = Y - k
+	Z = 28484508
+	aa = *(*int32)(unsafe.Add(a, _consts[28]))
 	s = aa - 1
-	*(*int32)(unsafe.Add(a, _consts[29])) = s
+	*(*int32)(unsafe.Add(a, _consts[28])) = s
 	t = s
 	goto p
 r:
-	ac = *(*int32)(unsafe.Add(a, _consts[26]))
+	ac = *(*int32)(unsafe.Add(a, _consts[25]))
 	l = ac
 	goto s
 t:
@@ -14399,7 +10558,7 @@ u:
 	*(*int32)(unsafe.Add(a, uint32(c)+16)) = 0
 	goto v
 }
-func Fn2836(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn2851(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -14428,7 +10587,7 @@ func Fn2836(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	r = *(*int32)(unsafe.Add(a, uint32(l0)))
 	h = *(*int32)(unsafe.Add(a, uint32(l0)+4))
 	m.StepsLeft = b - 1
-	c = Fn2489(m, r, p, h)
+	c = Fn2504(m, r, p, h)
 	a = m.M
 	b = m.StepsLeft
 	if c == 0 {
@@ -14449,8 +10608,8 @@ h:
 	if s == D {
 		goto i
 	}
-	aj = int32(*(*uint8)(unsafe.Add(a, uint32(s)+uint32(_consts[30]))))
-	ak = int32(*(*uint8)(unsafe.Add(a, uint32(D)+uint32(_consts[30]))))
+	aj = int32(*(*uint8)(unsafe.Add(a, uint32(s)+uint32(_consts[29]))))
+	ak = int32(*(*uint8)(unsafe.Add(a, uint32(D)+uint32(_consts[29]))))
 	if aj != ak {
 		goto j
 	}
@@ -14465,7 +10624,7 @@ b:
 	aH = int32(*(*uint16)(unsafe.Add(a, uint32(c)+40)))
 	*(*uint16)(unsafe.Add(a, uint32(e)+56)) = uint16(aH)
 	m.StepsLeft = b - 1
-	Fn2871(m, q, 1, c+38, e+8)
+	Fn2886(m, q, 1, c+38, e+8)
 	a = m.M
 	b = m.StepsLeft
 	aI = int32(*(*uint16)(unsafe.Add(a, uint32(e)+56)))
@@ -14479,7 +10638,7 @@ f:
 	az = int32(*(*uint16)(unsafe.Add(a, uint32(d)+50)))
 	aA = *(*int32)(unsafe.Add(a, uint32(d)+8))
 	m.StepsLeft = b - 1
-	Fn2871(m, q, az+1, aA, d)
+	Fn2886(m, q, az+1, aA, d)
 	a = m.M
 	b = m.StepsLeft
 	aB = int32(*(*uint16)(unsafe.Add(a, uint32(d)+55)))
@@ -14564,8 +10723,8 @@ q:
 	if v == L {
 		goto r
 	}
-	an = int32(*(*uint8)(unsafe.Add(a, uint32(v)+uint32(_consts[30]))))
-	ao = int32(*(*uint8)(unsafe.Add(a, uint32(L)+uint32(_consts[30]))))
+	an = int32(*(*uint8)(unsafe.Add(a, uint32(v)+uint32(_consts[29]))))
+	ao = int32(*(*uint8)(unsafe.Add(a, uint32(L)+uint32(_consts[29]))))
 	if an != ao {
 		goto s
 	}
@@ -14611,7 +10770,7 @@ w:
 	W = k + 28
 	X = k + 32
 y:
-	Y = 28481140
+	Y = 28484868
 	Z = *(*int32)(unsafe.Add(a, uint32(W)))
 	if Z == 0 {
 		C = Y
@@ -14642,8 +10801,8 @@ A:
 	if B == ac {
 		goto B
 	}
-	av = int32(*(*uint8)(unsafe.Add(a, uint32(B)+uint32(_consts[30]))))
-	aw = int32(*(*uint8)(unsafe.Add(a, uint32(ac)+uint32(_consts[30]))))
+	av = int32(*(*uint8)(unsafe.Add(a, uint32(B)+uint32(_consts[29]))))
+	aw = int32(*(*uint8)(unsafe.Add(a, uint32(ac)+uint32(_consts[29]))))
 	if av != aw {
 		goto g
 	}
@@ -14662,13 +10821,13 @@ D:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	w = int32(*(*uint8)(unsafe.Add(a, uint32(l)+uint32(_consts[31]))))
+	w = int32(*(*uint8)(unsafe.Add(a, uint32(l)+uint32(_consts[30]))))
 	O = int32(*(*uint8)(unsafe.Add(a, uint32(l+h))))
 	if w == O {
 		goto E
 	}
-	ap = int32(*(*uint8)(unsafe.Add(a, uint32(w)+uint32(_consts[30]))))
-	aq = int32(*(*uint8)(unsafe.Add(a, uint32(O)+uint32(_consts[30]))))
+	ap = int32(*(*uint8)(unsafe.Add(a, uint32(w)+uint32(_consts[29]))))
+	aq = int32(*(*uint8)(unsafe.Add(a, uint32(O)+uint32(_consts[29]))))
 	if ap != aq {
 		goto d
 	}
@@ -14720,7 +10879,7 @@ B:
 	C = n
 	goto e
 }
-func Fn3485(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn3500(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -14868,7 +11027,7 @@ v:
 l:
 	y = 1
 	m.StepsLeft = b - 1
-	ai = Fn2275(m, c, y)
+	ai = Fn2290(m, c, y)
 	a = m.M
 	b = m.StepsLeft
 	aj = m.G1
@@ -14886,7 +11045,7 @@ o:
 		goto a
 	}
 	m.StepsLeft = b - 1
-	al = Fn2596(m, g)
+	al = Fn2611(m, g)
 	a = m.M
 	b = m.StepsLeft
 	A = *(*int32)(unsafe.Add(a, uint32(f)))
@@ -15013,7 +11172,7 @@ H:
 	goto I
 J:
 	m.StepsLeft = b - 1
-	Fn2331(m, d)
+	Fn2346(m, d)
 	a = m.M
 	b = m.StepsLeft
 	aG = m.G1
@@ -15035,7 +11194,7 @@ u:
 	*(*int64)(unsafe.Add(a, uint32(e))) = h
 	goto a
 }
-func Fn3490(m *base.Module, l0 int32) {
+func Fn3505(m *base.Module, l0 int32) {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -15365,7 +11524,7 @@ af:
 	goto Q
 ae:
 	m.StepsLeft = c - 1
-	Fn2331(m, b)
+	Fn2346(m, b)
 	a = m.M
 	c = m.StepsLeft
 	aR = m.G1
@@ -15407,7 +11566,7 @@ ah:
 	goto Z
 ag:
 	m.StepsLeft = c - 1
-	a0 = Fn2327(m, b, e, 0)
+	a0 = Fn2342(m, b, e, 0)
 	a = m.M
 	c = m.StepsLeft
 	Q = 1
@@ -15477,7 +11636,7 @@ ap:
 	goto A
 am:
 	m.StepsLeft = c - 1
-	Fn2426(m, f, d)
+	Fn2441(m, f, d)
 	a = m.M
 	c = m.StepsLeft
 	ab = 1
@@ -15503,7 +11662,7 @@ B:
 	goto d
 C:
 	m.StepsLeft = c - 1
-	Fn2399(m, d)
+	Fn2414(m, d)
 	a = m.M
 	c = m.StepsLeft
 	bx = m.G1
@@ -15516,7 +11675,7 @@ C:
 	goto a
 	goto a
 }
-func Fn3584(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn3599(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -15848,7 +12007,7 @@ af:
 	goto Q
 ae:
 	m.StepsLeft = b - 1
-	Fn2331(m, c)
+	Fn2346(m, c)
 	a = m.M
 	b = m.StepsLeft
 	bk = m.G1
@@ -15890,7 +12049,7 @@ ah:
 	goto Z
 ag:
 	m.StepsLeft = b - 1
-	bt = Fn2327(m, c, e, 0)
+	bt = Fn2342(m, c, e, 0)
 	a = m.M
 	b = m.StepsLeft
 	ad = 1
@@ -15953,7 +12112,7 @@ w:
 	goto x
 y:
 	m.StepsLeft = b - 1
-	bU = Fn2411(m, y)
+	bU = Fn2426(m, y)
 	a = m.M
 	b = m.StepsLeft
 	am = 1
@@ -16106,7 +12265,7 @@ aH:
 	goto av
 aG:
 	m.StepsLeft = b - 1
-	Fn2331(m, j)
+	Fn2346(m, j)
 	a = m.M
 	b = m.StepsLeft
 	cg = m.G1
@@ -16162,7 +12321,7 @@ aJ:
 	goto aK
 aD:
 	m.StepsLeft = b - 1
-	Fn2326(m, L, 25167726, 0)
+	Fn2341(m, L, 25167726, 0)
 	a = m.M
 	b = m.StepsLeft
 	aw = 1
@@ -16198,152 +12357,7 @@ aL:
 	goto a
 	goto a
 }
-func Fn3915(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32 {
-	d := m.StepsLeft
-	if d < 0 {
-		d = base.StepsOut(m, d)
-	}
-	a := m.M
-	var s, x, y, z, A, B, b, C, D, E, F, G, H, I, J, K int32
-	var f, h, i, j, k, l, n, o, t, L, N, O, P, Q, R, S int32
-	var u, T, U, e, V, W, g, p, q, r, X, v, Y, Z, w, aa int32
-	var ab, ac, ad, ae, af, ag, c, ah, ai, aj int32
-	s = 0
-	x = m.G1
-	if x == 2 {
-		goto a
-	}
-	f = l0
-	h = l1
-	i = l2
-	j = l3
-	k = l4
-	l = l5
-	n = l6
-	o = l7
-	t = s
-b:
-	L = m.G1
-	if L == 2 {
-		goto c
-	}
-	u = s
-d:
-	T = m.G1
-	if T == 0 {
-		goto e
-	}
-	g = f
-	p = h
-	q = o
-	r = t
-f:
-	X = m.G1
-	v = 0
-	if base.B2i32(X == v)|base.B2i32(u == v) != 0 {
-		goto g
-	}
-	w = g
-h:
-	aa = m.G1
-	if aa == 0 {
-		goto i
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-a:
-	y = m.G2
-	z = m.G2
-	A = *(*int32)(unsafe.Add(a, uint32(z)))
-	*(*int32)(unsafe.Add(a, uint32(y))) = A - 36
-	B = m.G2
-	b = *(*int32)(unsafe.Add(a, uint32(B)))
-	C = *(*int32)(unsafe.Add(a, uint32(b)))
-	D = *(*int32)(unsafe.Add(a, uint32(b)+4))
-	E = *(*int32)(unsafe.Add(a, uint32(b)+8))
-	F = *(*int32)(unsafe.Add(a, uint32(b)+12))
-	G = *(*int32)(unsafe.Add(a, uint32(b)+16))
-	H = *(*int32)(unsafe.Add(a, uint32(b)+20))
-	I = *(*int32)(unsafe.Add(a, uint32(b)+24))
-	J = *(*int32)(unsafe.Add(a, uint32(b)+28))
-	K = *(*int32)(unsafe.Add(a, uint32(b)+32))
-	f = C
-	h = D
-	i = E
-	j = F
-	k = G
-	l = H
-	n = I
-	o = J
-	t = K
-	goto b
-j:
-	ab = m.G2
-	ac = *(*int32)(unsafe.Add(a, uint32(ab)))
-	*(*int32)(unsafe.Add(a, uint32(ac))) = 0
-	ad = m.G2
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(ad))) = af + 4
-	ag = m.G2
-	c = *(*int32)(unsafe.Add(a, uint32(ag)))
-	*(*int32)(unsafe.Add(a, uint32(c))) = g
-	*(*int32)(unsafe.Add(a, uint32(c)+4)) = p
-	*(*int32)(unsafe.Add(a, uint32(c)+8)) = i
-	*(*int32)(unsafe.Add(a, uint32(c)+12)) = j
-	*(*int32)(unsafe.Add(a, uint32(c)+16)) = k
-	*(*int32)(unsafe.Add(a, uint32(c)+20)) = l
-	*(*int32)(unsafe.Add(a, uint32(c)+24)) = n
-	*(*int32)(unsafe.Add(a, uint32(c)+28)) = q
-	*(*int32)(unsafe.Add(a, uint32(c)+32)) = r
-	ah = m.G2
-	ai = m.G2
-	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
-	*(*int32)(unsafe.Add(a, uint32(ah))) = aj + 36
-	m.StepsLeft = d
-	return 0
-c:
-	N = m.G2
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	*(*int32)(unsafe.Add(a, uint32(N))) = P - 4
-	Q = m.G2
-	R = *(*int32)(unsafe.Add(a, uint32(Q)))
-	S = *(*int32)(unsafe.Add(a, uint32(R)))
-	u = S
-	goto d
-e:
-	U = m.G0
-	e = U - 16
-	m.G0 = e
-	*(*int32)(unsafe.Add(a, uint32(e)+4)) = h
-	*(*int32)(unsafe.Add(a, uint32(e)+8)) = o
-	*(*int32)(unsafe.Add(a, uint32(e)+12)) = f + 20
-	V = *(*int32)(unsafe.Add(a, uint32(f)+16))
-	W = *(*int32)(unsafe.Add(a, uint32(f)+12))
-	g = W
-	p = V
-	q = e + 4
-	r = e
-	goto f
-g:
-	m.StepsLeft = d - 1
-	Y = m.T0[g].(func(*base.Module, int32, int32, int32, int32, int32, int32, int32, int32) int32)(m, p, q, i, j, k, l, n, 1593)
-	a = m.M
-	d = m.StepsLeft
-	Z = m.G1
-	if Z == 1 {
-		goto j
-	}
-	w = Y
-	goto h
-i:
-	m.G0 = r + 16
-	m.StepsLeft = d
-	return w
-}
-func Fn3918(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn3933(m *base.Module, l0 int32, l1 int32) int32 {
 	a := m.StepsLeft
 	f := m.M
 	var g, H, i, j, k, c, l, n, o, p, q, r, s, b, d, t int32
@@ -16469,7 +12483,7 @@ i:
 	goto e
 	goto e
 }
-func Fn3998(m *base.Module, l0 int32, l1 int32) {
+func Fn4013(m *base.Module, l0 int32, l1 int32) {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -16622,7 +12636,7 @@ p:
 	goto q
 j:
 	m.StepsLeft = c - 1
-	Fn3997(m, b, i)
+	Fn4012(m, b, i)
 	a = m.M
 	c = m.StepsLeft
 	S = m.G1
@@ -16632,7 +12646,7 @@ j:
 	goto b
 	goto b
 }
-func Fn4001(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn4016(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -16752,7 +12766,7 @@ m:
 	goto n
 h:
 	m.StepsLeft = c - 1
-	U = Fn4000(m, b, e)
+	U = Fn4015(m, b, e)
 	a = m.M
 	c = m.StepsLeft
 	V = m.G1
@@ -16765,7 +12779,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = c - 1
-	Fn3983(m, b, g, e, i, l)
+	Fn3998(m, b, g, e, i, l)
 	a = m.M
 	c = m.StepsLeft
 	u = 1
@@ -16788,7 +12802,7 @@ l:
 	m.StepsLeft = c
 	return b
 }
-func Fn4027(m *base.Module, l0 int32) int32 {
+func Fn4042(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -16896,7 +12910,7 @@ f:
 	O = *(*int32)(unsafe.Add(a, uint32(d+12)))
 	p = O
 p:
-	P = *(*int32)(unsafe.Add(a, _consts[24]))
+	P = *(*int32)(unsafe.Add(a, _consts[23]))
 	f = P
 	e = p
 	goto g
@@ -16905,7 +12919,7 @@ o:
 	goto p
 h:
 	m.StepsLeft = b - 1
-	R = Fn3979(m, f, e)
+	R = Fn3994(m, f, e)
 	a = m.M
 	b = m.StepsLeft
 	S = m.G1
@@ -16932,7 +12946,7 @@ q:
 	goto r
 l:
 	m.StepsLeft = b - 1
-	Fn3983(m, c, 0, e, j, c)
+	Fn3998(m, c, 0, e, j, c)
 	a = m.M
 	b = m.StepsLeft
 	s = 1
@@ -16955,7 +12969,7 @@ n:
 	m.StepsLeft = b
 	return c
 }
-func Fn4082(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn4097(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -17075,7 +13089,7 @@ m:
 	goto n
 h:
 	m.StepsLeft = c - 1
-	U = Fn4000(m, b, e)
+	U = Fn4015(m, b, e)
 	a = m.M
 	c = m.StepsLeft
 	V = m.G1
@@ -17088,7 +13102,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = c - 1
-	Fn3983(m, b, g, e, i, l)
+	Fn3998(m, b, g, e, i, l)
 	a = m.M
 	c = m.StepsLeft
 	u = 1
@@ -17111,7 +13125,7 @@ l:
 	m.StepsLeft = c
 	return b
 }
-func Fn4358(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn4373(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -17323,7 +13337,7 @@ s:
 	goto t
 u:
 	m.StepsLeft = b - 1
-	aD = Fn9413(m, j, q, r)
+	aD = Fn9428(m, j, q, r)
 	a = m.M
 	b = m.StepsLeft
 	aE = m.G1
@@ -17433,7 +13447,7 @@ C:
 	goto D
 E:
 	m.StepsLeft = b - 1
-	ba = Fn9413(m, x, y, z)
+	ba = Fn9428(m, x, y, z)
 	a = m.M
 	b = m.StepsLeft
 	bb = m.G1
@@ -17447,7 +13461,7 @@ p:
 	m.StepsLeft = b
 	return bo
 }
-func Fn4367(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn4382(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -17604,7 +13618,7 @@ l:
 		goto t
 	}
 	t = o
-	u = 2101
+	u = 2112
 	v = n
 	I = H
 u:
@@ -17701,7 +13715,7 @@ x:
 z:
 	y = 0
 	m.StepsLeft = b - 1
-	aG = Fn9419(m, t, 4442, y, w, y)
+	aG = Fn9434(m, t, 4453, y, w, y)
 	a = m.M
 	b = m.StepsLeft
 	aH = m.G1
@@ -17734,7 +13748,7 @@ r:
 	m.G0 = e + 16
 	goto s
 }
-func Fn4463(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn4478(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -17862,7 +13876,7 @@ j:
 	g = be
 	goto k
 l:
-	bg = *(*int32)(unsafe.Add(a, _consts[32]))
+	bg = *(*int32)(unsafe.Add(a, _consts[31]))
 	f = bg
 	goto m
 n:
@@ -17958,11 +13972,11 @@ z:
 	goto A
 B:
 	m.StepsLeft = b - 1
-	by = Fn12693(m, s)
+	by = Fn12708(m, s)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	bz = Fn4628(m)
+	bz = Fn4643(m)
 	a = m.M
 	b = m.StepsLeft
 	R = by
@@ -17971,7 +13985,7 @@ B:
 D:
 	aw = 0
 	m.StepsLeft = b - 1
-	bB = Fn9961(m, s, R, S, aw)
+	bB = Fn9976(m, s, R, S, aw)
 	a = m.M
 	b = m.StepsLeft
 	bC = m.G1
@@ -18138,7 +14152,7 @@ N:
 		aH = k
 		goto Y
 	}
-	aD = base.B2i32(k == 567)
+	aD = base.B2i32(k == 575)
 	goto O
 P:
 	if aD != 0 {
@@ -18152,7 +14166,7 @@ P:
 R:
 	aF = 1
 	m.StepsLeft = b - 1
-	Fn10931(m, j, F, aF, u, G)
+	Fn10946(m, j, F, aF, u, G)
 	a = m.M
 	b = m.StepsLeft
 	cc = m.G1
@@ -18166,7 +14180,7 @@ R:
 V:
 	X = 1
 	m.StepsLeft = b - 1
-	Fn10931(m, j, F, 8, X, G)
+	Fn10946(m, j, F, 8, X, G)
 	a = m.M
 	b = m.StepsLeft
 	cf = m.G1
@@ -18187,7 +14201,7 @@ Z:
 	goto aa
 ab:
 	m.StepsLeft = b - 1
-	Fn5051(m, Y, 25337868, d)
+	Fn5066(m, Y, 25338002, d)
 	a = m.M
 	b = m.StepsLeft
 	ck = m.G1
@@ -18204,7 +14218,7 @@ ad:
 	}
 r:
 	m.StepsLeft = b - 1
-	cx = Fn4417(m, f, 0, 10)
+	cx = Fn4432(m, f, 0, 10)
 	a = m.M
 	b = m.StepsLeft
 	cy = m.G1
@@ -18310,11 +14324,11 @@ ag:
 	goto ah
 ai:
 	m.StepsLeft = b - 1
-	cQ = Fn12693(m, v)
+	cQ = Fn12708(m, v)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	cR = Fn4628(m)
+	cR = Fn4643(m)
 	a = m.M
 	b = m.StepsLeft
 	ae = cQ
@@ -18323,7 +14337,7 @@ ai:
 ak:
 	aN = 0
 	m.StepsLeft = b - 1
-	cT = Fn9961(m, v, ae, af, aN)
+	cT = Fn9976(m, v, ae, af, aN)
 	a = m.M
 	b = m.StepsLeft
 	cU = m.G1
@@ -18488,7 +14502,7 @@ au:
 		aX = p
 		goto aF
 	}
-	aT = base.B2i32(p == 567)
+	aT = base.B2i32(p == 575)
 	goto av
 aw:
 	if aT != 0 {
@@ -18502,7 +14516,7 @@ aw:
 ay:
 	aV = 1
 	m.StepsLeft = b - 1
-	Fn10931(m, o, J, aV, x, K)
+	Fn10946(m, o, J, aV, x, K)
 	a = m.M
 	b = m.StepsLeft
 	du = m.G1
@@ -18516,7 +14530,7 @@ ay:
 aC:
 	al = 1
 	m.StepsLeft = b - 1
-	Fn10931(m, o, J, 8, al, K)
+	Fn10946(m, o, J, 8, al, K)
 	a = m.M
 	b = m.StepsLeft
 	dx = m.G1
@@ -18537,7 +14551,7 @@ aG:
 	goto aH
 aI:
 	m.StepsLeft = b - 1
-	Fn5051(m, am, 25337868, e)
+	Fn5066(m, am, 25338002, e)
 	a = m.M
 	b = m.StepsLeft
 	dC = m.G1
@@ -18553,284 +14567,7 @@ aK:
 	for {
 	}
 }
-func Fn4605(m *base.Module, l0 int32, l1 int32) {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var u, H, I, J, K, L, h, N, O, P, c, e, v, Q, R, S int32
-	var T, U, V, W, i, X, Y, j, w, Z, aa, ab, f, d, ac, x int32
-	var ad, y, ae, af, k, ag, l, z, ah, n, ai, aj, ak, al, am, an int32
-	var o, ao, ap, aq, g, p, q, ar, as, at, au, av, aw, ax, r, ay int32
-	var A, az, aA, aB, B, aC, aD, C, aE, aF, aG, aH, aI, aJ, s, aK int32
-	var aL, aM, D, aN, E, F, G, aO, aP, aQ, aR, aS, aT, t, aU, aV int32
-	var aW int32
-	_ = aB
-	u = 0
-	H = m.G1
-	if H == 2 {
-		goto d
-	}
-	c = l0
-	e = l1
-	v = u
-e:
-	Q = m.G1
-	if Q == 2 {
-		goto f
-	}
-	i = u
-g:
-	X = m.G1
-	if X == 0 {
-		goto h
-	}
-	f = e
-	d = v
-i:
-	ac = m.G1
-	if d != 0 {
-		goto j
-	}
-	x = 1
-k:
-	if x != 0 {
-		goto l
-	}
-	l = d
-m:
-	z = 1
-	ah = m.G1
-	if ah != 0 {
-		goto n
-	}
-	n = f<<(uint(z)%32) | z
-o:
-	ai = m.G1
-	if base.B2i32(ai == 0)|base.B2i32(i == 1) != 0 {
-		goto p
-	}
-q:
-	m.StepsLeft = b
-	return
-d:
-	I = m.G2
-	J = m.G2
-	K = *(*int32)(unsafe.Add(a, uint32(J)))
-	*(*int32)(unsafe.Add(a, uint32(I))) = K - 12
-	L = m.G2
-	h = *(*int32)(unsafe.Add(a, uint32(L)))
-	N = *(*int32)(unsafe.Add(a, uint32(h)))
-	O = *(*int32)(unsafe.Add(a, uint32(h)+8))
-	P = *(*int32)(unsafe.Add(a, uint32(h)+4))
-	c = N
-	e = P
-	v = O
-	goto e
-b:
-	aO = m.G2
-	aP = *(*int32)(unsafe.Add(a, uint32(aO)))
-	*(*int32)(unsafe.Add(a, uint32(aP))) = G
-	aQ = m.G2
-	aR = m.G2
-	aS = *(*int32)(unsafe.Add(a, uint32(aR)))
-	*(*int32)(unsafe.Add(a, uint32(aQ))) = aS + 4
-	aT = m.G2
-	t = *(*int32)(unsafe.Add(a, uint32(aT)))
-	*(*int32)(unsafe.Add(a, uint32(t))) = c
-	*(*int32)(unsafe.Add(a, uint32(t)+4)) = E
-	*(*int32)(unsafe.Add(a, uint32(t)+8)) = F
-	aU = m.G2
-	aV = m.G2
-	aW = *(*int32)(unsafe.Add(a, uint32(aV)))
-	*(*int32)(unsafe.Add(a, uint32(aU))) = aW + 12
-	m.StepsLeft = b
-	return
-f:
-	R = m.G2
-	S = m.G2
-	T = *(*int32)(unsafe.Add(a, uint32(S)))
-	*(*int32)(unsafe.Add(a, uint32(R))) = T - 4
-	U = m.G2
-	V = *(*int32)(unsafe.Add(a, uint32(U)))
-	W = *(*int32)(unsafe.Add(a, uint32(V)))
-	i = W
-	goto g
-h:
-	if e == 0 {
-		goto r
-	}
-	Y = *(*int32)(unsafe.Add(a, uint32(e+68)))
-	j = Y & 16777215
-	if 126 < uint32(j) {
-		goto s
-	}
-	w = j
-t:
-	Z = *(*int32)(unsafe.Add(a, uint32(c)))
-	*(*int32)(unsafe.Add(a, uint32(c))) = Z&-532676609 | w<<22
-	m.StepsLeft = b
-	return
-s:
-	aa = *(*int32)(unsafe.Add(a, uint32(c)))
-	*(*int32)(unsafe.Add(a, uint32(c))) = aa | 532676608
-	ab = *(*int32)(unsafe.Add(a, _consts[33]))
-	f = j
-	d = ab
-	goto i
-r:
-	w = 0
-	goto t
-j:
-	x = ac
-	goto k
-l:
-	ad = m.G1
-	y = 0
-	if base.B2i32(ad == y)|base.B2i32(i == y) != 0 {
-		goto u
-	}
-	k = d
-v:
-	ag = m.G1
-	if ag == 0 {
-		goto w
-	}
-x:
-	l = k
-	goto m
-u:
-	m.StepsLeft = b - 1
-	ae = Fn9962(m, 25251995, 8)
-	a = m.M
-	b = m.StepsLeft
-	af = m.G1
-	if af == 1 {
-		E = f
-		F = d
-		G = 0
-		goto b
-	}
-	k = ae
-	goto v
-w:
-	*(*int32)(unsafe.Add(a, _consts[33])) = k
-	goto x
-n:
-	n = f
-	goto o
-p:
-	aj = m.G1
-	if aj == 2 {
-		goto y
-	}
-	g = c
-	p = l
-	q = n
-z:
-	ar = m.G1
-	if ar == 2 {
-		goto A
-	}
-	r = 0
-B:
-	ay = m.G1
-	A = 0
-	if base.B2i32(ay == A)|base.B2i32(r == A) != 0 {
-		goto C
-	}
-D:
-	aA = m.G1
-	if base.B2i32(aA == 0)|base.B2i32(r == 1) != 0 {
-		goto E
-	}
-F:
-	aD = m.G1
-	if aD == 0 {
-		goto a
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-a:
-	D = 1
-	aN = m.G1
-	if aN == D {
-		E = n
-		F = l
-		G = D
-		goto b
-	}
-	goto q
-y:
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am - 12
-	an = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(an)))
-	ao = *(*int32)(unsafe.Add(a, uint32(o)))
-	ap = *(*int32)(unsafe.Add(a, uint32(o)+4))
-	aq = *(*int32)(unsafe.Add(a, uint32(o)+8))
-	g = ao
-	p = ap
-	q = aq
-	goto z
-c:
-	aE = m.G2
-	aF = *(*int32)(unsafe.Add(a, uint32(aE)))
-	*(*int32)(unsafe.Add(a, uint32(aF))) = C
-	aG = m.G2
-	aH = m.G2
-	aI = *(*int32)(unsafe.Add(a, uint32(aH)))
-	*(*int32)(unsafe.Add(a, uint32(aG))) = aI + 4
-	aJ = m.G2
-	s = *(*int32)(unsafe.Add(a, uint32(aJ)))
-	*(*int32)(unsafe.Add(a, uint32(s))) = g
-	*(*int32)(unsafe.Add(a, uint32(s)+4)) = p
-	*(*int32)(unsafe.Add(a, uint32(s)+8)) = q
-	aK = m.G2
-	aL = m.G2
-	aM = *(*int32)(unsafe.Add(a, uint32(aL)))
-	*(*int32)(unsafe.Add(a, uint32(aK))) = aM + 12
-	goto a
-A:
-	as = m.G2
-	at = m.G2
-	au = *(*int32)(unsafe.Add(a, uint32(at)))
-	*(*int32)(unsafe.Add(a, uint32(as))) = au - 4
-	av = m.G2
-	aw = *(*int32)(unsafe.Add(a, uint32(av)))
-	ax = *(*int32)(unsafe.Add(a, uint32(aw)))
-	r = ax
-	goto B
-C:
-	m.StepsLeft = b - 1
-	Fn10674(m, g)
-	a = m.M
-	b = m.StepsLeft
-	az = m.G1
-	if az == 1 {
-		C = 0
-		goto c
-	}
-	goto D
-E:
-	m.StepsLeft = b - 1
-	aB = Fn10678(m, g, p, q)
-	a = m.M
-	b = m.StepsLeft
-	B = 1
-	aC = m.G1
-	if aC == B {
-		C = B
-		goto c
-	}
-	goto F
-	goto a
-}
-func Fn4639(m *base.Module) int32 {
+func Fn4654(m *base.Module) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -18932,12 +14669,12 @@ g:
 	V = m.G0
 	t = V - 16
 	m.G0 = t
-	g = *(*int32)(unsafe.Add(a, _consts[34]))
+	g = *(*int32)(unsafe.Add(a, _consts[32]))
 	if g != 0 {
 		i = g
 		goto b
 	}
-	u = *(*int32)(unsafe.Add(a, _consts[35]))
+	u = *(*int32)(unsafe.Add(a, _consts[33]))
 	if u < 0 {
 		i = g
 		goto b
@@ -18949,7 +14686,7 @@ g:
 	}
 	h = 0
 q:
-	*(*int32)(unsafe.Add(a, _consts[34])) = h
+	*(*int32)(unsafe.Add(a, _consts[32])) = h
 	i = h
 b:
 	d = i
@@ -18980,7 +14717,7 @@ r:
 s:
 	aa = *(*int32)(unsafe.Add(a, _consts[20]))
 	m.StepsLeft = b - 1
-	k = Fn4009(m, aa, j)
+	k = Fn4024(m, aa, j)
 	a = m.M
 	b = m.StepsLeft
 	if k != 2 {
@@ -18994,7 +14731,7 @@ k:
 	if ac == 2 {
 		goto u
 	}
-	n = 25183973
+	n = 25184023
 	e = c
 v:
 	aj = m.G1
@@ -19071,7 +14808,7 @@ y:
 	goto z
 A:
 	m.StepsLeft = b - 1
-	Fn5079(m, n, e)
+	Fn5094(m, n, e)
 	a = m.M
 	b = m.StepsLeft
 	at = m.G1
@@ -19081,7 +14818,7 @@ A:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	Fn5082(m)
+	Fn5097(m)
 	a = m.M
 	b = m.StepsLeft
 	base.Wasm_trap_unreachable()
@@ -19096,7 +14833,7 @@ n:
 	m.StepsLeft = b
 	return o
 }
-func Fn4648(m *base.Module, l0 int32) int32 {
+func Fn4663(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -19230,7 +14967,7 @@ m:
 	aS = m.G0
 	S = aS - 16
 	m.G0 = S
-	aT = *(*int32)(unsafe.Add(a, _consts[21]))
+	aT = *(*int32)(unsafe.Add(a, _consts[34]))
 	d = S
 	i = aT
 	goto n
@@ -19342,13 +15079,13 @@ G:
 	y = bd - 16
 	m.G0 = y
 	Y = *(*int32)(unsafe.Add(a, _consts[4]))
-	Z = *(*int32)(unsafe.Add(a, _consts[21]))
+	Z = *(*int32)(unsafe.Add(a, _consts[34]))
 	if Z != 0 {
 		n = Z
 		goto d
 	}
 	m.StepsLeft = b - 1
-	aa = Fn11109(m)
+	aa = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(y)+8)) = aa
@@ -19371,13 +15108,13 @@ I:
 	if ad == 0 {
 		goto N
 	}
-	ah = *(*int32)(unsafe.Add(a, _consts[21]))
+	ah = *(*int32)(unsafe.Add(a, _consts[34]))
 	if ah != 0 {
 		z = ah
 		goto e
 	}
 	m.StepsLeft = b - 1
-	ai = Fn11109(m)
+	ai = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(o)+12)) = ai
@@ -19402,7 +15139,7 @@ N:
 K:
 	B = 0
 	m.StepsLeft = b - 1
-	Fn11453(m, A, p, B, B, l)
+	Fn11468(m, A, p, B, B, l)
 	a = m.M
 	b = m.StepsLeft
 	bk = m.G1
@@ -19414,7 +15151,7 @@ L:
 	m.G0 = o + 16
 	goto c
 t:
-	bx = *(*int32)(unsafe.Add(a, _consts[36]))
+	bx = *(*int32)(unsafe.Add(a, _consts[35]))
 	by = *(*int32)(unsafe.Add(a, uint32(bx+12)))
 	r = by
 	goto u
@@ -19505,12 +15242,12 @@ Q:
 	aq = bN
 	goto R
 S:
-	bP = *(*int32)(unsafe.Add(a, _consts[24]))
+	bP = *(*int32)(unsafe.Add(a, _consts[23]))
 	C = bP
 	goto T
 U:
 	m.StepsLeft = b - 1
-	bR = Fn3979(m, C, s)
+	bR = Fn3994(m, C, s)
 	a = m.M
 	b = m.StepsLeft
 	bS = m.G1
@@ -19523,7 +15260,7 @@ W:
 	au = as
 	goto f
 x:
-	b5 = *(*int32)(unsafe.Add(a, _consts[36]))
+	b5 = *(*int32)(unsafe.Add(a, _consts[35]))
 	D = b5
 	goto y
 z:
@@ -19533,7 +15270,7 @@ z:
 		goto Y
 	}
 	E = D
-	F = 2201
+	F = 2212
 	G = t
 	ax = aw
 Z:
@@ -19629,7 +15366,7 @@ ac:
 ae:
 	J = 0
 	m.StepsLeft = b - 1
-	cq = Fn9419(m, E, 4442, J, H, J)
+	cq = Fn9434(m, E, 4453, J, H, J)
 	a = m.M
 	b = m.StepsLeft
 	cr = m.G1
@@ -19641,7 +15378,7 @@ ag:
 	m.G0 = I + 16
 	goto g
 B:
-	cE = *(*int32)(unsafe.Add(a, _consts[21]))
+	cE = *(*int32)(unsafe.Add(a, _consts[34]))
 	if cE == 0 {
 		goto ai
 	}
@@ -19662,7 +15399,7 @@ ai:
 		goto h
 	}
 	m.StepsLeft = b - 1
-	Fn10068(m, c, aA)
+	Fn10083(m, c, aA)
 	a = m.M
 	b = m.StepsLeft
 h:
@@ -19680,12 +15417,12 @@ al:
 ak:
 	*(*int32)(unsafe.Add(a, uint32(c+44))) = 0
 	m.StepsLeft = b - 1
-	Fn10050(m, c+40)
+	Fn10065(m, c+40)
 	a = m.M
 	b = m.StepsLeft
 	goto al
 }
-func Fn4656(m *base.Module, l0 int32) int32 {
+func Fn4671(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -19787,12 +15524,12 @@ g:
 	V = m.G0
 	t = V - 16
 	m.G0 = t
-	f = *(*int32)(unsafe.Add(a, _consts[34]))
+	f = *(*int32)(unsafe.Add(a, _consts[32]))
 	if f != 0 {
 		h = f
 		goto b
 	}
-	u = *(*int32)(unsafe.Add(a, _consts[35]))
+	u = *(*int32)(unsafe.Add(a, _consts[33]))
 	if u < 0 {
 		h = f
 		goto b
@@ -19804,7 +15541,7 @@ g:
 	}
 	g = 0
 q:
-	*(*int32)(unsafe.Add(a, _consts[34])) = g
+	*(*int32)(unsafe.Add(a, _consts[32])) = g
 	h = g
 b:
 	d = h
@@ -19835,7 +15572,7 @@ r:
 s:
 	aa = *(*int32)(unsafe.Add(a, _consts[20]))
 	m.StepsLeft = b - 1
-	j = Fn4009(m, aa, i)
+	j = Fn4024(m, aa, i)
 	a = m.M
 	b = m.StepsLeft
 	if j != 2 {
@@ -19849,7 +15586,7 @@ k:
 	if ac == 2 {
 		goto u
 	}
-	l = 25183973
+	l = 25184023
 	e = c
 v:
 	aj = m.G1
@@ -19926,7 +15663,7 @@ y:
 	goto z
 A:
 	m.StepsLeft = b - 1
-	Fn5079(m, l, e)
+	Fn5094(m, l, e)
 	a = m.M
 	b = m.StepsLeft
 	at = m.G1
@@ -19936,7 +15673,7 @@ A:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	Fn5082(m)
+	Fn5097(m)
 	a = m.M
 	b = m.StepsLeft
 	base.Wasm_trap_unreachable()
@@ -19951,7 +15688,7 @@ n:
 	m.StepsLeft = b
 	return n
 }
-func Fn4693(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn4708(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -20240,7 +15977,7 @@ Y:
 	goto L
 X:
 	m.StepsLeft = b - 1
-	bA = Fn7422(m, g)
+	bA = Fn7437(m, g)
 	a = m.M
 	b = m.StepsLeft
 	bB = m.G1
@@ -20315,7 +16052,7 @@ al:
 	goto ac
 ak:
 	m.StepsLeft = b - 1
-	bG = Fn3978(m, 0)
+	bG = Fn3993(m, 0)
 	a = m.M
 	b = m.StepsLeft
 	ay = 1
@@ -20334,7 +16071,7 @@ am:
 	goto c
 ad:
 	m.StepsLeft = b - 1
-	bK = Fn3978(m, c)
+	bK = Fn3993(m, c)
 	a = m.M
 	b = m.StepsLeft
 	bL = m.G1
@@ -20349,7 +16086,7 @@ ad:
 	goto ae
 af:
 	m.StepsLeft = b - 1
-	bN = Fn6196(m, j, 0, c)
+	bN = Fn6211(m, j, 0, c)
 	a = m.M
 	b = m.StepsLeft
 	bO = m.G1
@@ -20365,7 +16102,7 @@ af:
 ah:
 	az = 0
 	m.StepsLeft = b - 1
-	bQ = Fn11055(m, i, 3169, az, az, 2312, A)
+	bQ = Fn11070(m, i, 3169, az, az, 2323, A)
 	a = m.M
 	b = m.StepsLeft
 	bR = m.G1
@@ -20387,7 +16124,7 @@ S:
 	goto T
 U:
 	m.StepsLeft = b - 1
-	Fn5051(m, O, 25254447, 0)
+	Fn5066(m, O, 25254548, 0)
 	a = m.M
 	b = m.StepsLeft
 	bW = m.G1
@@ -20496,7 +16233,7 @@ ap:
 ar:
 	aG = 0
 	m.StepsLeft = b - 1
-	cr = Fn5617(m, aG, 20506, 16)
+	cr = Fn5632(m, aG, 20506, 16)
 	a = m.M
 	b = m.StepsLeft
 	cs = m.G1
@@ -20520,7 +16257,7 @@ x:
 	X = w
 	F = 3169
 	Y = E
-	G = 2280
+	G = 2291
 	Z = u
 	aJ = E
 aw:
@@ -20657,7 +16394,7 @@ aD:
 aF:
 	aM = 0
 	m.StepsLeft = b - 1
-	c1 = Fn8065(m, G, Z, aM, -1)
+	c1 = Fn8080(m, G, Z, aM, -1)
 	a = m.M
 	b = m.StepsLeft
 	c2 = m.G1
@@ -20671,14 +16408,14 @@ aF:
 	ae = c1
 	goto aG
 aH:
-	aN = *(*int32)(unsafe.Add(a, _consts[37]))
+	aN = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(v)+28)) = aN
 	af = v + 8
 	ag = aN
 	goto aI
 aJ:
 	m.StepsLeft = b - 1
-	c5 = Fn11057(m, 5031, af, ae, ag)
+	c5 = Fn11072(m, 5042, af, ae, ag)
 	a = m.M
 	b = m.StepsLeft
 	aO = 1
@@ -20782,7 +16519,7 @@ aO:
 	goto aP
 aQ:
 	m.StepsLeft = b - 1
-	dB = Fn10816(m, I, aj, ak)
+	dB = Fn10831(m, I, aj, ak)
 	a = m.M
 	b = m.StepsLeft
 	dC = m.G1
@@ -20795,7 +16532,7 @@ aQ:
 	goto aR
 aS:
 	m.StepsLeft = b - 1
-	Fn5225(m, am)
+	Fn5240(m, am)
 	a = m.M
 	b = m.StepsLeft
 	aV = 1
@@ -20815,7 +16552,7 @@ D:
 	for {
 	}
 }
-func Fn4775(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+func Fn4790(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -21084,12 +16821,12 @@ F:
 	u = aF
 	goto G
 H:
-	aH = *(*int32)(unsafe.Add(a, _consts[24]))
+	aH = *(*int32)(unsafe.Add(a, _consts[23]))
 	o = aH
 	goto I
 J:
 	m.StepsLeft = b - 1
-	aJ = Fn3979(m, o, d)
+	aJ = Fn3994(m, o, d)
 	a = m.M
 	b = m.StepsLeft
 	aK = m.G1
@@ -21114,7 +16851,7 @@ N:
 	goto O
 P:
 	m.StepsLeft = b - 1
-	Fn3983(m, c, 0, d, n, c)
+	Fn3998(m, c, 0, d, n, c)
 	a = m.M
 	b = m.StepsLeft
 	H = 1
@@ -21144,7 +16881,7 @@ p:
 	goto q
 r:
 	m.StepsLeft = b - 1
-	a4 = Fn4805(m, f, q)
+	a4 = Fn4820(m, f, q)
 	a = m.M
 	b = m.StepsLeft
 	O = 1
@@ -21246,13 +16983,13 @@ X:
 	bo = m.G0
 	S = bo - 16
 	m.G0 = S
-	T = *(*int32)(unsafe.Add(a, _consts[37]))
+	T = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(S)+12)) = T
 	z = T
 	goto Y
 Z:
 	m.StepsLeft = b - 1
-	Fn11151(m, z, 2)
+	Fn11166(m, z, 2)
 	a = m.M
 	b = m.StepsLeft
 	bq = m.G1
@@ -21272,7 +17009,7 @@ B:
 	m.StepsLeft = b
 	return 2
 }
-func Fn4809(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn4824(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -21419,7 +17156,7 @@ d:
 	goto k
 l:
 	m.StepsLeft = b - 1
-	aa = Fn4263(m, j, 3)
+	aa = Fn4278(m, j, 3)
 	a = m.M
 	b = m.StepsLeft
 	ab = m.G1
@@ -21442,7 +17179,7 @@ n:
 	goto o
 p:
 	m.StepsLeft = b - 1
-	Fn5621(m, n, d)
+	Fn5636(m, n, d)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -21575,7 +17312,7 @@ N:
 M:
 	D = 0
 	m.StepsLeft = b - 1
-	Fn5081(m, 25280735, D)
+	Fn5096(m, 25280852, D)
 	a = m.M
 	b = m.StepsLeft
 	az = m.G1
@@ -21591,14 +17328,14 @@ O:
 	}
 G:
 	m.StepsLeft = b - 1
-	aC = Fn5095(m, g)
+	aC = Fn5110(m, g)
 	a = m.M
 	b = m.StepsLeft
 	s = aC
 	goto H
 I:
 	m.StepsLeft = b - 1
-	Fn5094(m, g, s, q)
+	Fn5109(m, g, s, q)
 	a = m.M
 	b = m.StepsLeft
 	E = 1
@@ -21618,7 +17355,7 @@ u:
 	for {
 	}
 }
-func Fn4891(m *base.Module, l0 int32) int32 {
+func Fn4906(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -21768,7 +17505,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27747360 {
+	if n == 27751072 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -21779,7 +17516,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27747360)
+	Fn5106(m, h, 27751072)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -21810,7 +17547,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25212583)
+	Fn5107(m, c, 25212650)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -21827,7 +17564,7 @@ t:
 	for {
 	}
 }
-func Fn4892(m *base.Module, l0 int32) int32 {
+func Fn4907(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -21977,7 +17714,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27747360 {
+	if n == 27751072 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -21988,7 +17725,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27747360)
+	Fn5106(m, h, 27751072)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -22019,7 +17756,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25212583)
+	Fn5107(m, c, 25212650)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -22036,7 +17773,7 @@ t:
 	for {
 	}
 }
-func Fn4893(m *base.Module, l0 int32) int32 {
+func Fn4908(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -22186,7 +17923,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27747360 {
+	if n == 27751072 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -22197,7 +17934,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27747360)
+	Fn5106(m, h, 27751072)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -22228,7 +17965,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25212583)
+	Fn5107(m, c, 25212650)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -22245,7 +17982,7 @@ t:
 	for {
 	}
 }
-func Fn4901(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn4916(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -22379,13 +18116,13 @@ f:
 	t = aj - r
 	m.G0 = t
 	m.StepsLeft = b - 1
-	z = Fn11109(m)
+	z = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(t)+12)) = z
 	ak = *(*int32)(unsafe.Add(a, uint32(z+8)))
 	m.StepsLeft = b - 1
-	al = Fn10797(m, ak)
+	al = Fn10812(m, ak)
 	a = m.M
 	b = m.StepsLeft
 	m.G0 = t + r
@@ -22403,13 +18140,13 @@ h:
 	u = an - 16
 	m.G0 = u
 	m.StepsLeft = b - 1
-	A = Fn11109(m)
+	A = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(u)+12)) = A
 	ao = *(*int32)(unsafe.Add(a, uint32(A+8)))
 	m.StepsLeft = b - 1
-	B = Fn10821(m, ao)
+	B = Fn10836(m, ao)
 	a = m.M
 	b = m.StepsLeft
 	if B != 0 {
@@ -22422,7 +18159,7 @@ r:
 		goto s
 	}
 	m.StepsLeft = b - 1
-	ar = Fn9970(m, j)
+	ar = Fn9985(m, j)
 	a = m.M
 	b = m.StepsLeft
 	C = ar
@@ -22432,13 +18169,13 @@ t:
 	v = as - D
 	m.G0 = v
 	m.StepsLeft = b - 1
-	E = Fn11109(m)
+	E = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(v)+12)) = E
 	at = *(*int32)(unsafe.Add(a, uint32(E+8)))
 	m.StepsLeft = b - 1
-	au = Fn10796(m, at)
+	au = Fn10811(m, at)
 	a = m.M
 	b = m.StepsLeft
 	m.G0 = v + D
@@ -22457,7 +18194,7 @@ s:
 j:
 	G = 1
 	m.StepsLeft = b - 1
-	aw = Fn4885(m, f, k, G, l, 2450, n)
+	aw = Fn4900(m, f, k, G, l, 2461, n)
 	a = m.M
 	b = m.StepsLeft
 	ax = m.G1
@@ -22472,7 +18209,7 @@ j:
 	goto k
 n:
 	m.StepsLeft = b - 1
-	aA = Fn4973(m, f, 2451, o)
+	aA = Fn4988(m, f, 2462, o)
 	a = m.M
 	b = m.StepsLeft
 	J = 1
@@ -22490,7 +18227,7 @@ p:
 	m.StepsLeft = b
 	return K
 }
-func Fn4964(m *base.Module, l0 int32) int32 {
+func Fn4979(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -22640,7 +18377,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27747360 {
+	if n == 27751072 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -22651,7 +18388,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27747360)
+	Fn5106(m, h, 27751072)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -22690,7 +18427,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25212583)
+	Fn5107(m, c, 25212650)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -22707,7 +18444,7 @@ t:
 	for {
 	}
 }
-func Fn5030(m *base.Module, l0 int32) int32 {
+func Fn5045(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -22857,7 +18594,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27747656 {
+	if n == 27751368 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -22868,7 +18605,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27747656)
+	Fn5106(m, h, 27751368)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -22899,7 +18636,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25166915)
+	Fn5107(m, c, 25166915)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -22916,7 +18653,7 @@ t:
 	for {
 	}
 }
-func Fn5062(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) {
+func Fn5077(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -23045,12 +18782,12 @@ i:
 	A = aj - z
 	m.G0 = A
 	ak = m.G0
-	B = *(*int32)(unsafe.Add(a, _consts[21]))
+	B = *(*int32)(unsafe.Add(a, _consts[34]))
 	if B != 0 {
 		p = B
 		goto c
 	}
-	C = *(*int32)(unsafe.Add(a, _consts[37]))
+	C = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(ak-z)+12)) = C
 	D = 0
 	E = *(*int32)(unsafe.Add(a, uint32(C+28)))
@@ -23073,7 +18810,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	ap = Fn5059(m, g, h, n, i, f)
+	ap = Fn5074(m, g, h, n, i, f)
 	a = m.M
 	b = m.StepsLeft
 	aq = m.G1
@@ -23183,7 +18920,7 @@ v:
 x:
 	I = 1
 	m.StepsLeft = b - 1
-	aM = Fn10883(m, u, v, w, x, I)
+	aM = Fn10898(m, u, v, w, x, I)
 	a = m.M
 	b = m.StepsLeft
 	aN = m.G1
@@ -23195,7 +18932,7 @@ r:
 	m.G0 = d + 16
 	goto s
 }
-func Fn5084(m *base.Module) int32 {
+func Fn5099(m *base.Module) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -23319,16 +19056,16 @@ g:
 	ab = m.G0
 	j = ab - 16
 	m.G0 = j
-	z = *(*int32)(unsafe.Add(a, _consts[37]))
+	z = *(*int32)(unsafe.Add(a, _consts[36]))
 	A = 1
-	ac = 28501628
-	k = *(*int32)(unsafe.Add(a, _consts[38]))
+	ac = 28505356
+	k = *(*int32)(unsafe.Add(a, _consts[37]))
 	if k != 0 {
 		goto t
 	}
 	B = A
 u:
-	*(*int32)(unsafe.Add(a, _consts[38])) = B
+	*(*int32)(unsafe.Add(a, _consts[37])) = B
 	*(*int32)(unsafe.Add(a, uint32(j))) = z
 	e = z
 	f = A
@@ -23349,20 +19086,20 @@ x:
 	C = 100
 	goto j
 v:
-	*(*int32)(unsafe.Add(a, _consts[39])) = e
+	*(*int32)(unsafe.Add(a, _consts[38])) = e
 	t = f
 	goto a
 w:
-	ae = *(*int32)(unsafe.Add(a, _consts[39]))
+	ae = *(*int32)(unsafe.Add(a, _consts[38]))
 	if e == ae {
 		t = f
 		goto a
 	}
 	goto x
 l:
-	aW = *(*int64)(unsafe.Add(a, _consts[40]))
+	aW = *(*int64)(unsafe.Add(a, _consts[39]))
 	*(*int64)(unsafe.Add(a, uint32(c)+8)) = aW
-	aX = *(*int64)(unsafe.Add(a, _consts[41]))
+	aX = *(*int64)(unsafe.Add(a, _consts[40]))
 	*(*int64)(unsafe.Add(a, uint32(c))) = aX
 	g = 0
 	goto m
@@ -23455,7 +19192,7 @@ C:
 E:
 	I = 0
 	m.StepsLeft = b - 1
-	ay = Fn12446(m, 28446132, I, q, h)
+	ay = Fn12461(m, 28449844, I, q, h)
 	a = m.M
 	b = m.StepsLeft
 	az = m.G1
@@ -23486,7 +19223,7 @@ r:
 	m.StepsLeft = b
 	return t
 }
-func Fn5407(m *base.Module, l0 int32) int32 {
+func Fn5422(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -23605,10 +19342,10 @@ j:
 	if g != 0 {
 		goto a
 	}
-	aa = 28472516
-	ab = *(*int32)(unsafe.Add(a, _consts[42]))
+	aa = 28476228
+	ab = *(*int32)(unsafe.Add(a, _consts[41]))
 	v = ab - 1
-	*(*int32)(unsafe.Add(a, _consts[42])) = v
+	*(*int32)(unsafe.Add(a, _consts[41])) = v
 	if v == 0 {
 		goto t
 	}
@@ -23625,8 +19362,8 @@ w:
 	i = h
 	goto k
 t:
-	*(*int64)(unsafe.Add(a, _consts[43])) = 8589934592
-	*(*int32)(unsafe.Add(a, _consts[44])) = 0
+	*(*int64)(unsafe.Add(a, _consts[42])) = 8589934592
+	*(*int32)(unsafe.Add(a, _consts[43])) = 0
 	goto u
 v:
 	ad = *(*int32)(unsafe.Add(a, uint32(w)))
@@ -23635,7 +19372,7 @@ v:
 l:
 	z = 0
 	m.StepsLeft = b - 1
-	af = Fn10167(m, 2654, d, -1, z, 4)
+	af = Fn10182(m, 2665, d, -1, z, 4)
 	a = m.M
 	b = m.StepsLeft
 	ag = m.G1
@@ -23658,7 +19395,7 @@ p:
 	if ak == 2 {
 		goto x
 	}
-	e = 25340643
+	e = 25340777
 	n = k
 	o = i
 y:
@@ -23737,7 +19474,7 @@ z:
 	goto A
 B:
 	m.StepsLeft = b - 1
-	aA = Fn5187(m, e, n, o)
+	aA = Fn5202(m, e, n, o)
 	a = m.M
 	b = m.StepsLeft
 	aB = m.G1
@@ -23750,7 +19487,7 @@ B:
 	goto C
 D:
 	m.StepsLeft = b - 1
-	Fn5225(m, q)
+	Fn5240(m, q)
 	a = m.M
 	b = m.StepsLeft
 	B = 1
@@ -23773,321 +19510,95 @@ s:
 	m.StepsLeft = b
 	return 2
 }
-func Fn5506(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
+func Fn5615(m *base.Module) int32 {
 	a := m.M
-	var Q, R, S, T, U, n, V, W, X, c, e, D, Y, Z, aa, ab int32
-	var ac, ad, ae, f, af, g, ag, h, o, ah, i, E, F, j, p, ai int32
-	var G, aj, ak, H, q, d, al, am, k, an, ao, I, ap, r, aq, s int32
-	var J, ar, K, as, at, au, av, aw, t, ax, ay, az, l, u, v, aA int32
-	var aB, aC, aD, aE, aF, aG, w, aH, L, aI, aJ, x, aK, N, aL, aM int32
-	var O, P, aN, aO, aP, aQ, aR, aS, y, aT, aU, aV, aW, aX, z, A int32
-	var B, aY, aZ, a0, a1, a2, a3, C, a4, a5, a6 int32
-	Q = m.G1
-	if Q == 2 {
-		goto d
-	}
-	c = l0
-	e = l1
-	D = l2
-e:
-	Y = m.G1
-	if Y == 2 {
-		goto f
-	}
-	f = 0
-g:
-	af = m.G1
-	if af != 0 {
-		goto h
-	}
-	g = base.B2i32(uint32(c-3) <= 4294967293)
-i:
-	ag = m.G1
-	if ag == 0 {
-		goto j
-	}
-	h = c
-	o = g
-k:
-	ah = m.G1
-	if ah == 0 {
-		goto l
-	}
-	j = h
-	p = o
-m:
-	ai = m.G1
-	G = 0
-	if base.B2i32(ai == G)|base.B2i32(f == G) != 0 {
-		goto n
-	}
-	H = p
-o:
-	q = j
-	d = H
-b:
-	al = m.G1
-	if al == 0 {
-		goto p
-	}
-	k = q
-q:
-	an = m.G1
-	if base.B2i32(an == 0)|base.B2i32(f == 1) != 0 {
-		goto r
-	}
-	r = k
-s:
-	aq = m.G1
-	if aq == 0 {
-		goto t
-	}
-	s = r
-	J = d
-u:
-	ar = m.G1
-	if base.B2i32(ar == 0)|base.B2i32(f == 2) != 0 {
-		goto v
-	}
-w:
-	aX = m.G1
-	if aX == 0 {
-		goto x
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-d:
-	R = m.G2
-	S = m.G2
-	T = *(*int32)(unsafe.Add(a, uint32(S)))
-	*(*int32)(unsafe.Add(a, uint32(R))) = T - 12
-	U = m.G2
-	n = *(*int32)(unsafe.Add(a, uint32(U)))
-	V = *(*int32)(unsafe.Add(a, uint32(n)))
-	W = *(*int32)(unsafe.Add(a, uint32(n)+4))
-	X = *(*int32)(unsafe.Add(a, uint32(n)+8))
-	c = V
-	e = W
-	D = X
-	goto e
-a:
-	aY = m.G2
-	aZ = *(*int32)(unsafe.Add(a, uint32(aY)))
-	*(*int32)(unsafe.Add(a, uint32(aZ))) = B
-	a0 = m.G2
-	a1 = m.G2
-	a2 = *(*int32)(unsafe.Add(a, uint32(a1)))
-	*(*int32)(unsafe.Add(a, uint32(a0))) = a2 + 4
-	a3 = m.G2
-	C = *(*int32)(unsafe.Add(a, uint32(a3)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = z
-	*(*int32)(unsafe.Add(a, uint32(C)+4)) = e
-	*(*int32)(unsafe.Add(a, uint32(C)+8)) = A
-	a4 = m.G2
-	a5 = m.G2
-	a6 = *(*int32)(unsafe.Add(a, uint32(a5)))
-	*(*int32)(unsafe.Add(a, uint32(a4))) = a6 + 12
-	m.StepsLeft = b
-	return 0
-f:
-	Z = m.G2
-	aa = m.G2
-	ab = *(*int32)(unsafe.Add(a, uint32(aa)))
-	*(*int32)(unsafe.Add(a, uint32(Z))) = ab - 4
-	ac = m.G2
-	ad = *(*int32)(unsafe.Add(a, uint32(ac)))
-	ae = *(*int32)(unsafe.Add(a, uint32(ad)))
-	f = ae
-	goto g
-h:
-	g = D
-	goto i
-j:
-	if g != 0 {
-		s = c
-		J = g
-		goto u
-	}
-	h = base.B2i32(uint32(c) < 2)
-	o = 1
-	goto k
-l:
-	if h != 0 {
-		q = h
-		d = o
+	var d, o, e, p, g, f, h, q, b, r, c, s, t, i, u, v int32
+	var w, x, j, y, k, z, l, A, n int32
+	d = 0
+	o = m.G0
+	e = o - 16
+	m.G0 = e
+	p = *(*int32)(unsafe.Add(a, _consts[4]))
+	if p != 0 {
 		goto b
 	}
-	i = *(*int32)(unsafe.Add(a, uint32(e+4)))
-	E = 0
-	F = base.B2i32(i&1 == E)
-	if F != E {
-		j = i
-		p = F
-		goto m
-	}
-	q = i
-	d = i >> 1
-	goto b
-n:
-	m.StepsLeft = b - 1
-	aj = Fn7422(m, j)
-	a = m.M
-	b = m.StepsLeft
-	ak = m.G1
-	if ak == 1 {
-		z = j
-		A = p
-		B = 0
-		goto a
-	}
-	H = aj
-	goto o
-p:
-	am = *(*int32)(unsafe.Add(a, uint32(e)))
-	k = am
-	goto q
-r:
-	m.StepsLeft = b - 1
-	ao = Fn5447(m, k, d)
-	a = m.M
-	b = m.StepsLeft
-	I = 1
-	ap = m.G1
-	if ap == I {
-		z = k
-		A = d
-		B = I
-		goto a
-	}
-	r = ao
-	goto s
-t:
-	m.StepsLeft = b
-	return r
-v:
-	K = 2
-	as = m.G1
-	if as == K {
-		goto y
-	}
-	l = s
-	u = 1
-	v = K
-z:
-	aA = m.G1
-	if aA == 2 {
-		goto A
-	}
-	w = 0
-B:
-	aH = m.G1
-	L = 0
-	if base.B2i32(aH == L)|base.B2i32(w == L) != 0 {
-		goto C
-	}
-	x = l
-D:
-	aK = m.G1
-	if base.B2i32(aK == 0)|base.B2i32(w == 1) != 0 {
-		goto E
-	}
-F:
-	aM = m.G1
-	if aM == 0 {
-		goto G
-	}
-H:
-	aW = m.G1
-	if aW == 1 {
-		z = s
-		A = J
-		B = 2
-		goto a
-	}
-	goto w
-y:
-	at = m.G2
-	au = m.G2
-	av = *(*int32)(unsafe.Add(a, uint32(au)))
-	*(*int32)(unsafe.Add(a, uint32(at))) = av - 12
-	aw = m.G2
-	t = *(*int32)(unsafe.Add(a, uint32(aw)))
-	ax = *(*int32)(unsafe.Add(a, uint32(t)))
-	ay = *(*int32)(unsafe.Add(a, uint32(t)+4))
-	az = *(*int32)(unsafe.Add(a, uint32(t)+8))
-	l = ax
-	u = ay
-	v = az
-	goto z
+	n = d
 c:
-	aN = m.G2
-	aO = *(*int32)(unsafe.Add(a, uint32(aN)))
-	*(*int32)(unsafe.Add(a, uint32(aO))) = P
-	aP = m.G2
-	aQ = m.G2
-	aR = *(*int32)(unsafe.Add(a, uint32(aQ)))
-	*(*int32)(unsafe.Add(a, uint32(aP))) = aR + 4
-	aS = m.G2
-	y = *(*int32)(unsafe.Add(a, uint32(aS)))
-	*(*int32)(unsafe.Add(a, uint32(y))) = O
-	*(*int32)(unsafe.Add(a, uint32(y)+4)) = u
-	*(*int32)(unsafe.Add(a, uint32(y)+8)) = v
-	aT = m.G2
-	aU = m.G2
-	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
-	*(*int32)(unsafe.Add(a, uint32(aT))) = aV + 12
-	goto H
-A:
-	aB = m.G2
-	aC = m.G2
-	aD = *(*int32)(unsafe.Add(a, uint32(aC)))
-	*(*int32)(unsafe.Add(a, uint32(aB))) = aD - 4
-	aE = m.G2
-	aF = *(*int32)(unsafe.Add(a, uint32(aE)))
-	aG = *(*int32)(unsafe.Add(a, uint32(aF)))
-	w = aG
-	goto B
-C:
-	m.StepsLeft = b - 1
-	aI = Fn10816(m, l, u, v)
-	a = m.M
-	b = m.StepsLeft
-	aJ = m.G1
-	if aJ == 1 {
-		O = l
-		P = 0
-		goto c
+	m.G0 = e + 16
+	return n
+b:
+	g = *(*int32)(unsafe.Add(a, _consts[34]))
+	if g == 0 {
+		goto d
 	}
-	x = aI
-	goto D
-E:
-	m.StepsLeft = b - 1
-	Fn5225(m, x)
-	a = m.M
-	b = m.StepsLeft
-	N = 1
-	aL = m.G1
-	if aL == N {
-		O = x
-		P = N
-		goto c
+	b = g
+e:
+	if b != 0 {
+		goto f
 	}
-	goto F
-G:
-	base.Wasm_trap_unreachable()
-	for {
+g:
+	c = b
+a:
+	s = int32(*(*uint8)(unsafe.Add(a, _consts[44])))
+	if s == 1 {
+		goto h
 	}
-x:
-	base.Wasm_trap_unreachable()
-	for {
+i:
+	if c == 0 {
+		goto j
 	}
+	j = c + 328
+k:
+	y = *(*int32)(unsafe.Add(a, uint32(j)))
+	k = y
+l:
+	l = k
+m:
+	A = int32(*(*uint16)(unsafe.Add(a, uint32(l+16))))
+	n = int32(uint32(A)>>6) & 1
+	goto c
+n:
+	z = *(*int32)(unsafe.Add(a, uint32(b+328)))
+	l = z
+	goto m
+d:
+	f = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(e)+12)) = f
+	if f == 0 {
+		c = d
+		goto a
+	}
+	h = *(*int32)(unsafe.Add(a, uint32(f+28)))
+	if h == 0 {
+		c = d
+		goto a
+	}
+	q = *(*int32)(unsafe.Add(a, uint32(h+12)))
+	b = q
+	goto e
+f:
+	r = *(*int32)(unsafe.Add(a, _consts[45]))
+	if r == 0 {
+		goto n
+	}
+	goto g
+h:
+	t = *(*int32)(unsafe.Add(a, _consts[4]))
+	i = t + 616
+	u = *(*int32)(unsafe.Add(a, uint32(i)))
+	if u != 0 {
+		j = i
+		goto k
+	}
+	goto i
+j:
+	v = *(*int32)(unsafe.Add(a, _consts[4]))
+	w = *(*int32)(unsafe.Add(a, uint32(v+32)))
+	x = *(*int32)(unsafe.Add(a, uint32(w+328)))
+	k = x
+	goto l
 }
-func Fn5708(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn5723(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -24243,7 +19754,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5681(m, j, c)
+	Fn5696(m, j, c)
 	a = m.M
 	b = m.StepsLeft
 	Y = m.G1
@@ -24287,7 +19798,7 @@ v:
 	m.StepsLeft = b
 	return 0
 }
-func Fn5710(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn5725(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -24443,7 +19954,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5681(m, j, c)
+	Fn5696(m, j, c)
 	a = m.M
 	b = m.StepsLeft
 	Y = m.G1
@@ -24487,7 +19998,104 @@ v:
 	m.StepsLeft = b
 	return 0
 }
-func Fn5930(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn5906(m *base.Module, l0 int32) {
+	f := m.StepsLeft
+	a := m.M
+	var l, i, n, o, C, b, p, q, r, j, D, c, s, d, t, E int32
+	var k, u, F, e, v, g, G, w, x, h, H, y, z, I, A, J int32
+	var B, K int32
+	var L, N int64
+	l = l0 & -65536
+	i = *(*int32)(unsafe.Add(a, uint32(l)))
+	n = i + 2108
+	L = *(*int64)(unsafe.Add(a, uint32(i+8)))
+	o = 4
+	C = *(*int32)(unsafe.Add(a, uint32(i+o)))
+	b = base.I32_wrap_i64(int64(uint64(L*base.I64_extend_i32_u(l0-C)) >> 48))
+	p = 2
+	q = int32(uint32(b) >> (uint(p) % 32))
+	r = n + q&16376
+	j = n + (q|o)&16380
+	D = *(*int32)(unsafe.Add(a, uint32(j)))
+	c = 1
+	s = *(*int32)(unsafe.Add(a, uint32(r)))
+	d = int32(uint32(D)>>(uint(b)%32))<<(uint(c)%32)&p | int32(uint32(s)>>(uint(b)%32))&c + c
+	t = base.I32_rotl(int32(-2), b)
+	*(*int32)(unsafe.Add(a, uint32(r))) = int32(int64(d&c<<(uint(b)%32)) | int64(s&t))
+	E = *(*int32)(unsafe.Add(a, uint32(j)))
+	*(*int32)(unsafe.Add(a, uint32(j))) = int32(int64(E&t) | int64(int32(uint32(d)>>(uint(c)%32))&c<<(uint(b)%32)))
+	k = *(*int32)(unsafe.Add(a, uint32(l0)))
+	if k&256 != 0 {
+		goto b
+	}
+	if d == 3 {
+		goto c
+	}
+	x = k & -289
+d:
+	*(*int32)(unsafe.Add(a, uint32(l0))) = x
+a:
+	if d == 3 {
+		goto e
+	}
+f:
+	m.StepsLeft = f
+	return
+b:
+	if d == 3 {
+		goto g
+	}
+	u = 0
+h:
+	F = *(*int32)(unsafe.Add(a, uint32(l0)))
+	e = F
+i:
+	f--
+	if f < 0 {
+		f = base.StepsOut(m, f)
+	}
+	v = e&-33 | u
+	if v == e {
+		goto a
+	}
+	g = *(*int32)(unsafe.Add(a, uint32(l0)))
+	G = base.B2i32(e == g)
+	if e == g {
+		goto j
+	}
+	w = g
+k:
+	*(*int32)(unsafe.Add(a, uint32(l0))) = w
+	if G == 0 {
+		e = g
+		goto i
+	}
+	goto a
+g:
+	u = 32
+	goto h
+j:
+	w = v
+	goto k
+c:
+	x = k | 32
+	goto d
+e:
+	h = *(*int32)(unsafe.Add(a, uint32(l)))
+	N = *(*int64)(unsafe.Add(a, uint32(h+8)))
+	H = *(*int32)(unsafe.Add(a, uint32(h+4)))
+	y = base.I32_wrap_i64(int64(uint64(N*base.I64_extend_i32_u(l0-H)) >> 48))
+	z = h + int32(uint32(y)>>3)&8188 + 572
+	I = *(*int32)(unsafe.Add(a, uint32(z)))
+	A = 1
+	*(*int32)(unsafe.Add(a, uint32(z))) = int32(int64(I) | int64(A<<(uint(y)%32)))
+	J = *(*int32)(unsafe.Add(a, uint32(h+36)))
+	B = J + 804
+	K = *(*int32)(unsafe.Add(a, uint32(B)))
+	*(*int32)(unsafe.Add(a, uint32(B))) = K + A
+	goto f
+}
+func Fn5945(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -24643,7 +20251,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5681(m, j, c)
+	Fn5696(m, j, c)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -24685,7 +20293,7 @@ v:
 	m.StepsLeft = b
 	return 0
 }
-func Fn6023(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn6038(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -24907,7 +20515,7 @@ v:
 x:
 	z = 0
 	m.StepsLeft = b - 1
-	Fn5051(m, n, 25231413, z)
+	Fn5066(m, n, 25231514, z)
 	a = m.M
 	b = m.StepsLeft
 	az = m.G1
@@ -24956,7 +20564,7 @@ q:
 	m.StepsLeft = b
 	return 0
 }
-func Fn6057(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6072(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -25211,7 +20819,7 @@ x:
 z:
 	J = 0
 	m.StepsLeft = b - 1
-	aM = Fn8073(m, l, s, t, u, J)
+	aM = Fn8088(m, l, s, t, u, J)
 	a = m.M
 	b = m.StepsLeft
 	aN = m.G1
@@ -25313,7 +20921,7 @@ F:
 	goto G
 H:
 	m.StepsLeft = b - 1
-	bh = Fn10816(m, o, x, y)
+	bh = Fn10831(m, o, x, y)
 	a = m.M
 	b = m.StepsLeft
 	bi = m.G1
@@ -25326,7 +20934,7 @@ H:
 	goto I
 J:
 	m.StepsLeft = b - 1
-	Fn5225(m, A)
+	Fn5240(m, A)
 	a = m.M
 	b = m.StepsLeft
 	R = 1
@@ -25346,7 +20954,7 @@ u:
 	for {
 	}
 }
-func Fn6138(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6153(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -25584,7 +21192,7 @@ E:
 	goto F
 G:
 	m.StepsLeft = b - 1
-	a4 = Fn9520(m, H, x, G, 2)
+	a4 = Fn9535(m, H, x, G, 2)
 	a = m.M
 	b = m.StepsLeft
 	a5 = m.G1
@@ -25757,7 +21365,7 @@ O:
 	K = ai
 aj:
 	m.StepsLeft = b - 1
-	bC = Fn5770(m, K)
+	bC = Fn5785(m, K)
 	a = m.M
 	b = m.StepsLeft
 	bD = *(*int32)(unsafe.Add(a, _consts[13]))
@@ -25776,7 +21384,7 @@ Q:
 		goto V
 	}
 	m.StepsLeft = b - 1
-	aj = Fn11109(m)
+	aj = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(o)+8)) = aj
@@ -25784,7 +21392,7 @@ Q:
 	goto R
 S:
 	m.StepsLeft = b - 1
-	bG = Fn5616(m, B, A, 5, n)
+	bG = Fn5631(m, B, A, 5, n)
 	a = m.M
 	b = m.StepsLeft
 	bH = m.G1
@@ -25805,7 +21413,7 @@ U:
 	goto ag
 W:
 	m.StepsLeft = b - 1
-	an = Fn11109(m)
+	an = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(o)+12)) = an
@@ -25813,7 +21421,7 @@ W:
 	goto X
 Y:
 	m.StepsLeft = b - 1
-	bL = Fn5616(m, C, A, 8197, 24)
+	bL = Fn5631(m, C, A, 8197, 24)
 	a = m.M
 	b = m.StepsLeft
 	ao = 1
@@ -25835,7 +21443,7 @@ aa:
 ac:
 	D = 1
 	m.StepsLeft = b - 1
-	bP = Fn5818(m, D, f, D, D)
+	bP = Fn5833(m, D, f, D, D)
 	a = m.M
 	b = m.StepsLeft
 	bQ = m.G1
@@ -25860,7 +21468,7 @@ ah:
 q:
 	as = 1
 	m.StepsLeft = b - 1
-	b5 = Fn9534(m, r, 25165998, as)
+	b5 = Fn9549(m, r, 25165998, as)
 	a = m.M
 	b = m.StepsLeft
 	b6 = m.G1
@@ -25875,7 +21483,7 @@ q:
 	goto r
 s:
 	m.StepsLeft = b - 1
-	Fn5959(m, e, 3058, h)
+	Fn5974(m, e, 3069, h)
 	a = m.M
 	b = m.StepsLeft
 	b8 = m.G1
@@ -25890,7 +21498,7 @@ s:
 u:
 	at = 1
 	m.StepsLeft = b - 1
-	ca = Fn9534(m, h, 25165942, at)
+	ca = Fn9549(m, h, 25165942, at)
 	a = m.M
 	b = m.StepsLeft
 	cb = m.G1
@@ -25906,381 +21514,7 @@ w:
 	m.StepsLeft = b
 	return h
 }
-func Fn6172(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var k, y, z, A, B, C, e, D, E, F, G, H, f, d, t, l int32
-	var n, I, J, K, L, N, O, P, i, Q, R, u, c, S, v, T int32
-	var U, g, V, j, W, X, Y, w, Z, x, o, aa, ab, ac, ad, p int32
-	var q, r, s, ae, af, ag, ah, ai, aj, h, ak, al, am int32
-	_ = ab
-	k = 0
-	y = m.G1
-	if y == 2 {
-		goto b
-	}
-	f = l0
-	d = l1
-	t = l2
-	l = k
-	n = k
-c:
-	I = m.G1
-	if I == 2 {
-		goto d
-	}
-	i = k
-e:
-	Q = m.G1
-	if Q == 0 {
-		goto f
-	}
-	c = t
-g:
-	S = m.G1
-	v = 0
-	if base.B2i32(S == v)|base.B2i32(i == v) != 0 {
-		goto h
-	}
-	g = l
-i:
-	V = m.G1
-	if V != 0 {
-		goto j
-	}
-	j = base.B2i32(g == 2)
-k:
-	W = m.G1
-	if W == 0 {
-		goto l
-	}
-m:
-	X = m.G1
-	if base.B2i32(X == 0)|base.B2i32(i == 1) != 0 {
-		goto n
-	}
-	x = d
-o:
-	o = x
-p:
-	aa = m.G1
-	if base.B2i32(aa == 0)|base.B2i32(i == 2) != 0 {
-		goto q
-	}
-r:
-	ad = m.G1
-	if ad == 0 {
-		goto s
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-b:
-	z = m.G2
-	A = m.G2
-	B = *(*int32)(unsafe.Add(a, uint32(A)))
-	*(*int32)(unsafe.Add(a, uint32(z))) = B - 20
-	C = m.G2
-	e = *(*int32)(unsafe.Add(a, uint32(C)))
-	D = *(*int32)(unsafe.Add(a, uint32(e)))
-	E = *(*int32)(unsafe.Add(a, uint32(e)+8))
-	F = *(*int32)(unsafe.Add(a, uint32(e)+12))
-	G = *(*int32)(unsafe.Add(a, uint32(e)+16))
-	H = *(*int32)(unsafe.Add(a, uint32(e)+4))
-	f = D
-	d = H
-	t = E
-	l = F
-	n = G
-	goto c
-a:
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(af))) = s
-	ag = m.G2
-	ah = m.G2
-	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
-	aj = m.G2
-	h = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(h))) = f
-	*(*int32)(unsafe.Add(a, uint32(h)+4)) = p
-	*(*int32)(unsafe.Add(a, uint32(h)+8)) = c
-	*(*int32)(unsafe.Add(a, uint32(h)+12)) = q
-	*(*int32)(unsafe.Add(a, uint32(h)+16)) = r
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 20
-	m.StepsLeft = b
-	return 0
-d:
-	J = m.G2
-	K = m.G2
-	L = *(*int32)(unsafe.Add(a, uint32(K)))
-	*(*int32)(unsafe.Add(a, uint32(J))) = L - 4
-	N = m.G2
-	O = *(*int32)(unsafe.Add(a, uint32(N)))
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	i = P
-	goto e
-f:
-	R = m.G0
-	u = R - 16
-	m.G0 = u
-	c = u
-	goto g
-h:
-	m.StepsLeft = b - 1
-	T = Fn6096(m, c, f)
-	a = m.M
-	b = m.StepsLeft
-	U = m.G1
-	if U == 1 {
-		p = d
-		q = l
-		r = n
-		s = 0
-		goto a
-	}
-	g = T
-	goto i
-j:
-	j = n
-	goto k
-l:
-	if j != 0 {
-		o = d
-		goto p
-	}
-	*(*int32)(unsafe.Add(a, uint32(c)+8)) = d
-	*(*int32)(unsafe.Add(a, uint32(c)+4)) = g
-	*(*int32)(unsafe.Add(a, uint32(c))) = f
-	goto m
-n:
-	m.StepsLeft = b - 1
-	Y = Fn11051(m, 3, c)
-	a = m.M
-	b = m.StepsLeft
-	w = 1
-	Z = m.G1
-	if Z == w {
-		p = d
-		q = g
-		r = j
-		s = w
-		goto a
-	}
-	x = Y
-	goto o
-q:
-	m.StepsLeft = b - 1
-	ab = Fn6167(m, f, o)
-	a = m.M
-	b = m.StepsLeft
-	ac = m.G1
-	if ac == 1 {
-		p = o
-		q = g
-		r = j
-		s = 2
-		goto a
-	}
-	goto r
-s:
-	m.G0 = c + 16
-	m.StepsLeft = b
-	return 0
-}
-func Fn6374(m *base.Module) {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var d, B, C, D, E, F, k, G, H, I, t, u, v, J, K, L int32
-	var N, O, P, Q, e, R, S, f, T, g, c, h, U, w, x, V int32
-	var W, y, X, Y, i, j, Z, l, aa, ab, z, ac, ad, n, o, ae int32
-	var A, af, ag, ah, p, q, r, ai, aj, ak, al, am, an, s, ao, ap int32
-	var aq int32
-	_ = af
-	d = 0
-	B = m.G1
-	if B == 2 {
-		goto b
-	}
-	t = d
-	u = d
-	v = d
-c:
-	J = m.G1
-	if J == 2 {
-		goto d
-	}
-	e = d
-e:
-	R = m.G1
-	if R == 0 {
-		goto f
-	}
-	g = t
-	c = u
-	h = v
-g:
-	U = m.G1
-	w = 0
-	if base.B2i32(U == w)|base.B2i32(e == w) != 0 {
-		goto h
-	}
-	y = g
-i:
-	X = m.G1
-	if X == 0 {
-		goto j
-	}
-	i = y
-	j = h
-k:
-	Z = m.G1
-	if base.B2i32(Z == 0)|base.B2i32(e == 1) != 0 {
-		goto l
-	}
-	z = i
-m:
-	ac = m.G1
-	if ac == 0 {
-		goto n
-	}
-	n = z
-	o = j
-o:
-	ae = m.G1
-	if base.B2i32(ae == 0)|base.B2i32(e == 2) != 0 {
-		goto p
-	}
-q:
-	ah = m.G1
-	if ah == 0 {
-		goto r
-	}
-s:
-	m.StepsLeft = b
-	return
-b:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
-	F = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(k)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	t = G
-	u = I
-	v = H
-	goto c
-a:
-	ai = m.G2
-	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
-	*(*int32)(unsafe.Add(a, uint32(aj))) = r
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 4
-	an = m.G2
-	s = *(*int32)(unsafe.Add(a, uint32(an)))
-	*(*int32)(unsafe.Add(a, uint32(s))) = p
-	*(*int32)(unsafe.Add(a, uint32(s)+4)) = c
-	*(*int32)(unsafe.Add(a, uint32(s)+8)) = q
-	ao = m.G2
-	ap = m.G2
-	aq = *(*int32)(unsafe.Add(a, uint32(ap)))
-	*(*int32)(unsafe.Add(a, uint32(ao))) = aq + 12
-	m.StepsLeft = b
-	return
-d:
-	K = m.G2
-	L = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(L)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	e = Q
-	goto e
-f:
-	S = m.G0
-	f = S - 16
-	m.G0 = f
-	*(*int32)(unsafe.Add(a, uint32(f)+12)) = 2
-	T = *(*int32)(unsafe.Add(a, _consts[45]))
-	g = f + 12
-	c = f
-	h = T
-	goto g
-h:
-	x = 1
-	m.StepsLeft = b - 1
-	V = Fn6375(m, x, g, h)
-	a = m.M
-	b = m.StepsLeft
-	W = m.G1
-	if W == x {
-		p = g
-		q = h
-		r = 0
-		goto a
-	}
-	y = V
-	goto i
-j:
-	Y = *(*int32)(unsafe.Add(a, _consts[46]))
-	i = c + 12
-	j = Y
-	goto k
-l:
-	l = 1
-	m.StepsLeft = b - 1
-	aa = Fn6375(m, l, i, j)
-	a = m.M
-	b = m.StepsLeft
-	ab = m.G1
-	if ab == l {
-		p = i
-		q = j
-		r = l
-		goto a
-	}
-	z = aa
-	goto m
-n:
-	ad = *(*int32)(unsafe.Add(a, _consts[47]))
-	n = c + 12
-	o = ad
-	goto o
-p:
-	A = 1
-	m.StepsLeft = b - 1
-	af = Fn6375(m, A, n, o)
-	a = m.M
-	b = m.StepsLeft
-	ag = m.G1
-	if ag == A {
-		p = n
-		q = o
-		r = 2
-		goto a
-	}
-	goto q
-r:
-	m.G0 = c + 16
-	goto s
-}
-func Fn6392(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6407(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -26412,13 +21646,13 @@ m:
 	A = aV - z
 	m.G0 = A
 	m.StepsLeft = b - 1
-	ae = Fn11109(m)
+	ae = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(A)+12)) = ae
 	aW = *(*int32)(unsafe.Add(a, uint32(ae+8)))
 	m.StepsLeft = b - 1
-	aX = Fn10797(m, aW)
+	aX = Fn10812(m, aW)
 	a = m.M
 	b = m.StepsLeft
 	m.G0 = A + z
@@ -26580,7 +21814,7 @@ c:
 J:
 	H = 0
 	m.StepsLeft = b - 1
-	bj = Fn10850(m, c, 3473, H, H)
+	bj = Fn10865(m, c, 3473, H, H)
 	a = m.M
 	b = m.StepsLeft
 	bk = m.G1
@@ -26611,7 +21845,7 @@ f:
 	goto O
 P:
 	m.StepsLeft = b - 1
-	bp = Fn7610(m, c)
+	bp = Fn7625(m, c)
 	a = m.M
 	b = m.StepsLeft
 	al = 1
@@ -26637,7 +21871,7 @@ B:
 	if bE == 2 {
 		goto T
 	}
-	n = 25293452
+	n = 25293569
 	g = f
 	ar = r
 	as = r
@@ -26760,7 +21994,7 @@ X:
 	at = bW - 16
 	m.G0 = at
 	m.StepsLeft = b - 1
-	bX = Fn10992(m)
+	bX = Fn11007(m)
 	a = m.M
 	b = m.StepsLeft
 	bY = *(*int32)(unsafe.Add(a, uint32(bX)))
@@ -26776,7 +22010,7 @@ Z:
 	goto aa
 ab:
 	m.StepsLeft = b - 1
-	b1 = Fn11114(m, t)
+	b1 = Fn11129(m, t)
 	a = m.M
 	b = m.StepsLeft
 	b2 = m.G1
@@ -26796,7 +22030,7 @@ ad:
 	goto ae
 af:
 	m.StepsLeft = b - 1
-	b6 = Fn5059(m, 0, u, v, n, g)
+	b6 = Fn5074(m, 0, u, v, n, g)
 	a = m.M
 	b = m.StepsLeft
 	av = 1
@@ -26822,7 +22056,7 @@ ah:
 aj:
 	aw = 1
 	m.StepsLeft = b - 1
-	cc = Fn10969(m, P, Q, aw, R)
+	cc = Fn10984(m, P, Q, aw, R)
 	a = m.M
 	b = m.StepsLeft
 	cd = m.G1
@@ -26844,13 +22078,13 @@ s:
 	X = cq - az
 	m.G0 = X
 	m.StepsLeft = b - 1
-	aA = Fn11109(m)
+	aA = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(X)+12)) = aA
 	cr = *(*int32)(unsafe.Add(a, uint32(aA+8)))
 	m.StepsLeft = b - 1
-	cs = Fn10796(m, cr)
+	cs = Fn10811(m, cr)
 	a = m.M
 	b = m.StepsLeft
 	m.G0 = X + az
@@ -26858,7 +22092,7 @@ s:
 	goto t
 u:
 	m.StepsLeft = b - 1
-	cu = Fn7627(m, x, y, i, Y)
+	cu = Fn7642(m, x, y, i, Y)
 	a = m.M
 	b = m.StepsLeft
 	cv = m.G1
@@ -26874,7 +22108,7 @@ w:
 	m.StepsLeft = b
 	return aB
 }
-func Fn6467(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn6482(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -27002,7 +22236,7 @@ m:
 	aY = m.G0
 	Y = aY - 16
 	m.G0 = Y
-	aZ = *(*int32)(unsafe.Add(a, _consts[48]))
+	aZ = *(*int32)(unsafe.Add(a, _consts[46]))
 	d = Y
 	e = aZ
 	goto n
@@ -27106,7 +22340,7 @@ C:
 	bi = m.G0
 	A = bi - 16
 	m.G0 = A
-	ad = *(*int32)(unsafe.Add(a, _consts[37]))
+	ad = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(A)+12)) = ad
 	B = ad
 	C = A
@@ -27114,7 +22348,7 @@ C:
 E:
 	af = 0
 	m.StepsLeft = b - 1
-	bk = Fn10863(m, B, z, n, af)
+	bk = Fn10878(m, B, z, n, af)
 	a = m.M
 	b = m.StepsLeft
 	bl = m.G1
@@ -27132,7 +22366,7 @@ q:
 		V = c
 		goto v
 	}
-	by = *(*int32)(unsafe.Add(a, _consts[49]))
+	by = *(*int32)(unsafe.Add(a, _consts[48]))
 	p = 0
 	bz = m.G0
 	E = bz - 16
@@ -27145,12 +22379,12 @@ J:
 		I = p
 		goto d
 	}
-	bA = *(*int32)(unsafe.Add(a, _consts[50]))
+	bA = *(*int32)(unsafe.Add(a, _consts[49]))
 	if uint32(bA) <= uint32(h) {
 		I = p
 		goto d
 	}
-	F = *(*int32)(unsafe.Add(a, _consts[51]))
+	F = *(*int32)(unsafe.Add(a, _consts[50]))
 	*(*int32)(unsafe.Add(a, uint32(E)+12)) = F
 	ai = F + 20
 	bB = int32(*(*uint8)(unsafe.Add(a, uint32(F+16))))
@@ -27201,12 +22435,12 @@ R:
 		P = r
 		goto f
 	}
-	bJ = *(*int32)(unsafe.Add(a, _consts[50]))
+	bJ = *(*int32)(unsafe.Add(a, _consts[49]))
 	if uint32(bJ) <= uint32(i) {
 		P = r
 		goto f
 	}
-	L = *(*int32)(unsafe.Add(a, _consts[51]))
+	L = *(*int32)(unsafe.Add(a, _consts[50]))
 	*(*int32)(unsafe.Add(a, uint32(K)+12)) = L
 	am = L + 20
 	bK = int32(*(*uint8)(unsafe.Add(a, uint32(L+16))))
@@ -27304,7 +22538,7 @@ W:
 h:
 	switch c {
 	case 0:
-		j = 28506500
+		j = 28510228
 		goto a
 	default:
 	case 2:
@@ -27315,18 +22549,18 @@ h:
 	if c&1 != 0 {
 		goto ae
 	}
-	aq = 28507996
+	aq = 28511708
 af:
 	j = aq
 	goto a
 ad:
-	j = 28506496
+	j = 28510224
 	goto a
 ac:
-	j = 28506492
+	j = 28510220
 	goto a
 ae:
-	aq = 28506428
+	aq = 28510156
 	goto af
 Y:
 	S = 0
@@ -27348,7 +22582,7 @@ ag:
 	goto aa
 s:
 	m.StepsLeft = b - 1
-	Fn5051(m, U, 25235738, d)
+	Fn5066(m, U, 25235839, d)
 	a = m.M
 	b = m.StepsLeft
 	av = 1
@@ -27370,547 +22604,7 @@ w:
 	bX = m.G0
 	u = bX - 16
 	m.G0 = u
-	bY = *(*int32)(unsafe.Add(a, _consts[21]))
-	if bY == 0 {
-		goto ah
-	}
-ai:
-	*(*int32)(unsafe.Add(a, _consts[46])) = V
-aj:
-	m.G0 = u + 16
-	m.G0 = d + 16
-	goto x
-ak:
-	ay = *(*int32)(unsafe.Add(a, _consts[21]))
-	if ay == 0 {
-		goto al
-	}
-	aA = ay
-am:
-	*(*int32)(unsafe.Add(a, uint32(aA+304))) = V
-	goto aj
-ah:
-	m.StepsLeft = b - 1
-	aw = Fn11109(m)
-	a = m.M
-	b = m.StepsLeft
-	*(*int32)(unsafe.Add(a, uint32(u)+8)) = aw
-	ax = *(*int32)(unsafe.Add(a, uint32(aw+28)))
-	bZ = *(*int32)(unsafe.Add(a, uint32(ax+12)))
-	b0 = *(*int32)(unsafe.Add(a, uint32(ax+16)))
-	b1 = *(*int32)(unsafe.Add(a, uint32(b0+32)))
-	if bZ != b1 {
-		goto ak
-	}
-	goto ai
-al:
-	m.StepsLeft = b - 1
-	az = Fn11109(m)
-	a = m.M
-	b = m.StepsLeft
-	*(*int32)(unsafe.Add(a, uint32(u)+12)) = az
-	b2 = *(*int32)(unsafe.Add(a, uint32(az+28)))
-	b3 = *(*int32)(unsafe.Add(a, uint32(b2+12)))
-	aA = b3
-	goto am
-}
-func Fn6469(m *base.Module, l0 int32, l1 int32, l2 int32) {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var v, aG, aH, aI, aJ, aK, g, aL, aM, aN, aO, aP, c, f, W, w int32
-	var X, aQ, aR, aS, aT, aU, aV, aW, x, aX, aY, Y, aZ, d, e, a0 int32
-	var Z, y, a1, a2, a3, a4, a5, l, a6, a7, a8, a9, z, n, aa, ab int32
-	var ba, bb, bc, bd, be, bf, bg, ac, bh, bi, A, ad, B, C, bj, ae int32
-	var af, bk, bl, ag, bm, bn, bo, bp, bq, br, bs, o, bt, bu, bv, ah int32
-	var bw, D, bx, by, p, bz, E, h, bA, F, ai, bB, bC, G, aj, bD int32
-	var bE, H, ak, bF, bG, al, q, bH, I, J, r, bI, K, i, bJ, L int32
-	var am, bK, bL, N, an, bM, bN, O, ao, bO, bP, ap, s, bQ, P, Q int32
-	var aq, j, t, bR, ar, R, bS, as, S, T, at, U, au, bT, av, bU int32
-	var bV, V, bW, bX, u, bY, aw, ax, bZ, b0, b1, ay, az, b2, b3, aA int32
-	var aB, aC, aD, aE, aF, b4, b5, b6, b7, b8, b9, k, ca, cb, cc int32
-	v = 0
-	aG = m.G1
-	if aG == 2 {
-		goto i
-	}
-	c = l0
-	f = l1
-	W = l2
-	w = v
-	X = v
-j:
-	aQ = m.G1
-	if aQ == 2 {
-		goto k
-	}
-	x = v
-l:
-	aX = m.G1
-	if aX == 0 {
-		goto m
-	}
-	d = W
-	e = X
-n:
-	a0 = m.G1
-	Z = 0
-	if base.B2i32(a0 == Z)|base.B2i32(x == Z) != 0 {
-		goto o
-	}
-	D = w
-p:
-	bx = m.G1
-	if bx == 0 {
-		goto q
-	}
-	T = c
-	at = f
-	U = D
-	au = e
-r:
-	bT = m.G1
-	if base.B2i32(bT == 0)|base.B2i32(x == 1) != 0 {
-		goto s
-	}
-t:
-	bV = m.G1
-	if bV == 0 {
-		goto u
-	}
-	V = T
-v:
-	bW = m.G1
-	if bW == 0 {
-		goto w
-	}
-x:
-	m.StepsLeft = b
-	return
-i:
-	aH = m.G2
-	aI = m.G2
-	aJ = *(*int32)(unsafe.Add(a, uint32(aI)))
-	*(*int32)(unsafe.Add(a, uint32(aH))) = aJ - 20
-	aK = m.G2
-	g = *(*int32)(unsafe.Add(a, uint32(aK)))
-	aL = *(*int32)(unsafe.Add(a, uint32(g)))
-	aM = *(*int32)(unsafe.Add(a, uint32(g)+4))
-	aN = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	aO = *(*int32)(unsafe.Add(a, uint32(g)+12))
-	aP = *(*int32)(unsafe.Add(a, uint32(g)+16))
-	c = aL
-	f = aM
-	W = aN
-	w = aP
-	X = aO
-	goto j
-b:
-	b4 = m.G2
-	b5 = *(*int32)(unsafe.Add(a, uint32(b4)))
-	*(*int32)(unsafe.Add(a, uint32(b5))) = aF
-	b6 = m.G2
-	b7 = m.G2
-	b8 = *(*int32)(unsafe.Add(a, uint32(b7)))
-	*(*int32)(unsafe.Add(a, uint32(b6))) = b8 + 4
-	b9 = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(b9)))
-	*(*int32)(unsafe.Add(a, uint32(k))) = aB
-	*(*int32)(unsafe.Add(a, uint32(k)+4)) = aC
-	*(*int32)(unsafe.Add(a, uint32(k)+8)) = d
-	*(*int32)(unsafe.Add(a, uint32(k)+12)) = aE
-	*(*int32)(unsafe.Add(a, uint32(k)+16)) = aD
-	ca = m.G2
-	cb = m.G2
-	cc = *(*int32)(unsafe.Add(a, uint32(cb)))
-	*(*int32)(unsafe.Add(a, uint32(ca))) = cc + 20
-	m.StepsLeft = b
-	return
-k:
-	aR = m.G2
-	aS = m.G2
-	aT = *(*int32)(unsafe.Add(a, uint32(aS)))
-	*(*int32)(unsafe.Add(a, uint32(aR))) = aT - 4
-	aU = m.G2
-	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
-	aW = *(*int32)(unsafe.Add(a, uint32(aV)))
-	x = aW
-	goto l
-m:
-	aY = m.G0
-	Y = aY - 16
-	m.G0 = Y
-	aZ = *(*int32)(unsafe.Add(a, _consts[48]))
-	d = Y
-	e = aZ
-	goto n
-o:
-	y = 0
-	a1 = m.G1
-	if a1 == 2 {
-		goto y
-	}
-	z = c
-	n = e
-	aa = y
-	ab = y
-z:
-	ba = m.G1
-	if ba == 2 {
-		goto A
-	}
-	ac = y
-B:
-	bh = m.G1
-	if bh == 0 {
-		goto C
-	}
-	B = aa
-	C = ab
-D:
-	bj = m.G1
-	ae = 0
-	if base.B2i32(bj == ae)|base.B2i32(ac == ae) != 0 {
-		goto E
-	}
-	ag = n
-F:
-	bm = m.G1
-	if bm == 0 {
-		goto G
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	bw = m.G1
-	if bw == 1 {
-		aB = c
-		aC = f
-		aD = w
-		aE = e
-		aF = 0
-		goto b
-	}
-	D = ah
-	goto p
-y:
-	a2 = m.G2
-	a3 = m.G2
-	a4 = *(*int32)(unsafe.Add(a, uint32(a3)))
-	*(*int32)(unsafe.Add(a, uint32(a2))) = a4 - 16
-	a5 = m.G2
-	l = *(*int32)(unsafe.Add(a, uint32(a5)))
-	a6 = *(*int32)(unsafe.Add(a, uint32(l)))
-	a7 = *(*int32)(unsafe.Add(a, uint32(l)+4))
-	a8 = *(*int32)(unsafe.Add(a, uint32(l)+8))
-	a9 = *(*int32)(unsafe.Add(a, uint32(l)+12))
-	z = a6
-	n = a7
-	aa = a9
-	ab = a8
-	goto z
-H:
-	bn = m.G2
-	bo = *(*int32)(unsafe.Add(a, uint32(bn)))
-	*(*int32)(unsafe.Add(a, uint32(bo))) = af
-	bp = m.G2
-	bq = m.G2
-	br = *(*int32)(unsafe.Add(a, uint32(bq)))
-	*(*int32)(unsafe.Add(a, uint32(bp))) = br + 4
-	bs = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(bs)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = z
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = n
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = C
-	*(*int32)(unsafe.Add(a, uint32(o)+12)) = B
-	bt = m.G2
-	bu = m.G2
-	bv = *(*int32)(unsafe.Add(a, uint32(bu)))
-	*(*int32)(unsafe.Add(a, uint32(bt))) = bv + 16
-	ah = 0
-	goto c
-A:
-	bb = m.G2
-	bc = m.G2
-	bd = *(*int32)(unsafe.Add(a, uint32(bc)))
-	*(*int32)(unsafe.Add(a, uint32(bb))) = bd - 4
-	be = m.G2
-	bf = *(*int32)(unsafe.Add(a, uint32(be)))
-	bg = *(*int32)(unsafe.Add(a, uint32(bf)))
-	ac = bg
-	goto B
-C:
-	bi = m.G0
-	A = bi - 16
-	m.G0 = A
-	ad = *(*int32)(unsafe.Add(a, _consts[37]))
-	*(*int32)(unsafe.Add(a, uint32(A)+12)) = ad
-	B = ad
-	C = A
-	goto D
-E:
-	af = 0
-	m.StepsLeft = b - 1
-	bk = Fn10863(m, B, z, n, af)
-	a = m.M
-	b = m.StepsLeft
-	bl = m.G1
-	if bl == 1 {
-		goto H
-	}
-	ag = bk
-	goto F
-G:
-	m.G0 = C + 16
-	ah = ag
-	goto c
-q:
-	if D != 0 {
-		V = c
-		goto v
-	}
-	by = *(*int32)(unsafe.Add(a, _consts[49]))
-	p = 0
-	bz = m.G0
-	E = bz - 16
-	if 174 < uint32(f) {
-		goto I
-	}
-	h = f
-J:
-	if h == 0 {
-		I = p
-		goto d
-	}
-	bA = *(*int32)(unsafe.Add(a, _consts[50]))
-	if uint32(bA) <= uint32(h) {
-		I = p
-		goto d
-	}
-	F = *(*int32)(unsafe.Add(a, _consts[51]))
-	*(*int32)(unsafe.Add(a, uint32(E)+12)) = F
-	ai = F + 20
-	bB = int32(*(*uint8)(unsafe.Add(a, uint32(F+16))))
-	if bB&1 == 0 {
-		goto K
-	}
-	G = ai
-L:
-	aj = int32(uint32(h) >> 9)
-	bD = *(*int32)(unsafe.Add(a, uint32(G)))
-	if uint32(bD) <= uint32(aj) {
-		q = p
-		goto e
-	}
-	bE = *(*int32)(unsafe.Add(a, uint32(G+4)))
-	H = *(*int32)(unsafe.Add(a, uint32(bE+aj<<2)))
-	if H == 0 {
-		q = p
-		goto e
-	}
-	ak = H + 20
-	bF = int32(*(*uint8)(unsafe.Add(a, uint32(H+16))))
-	if bF&1 == 0 {
-		goto M
-	}
-	al = ak
-N:
-	q = al + h&511<<3 + 8
-e:
-	*(*int32)(unsafe.Add(a, uint32(E)+8)) = E + 12
-	if q == 0 {
-		goto O
-	}
-	bH = *(*int32)(unsafe.Add(a, uint32(q+4)))
-	I = bH
-d:
-	J = I
-P:
-	r = 0
-	bI = m.G0
-	K = bI - 16
-	if 174 < uint32(e) {
-		goto Q
-	}
-	i = e
-R:
-	if i == 0 {
-		P = r
-		goto f
-	}
-	bJ = *(*int32)(unsafe.Add(a, _consts[50]))
-	if uint32(bJ) <= uint32(i) {
-		P = r
-		goto f
-	}
-	L = *(*int32)(unsafe.Add(a, _consts[51]))
-	*(*int32)(unsafe.Add(a, uint32(K)+12)) = L
-	am = L + 20
-	bK = int32(*(*uint8)(unsafe.Add(a, uint32(L+16))))
-	if bK&1 == 0 {
-		goto S
-	}
-	N = am
-T:
-	an = int32(uint32(i) >> 9)
-	bM = *(*int32)(unsafe.Add(a, uint32(N)))
-	if uint32(bM) <= uint32(an) {
-		s = r
-		goto g
-	}
-	bN = *(*int32)(unsafe.Add(a, uint32(N+4)))
-	O = *(*int32)(unsafe.Add(a, uint32(bN+an<<2)))
-	if O == 0 {
-		s = r
-		goto g
-	}
-	ao = O + 20
-	bO = int32(*(*uint8)(unsafe.Add(a, uint32(O+16))))
-	if bO&1 == 0 {
-		goto U
-	}
-	ap = ao
-V:
-	s = ap + i&511<<3 + 8
-g:
-	*(*int32)(unsafe.Add(a, uint32(K)+8)) = K + 12
-	if s == 0 {
-		goto W
-	}
-	bQ = *(*int32)(unsafe.Add(a, uint32(s+4)))
-	P = bQ
-f:
-	Q = P
-X:
-	if c == 0 {
-		goto h
-	}
-	if c&3 != 0 {
-		goto h
-	}
-	j = c + 4
-a:
-	t = *(*int32)(unsafe.Add(a, uint32(j)))
-	if t == 0 {
-		goto Y
-	}
-	bR = int32(*(*uint16)(unsafe.Add(a, uint32(t))))
-	if bR&8220 != 0 {
-		goto Z
-	}
-	as = t
-aa:
-	S = as
-ab:
-	*(*int32)(unsafe.Add(a, uint32(d)+8)) = S
-	*(*int32)(unsafe.Add(a, uint32(d)+4)) = Q
-	*(*int32)(unsafe.Add(a, uint32(d))) = J
-	T = S
-	at = J
-	U = by
-	au = Q
-	goto r
-I:
-	h = int32(uint32(f) >> 4)
-	goto J
-K:
-	bC = *(*int32)(unsafe.Add(a, uint32(ai)))
-	G = bC
-	goto L
-M:
-	bG = *(*int32)(unsafe.Add(a, uint32(ak)))
-	al = bG
-	goto N
-O:
-	J = 0
-	goto P
-Q:
-	i = int32(uint32(e) >> 4)
-	goto R
-S:
-	bL = *(*int32)(unsafe.Add(a, uint32(am)))
-	N = bL
-	goto T
-U:
-	bP = *(*int32)(unsafe.Add(a, uint32(ao)))
-	ap = bP
-	goto V
-W:
-	Q = 0
-	goto X
-h:
-	switch c {
-	case 0:
-		j = 28506500
-		goto a
-	default:
-	case 2:
-		goto ac
-	case 6:
-		goto ad
-	}
-	if c&1 != 0 {
-		goto ae
-	}
-	aq = 28507996
-af:
-	j = aq
-	goto a
-ad:
-	j = 28506496
-	goto a
-ac:
-	j = 28506492
-	goto a
-ae:
-	aq = 28506428
-	goto af
-Y:
-	S = 0
-	goto ab
-Z:
-	ar = t
-ag:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	R = *(*int32)(unsafe.Add(a, uint32(ar+20)))
-	bS = int32(*(*uint16)(unsafe.Add(a, uint32(R))))
-	if bS&8220 != 0 {
-		ar = R
-		goto ag
-	}
-	as = R
-	goto aa
-s:
-	m.StepsLeft = b - 1
-	Fn5051(m, U, 25235738, d)
-	a = m.M
-	b = m.StepsLeft
-	av = 1
-	bU = m.G1
-	if bU == av {
-		aB = T
-		aC = at
-		aD = U
-		aE = au
-		aF = av
-		goto b
-	}
-	goto t
-u:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-w:
-	bX = m.G0
-	u = bX - 16
-	m.G0 = u
-	bY = *(*int32)(unsafe.Add(a, _consts[21]))
+	bY = *(*int32)(unsafe.Add(a, _consts[34]))
 	if bY == 0 {
 		goto ah
 	}
@@ -27921,17 +22615,17 @@ aj:
 	m.G0 = d + 16
 	goto x
 ak:
-	ay = *(*int32)(unsafe.Add(a, _consts[21]))
+	ay = *(*int32)(unsafe.Add(a, _consts[34]))
 	if ay == 0 {
 		goto al
 	}
 	aA = ay
 am:
-	*(*int32)(unsafe.Add(a, uint32(aA+308))) = V
+	*(*int32)(unsafe.Add(a, uint32(aA+304))) = V
 	goto aj
 ah:
 	m.StepsLeft = b - 1
-	aw = Fn11109(m)
+	aw = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(u)+8)) = aw
@@ -27945,7 +22639,7 @@ ah:
 	goto ai
 al:
 	m.StepsLeft = b - 1
-	az = Fn11109(m)
+	az = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(u)+12)) = az
@@ -27954,7 +22648,547 @@ al:
 	aA = b3
 	goto am
 }
-func Fn6470(m *base.Module, l0 int32) int32 {
+func Fn6484(m *base.Module, l0 int32, l1 int32, l2 int32) {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var v, aG, aH, aI, aJ, aK, g, aL, aM, aN, aO, aP, c, f, W, w int32
+	var X, aQ, aR, aS, aT, aU, aV, aW, x, aX, aY, Y, aZ, d, e, a0 int32
+	var Z, y, a1, a2, a3, a4, a5, l, a6, a7, a8, a9, z, n, aa, ab int32
+	var ba, bb, bc, bd, be, bf, bg, ac, bh, bi, A, ad, B, C, bj, ae int32
+	var af, bk, bl, ag, bm, bn, bo, bp, bq, br, bs, o, bt, bu, bv, ah int32
+	var bw, D, bx, by, p, bz, E, h, bA, F, ai, bB, bC, G, aj, bD int32
+	var bE, H, ak, bF, bG, al, q, bH, I, J, r, bI, K, i, bJ, L int32
+	var am, bK, bL, N, an, bM, bN, O, ao, bO, bP, ap, s, bQ, P, Q int32
+	var aq, j, t, bR, ar, R, bS, as, S, T, at, U, au, bT, av, bU int32
+	var bV, V, bW, bX, u, bY, aw, ax, bZ, b0, b1, ay, az, b2, b3, aA int32
+	var aB, aC, aD, aE, aF, b4, b5, b6, b7, b8, b9, k, ca, cb, cc int32
+	v = 0
+	aG = m.G1
+	if aG == 2 {
+		goto i
+	}
+	c = l0
+	f = l1
+	W = l2
+	w = v
+	X = v
+j:
+	aQ = m.G1
+	if aQ == 2 {
+		goto k
+	}
+	x = v
+l:
+	aX = m.G1
+	if aX == 0 {
+		goto m
+	}
+	d = W
+	e = X
+n:
+	a0 = m.G1
+	Z = 0
+	if base.B2i32(a0 == Z)|base.B2i32(x == Z) != 0 {
+		goto o
+	}
+	D = w
+p:
+	bx = m.G1
+	if bx == 0 {
+		goto q
+	}
+	T = c
+	at = f
+	U = D
+	au = e
+r:
+	bT = m.G1
+	if base.B2i32(bT == 0)|base.B2i32(x == 1) != 0 {
+		goto s
+	}
+t:
+	bV = m.G1
+	if bV == 0 {
+		goto u
+	}
+	V = T
+v:
+	bW = m.G1
+	if bW == 0 {
+		goto w
+	}
+x:
+	m.StepsLeft = b
+	return
+i:
+	aH = m.G2
+	aI = m.G2
+	aJ = *(*int32)(unsafe.Add(a, uint32(aI)))
+	*(*int32)(unsafe.Add(a, uint32(aH))) = aJ - 20
+	aK = m.G2
+	g = *(*int32)(unsafe.Add(a, uint32(aK)))
+	aL = *(*int32)(unsafe.Add(a, uint32(g)))
+	aM = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	aN = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	aO = *(*int32)(unsafe.Add(a, uint32(g)+12))
+	aP = *(*int32)(unsafe.Add(a, uint32(g)+16))
+	c = aL
+	f = aM
+	W = aN
+	w = aP
+	X = aO
+	goto j
+b:
+	b4 = m.G2
+	b5 = *(*int32)(unsafe.Add(a, uint32(b4)))
+	*(*int32)(unsafe.Add(a, uint32(b5))) = aF
+	b6 = m.G2
+	b7 = m.G2
+	b8 = *(*int32)(unsafe.Add(a, uint32(b7)))
+	*(*int32)(unsafe.Add(a, uint32(b6))) = b8 + 4
+	b9 = m.G2
+	k = *(*int32)(unsafe.Add(a, uint32(b9)))
+	*(*int32)(unsafe.Add(a, uint32(k))) = aB
+	*(*int32)(unsafe.Add(a, uint32(k)+4)) = aC
+	*(*int32)(unsafe.Add(a, uint32(k)+8)) = d
+	*(*int32)(unsafe.Add(a, uint32(k)+12)) = aE
+	*(*int32)(unsafe.Add(a, uint32(k)+16)) = aD
+	ca = m.G2
+	cb = m.G2
+	cc = *(*int32)(unsafe.Add(a, uint32(cb)))
+	*(*int32)(unsafe.Add(a, uint32(ca))) = cc + 20
+	m.StepsLeft = b
+	return
+k:
+	aR = m.G2
+	aS = m.G2
+	aT = *(*int32)(unsafe.Add(a, uint32(aS)))
+	*(*int32)(unsafe.Add(a, uint32(aR))) = aT - 4
+	aU = m.G2
+	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
+	aW = *(*int32)(unsafe.Add(a, uint32(aV)))
+	x = aW
+	goto l
+m:
+	aY = m.G0
+	Y = aY - 16
+	m.G0 = Y
+	aZ = *(*int32)(unsafe.Add(a, _consts[46]))
+	d = Y
+	e = aZ
+	goto n
+o:
+	y = 0
+	a1 = m.G1
+	if a1 == 2 {
+		goto y
+	}
+	z = c
+	n = e
+	aa = y
+	ab = y
+z:
+	ba = m.G1
+	if ba == 2 {
+		goto A
+	}
+	ac = y
+B:
+	bh = m.G1
+	if bh == 0 {
+		goto C
+	}
+	B = aa
+	C = ab
+D:
+	bj = m.G1
+	ae = 0
+	if base.B2i32(bj == ae)|base.B2i32(ac == ae) != 0 {
+		goto E
+	}
+	ag = n
+F:
+	bm = m.G1
+	if bm == 0 {
+		goto G
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	bw = m.G1
+	if bw == 1 {
+		aB = c
+		aC = f
+		aD = w
+		aE = e
+		aF = 0
+		goto b
+	}
+	D = ah
+	goto p
+y:
+	a2 = m.G2
+	a3 = m.G2
+	a4 = *(*int32)(unsafe.Add(a, uint32(a3)))
+	*(*int32)(unsafe.Add(a, uint32(a2))) = a4 - 16
+	a5 = m.G2
+	l = *(*int32)(unsafe.Add(a, uint32(a5)))
+	a6 = *(*int32)(unsafe.Add(a, uint32(l)))
+	a7 = *(*int32)(unsafe.Add(a, uint32(l)+4))
+	a8 = *(*int32)(unsafe.Add(a, uint32(l)+8))
+	a9 = *(*int32)(unsafe.Add(a, uint32(l)+12))
+	z = a6
+	n = a7
+	aa = a9
+	ab = a8
+	goto z
+H:
+	bn = m.G2
+	bo = *(*int32)(unsafe.Add(a, uint32(bn)))
+	*(*int32)(unsafe.Add(a, uint32(bo))) = af
+	bp = m.G2
+	bq = m.G2
+	br = *(*int32)(unsafe.Add(a, uint32(bq)))
+	*(*int32)(unsafe.Add(a, uint32(bp))) = br + 4
+	bs = m.G2
+	o = *(*int32)(unsafe.Add(a, uint32(bs)))
+	*(*int32)(unsafe.Add(a, uint32(o))) = z
+	*(*int32)(unsafe.Add(a, uint32(o)+4)) = n
+	*(*int32)(unsafe.Add(a, uint32(o)+8)) = C
+	*(*int32)(unsafe.Add(a, uint32(o)+12)) = B
+	bt = m.G2
+	bu = m.G2
+	bv = *(*int32)(unsafe.Add(a, uint32(bu)))
+	*(*int32)(unsafe.Add(a, uint32(bt))) = bv + 16
+	ah = 0
+	goto c
+A:
+	bb = m.G2
+	bc = m.G2
+	bd = *(*int32)(unsafe.Add(a, uint32(bc)))
+	*(*int32)(unsafe.Add(a, uint32(bb))) = bd - 4
+	be = m.G2
+	bf = *(*int32)(unsafe.Add(a, uint32(be)))
+	bg = *(*int32)(unsafe.Add(a, uint32(bf)))
+	ac = bg
+	goto B
+C:
+	bi = m.G0
+	A = bi - 16
+	m.G0 = A
+	ad = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(A)+12)) = ad
+	B = ad
+	C = A
+	goto D
+E:
+	af = 0
+	m.StepsLeft = b - 1
+	bk = Fn10878(m, B, z, n, af)
+	a = m.M
+	b = m.StepsLeft
+	bl = m.G1
+	if bl == 1 {
+		goto H
+	}
+	ag = bk
+	goto F
+G:
+	m.G0 = C + 16
+	ah = ag
+	goto c
+q:
+	if D != 0 {
+		V = c
+		goto v
+	}
+	by = *(*int32)(unsafe.Add(a, _consts[48]))
+	p = 0
+	bz = m.G0
+	E = bz - 16
+	if 174 < uint32(f) {
+		goto I
+	}
+	h = f
+J:
+	if h == 0 {
+		I = p
+		goto d
+	}
+	bA = *(*int32)(unsafe.Add(a, _consts[49]))
+	if uint32(bA) <= uint32(h) {
+		I = p
+		goto d
+	}
+	F = *(*int32)(unsafe.Add(a, _consts[50]))
+	*(*int32)(unsafe.Add(a, uint32(E)+12)) = F
+	ai = F + 20
+	bB = int32(*(*uint8)(unsafe.Add(a, uint32(F+16))))
+	if bB&1 == 0 {
+		goto K
+	}
+	G = ai
+L:
+	aj = int32(uint32(h) >> 9)
+	bD = *(*int32)(unsafe.Add(a, uint32(G)))
+	if uint32(bD) <= uint32(aj) {
+		q = p
+		goto e
+	}
+	bE = *(*int32)(unsafe.Add(a, uint32(G+4)))
+	H = *(*int32)(unsafe.Add(a, uint32(bE+aj<<2)))
+	if H == 0 {
+		q = p
+		goto e
+	}
+	ak = H + 20
+	bF = int32(*(*uint8)(unsafe.Add(a, uint32(H+16))))
+	if bF&1 == 0 {
+		goto M
+	}
+	al = ak
+N:
+	q = al + h&511<<3 + 8
+e:
+	*(*int32)(unsafe.Add(a, uint32(E)+8)) = E + 12
+	if q == 0 {
+		goto O
+	}
+	bH = *(*int32)(unsafe.Add(a, uint32(q+4)))
+	I = bH
+d:
+	J = I
+P:
+	r = 0
+	bI = m.G0
+	K = bI - 16
+	if 174 < uint32(e) {
+		goto Q
+	}
+	i = e
+R:
+	if i == 0 {
+		P = r
+		goto f
+	}
+	bJ = *(*int32)(unsafe.Add(a, _consts[49]))
+	if uint32(bJ) <= uint32(i) {
+		P = r
+		goto f
+	}
+	L = *(*int32)(unsafe.Add(a, _consts[50]))
+	*(*int32)(unsafe.Add(a, uint32(K)+12)) = L
+	am = L + 20
+	bK = int32(*(*uint8)(unsafe.Add(a, uint32(L+16))))
+	if bK&1 == 0 {
+		goto S
+	}
+	N = am
+T:
+	an = int32(uint32(i) >> 9)
+	bM = *(*int32)(unsafe.Add(a, uint32(N)))
+	if uint32(bM) <= uint32(an) {
+		s = r
+		goto g
+	}
+	bN = *(*int32)(unsafe.Add(a, uint32(N+4)))
+	O = *(*int32)(unsafe.Add(a, uint32(bN+an<<2)))
+	if O == 0 {
+		s = r
+		goto g
+	}
+	ao = O + 20
+	bO = int32(*(*uint8)(unsafe.Add(a, uint32(O+16))))
+	if bO&1 == 0 {
+		goto U
+	}
+	ap = ao
+V:
+	s = ap + i&511<<3 + 8
+g:
+	*(*int32)(unsafe.Add(a, uint32(K)+8)) = K + 12
+	if s == 0 {
+		goto W
+	}
+	bQ = *(*int32)(unsafe.Add(a, uint32(s+4)))
+	P = bQ
+f:
+	Q = P
+X:
+	if c == 0 {
+		goto h
+	}
+	if c&3 != 0 {
+		goto h
+	}
+	j = c + 4
+a:
+	t = *(*int32)(unsafe.Add(a, uint32(j)))
+	if t == 0 {
+		goto Y
+	}
+	bR = int32(*(*uint16)(unsafe.Add(a, uint32(t))))
+	if bR&8220 != 0 {
+		goto Z
+	}
+	as = t
+aa:
+	S = as
+ab:
+	*(*int32)(unsafe.Add(a, uint32(d)+8)) = S
+	*(*int32)(unsafe.Add(a, uint32(d)+4)) = Q
+	*(*int32)(unsafe.Add(a, uint32(d))) = J
+	T = S
+	at = J
+	U = by
+	au = Q
+	goto r
+I:
+	h = int32(uint32(f) >> 4)
+	goto J
+K:
+	bC = *(*int32)(unsafe.Add(a, uint32(ai)))
+	G = bC
+	goto L
+M:
+	bG = *(*int32)(unsafe.Add(a, uint32(ak)))
+	al = bG
+	goto N
+O:
+	J = 0
+	goto P
+Q:
+	i = int32(uint32(e) >> 4)
+	goto R
+S:
+	bL = *(*int32)(unsafe.Add(a, uint32(am)))
+	N = bL
+	goto T
+U:
+	bP = *(*int32)(unsafe.Add(a, uint32(ao)))
+	ap = bP
+	goto V
+W:
+	Q = 0
+	goto X
+h:
+	switch c {
+	case 0:
+		j = 28510228
+		goto a
+	default:
+	case 2:
+		goto ac
+	case 6:
+		goto ad
+	}
+	if c&1 != 0 {
+		goto ae
+	}
+	aq = 28511708
+af:
+	j = aq
+	goto a
+ad:
+	j = 28510224
+	goto a
+ac:
+	j = 28510220
+	goto a
+ae:
+	aq = 28510156
+	goto af
+Y:
+	S = 0
+	goto ab
+Z:
+	ar = t
+ag:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	R = *(*int32)(unsafe.Add(a, uint32(ar+20)))
+	bS = int32(*(*uint16)(unsafe.Add(a, uint32(R))))
+	if bS&8220 != 0 {
+		ar = R
+		goto ag
+	}
+	as = R
+	goto aa
+s:
+	m.StepsLeft = b - 1
+	Fn5066(m, U, 25235839, d)
+	a = m.M
+	b = m.StepsLeft
+	av = 1
+	bU = m.G1
+	if bU == av {
+		aB = T
+		aC = at
+		aD = U
+		aE = au
+		aF = av
+		goto b
+	}
+	goto t
+u:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+w:
+	bX = m.G0
+	u = bX - 16
+	m.G0 = u
+	bY = *(*int32)(unsafe.Add(a, _consts[34]))
+	if bY == 0 {
+		goto ah
+	}
+ai:
+	*(*int32)(unsafe.Add(a, _consts[51])) = V
+aj:
+	m.G0 = u + 16
+	m.G0 = d + 16
+	goto x
+ak:
+	ay = *(*int32)(unsafe.Add(a, _consts[34]))
+	if ay == 0 {
+		goto al
+	}
+	aA = ay
+am:
+	*(*int32)(unsafe.Add(a, uint32(aA+308))) = V
+	goto aj
+ah:
+	m.StepsLeft = b - 1
+	aw = Fn11124(m)
+	a = m.M
+	b = m.StepsLeft
+	*(*int32)(unsafe.Add(a, uint32(u)+8)) = aw
+	ax = *(*int32)(unsafe.Add(a, uint32(aw+28)))
+	bZ = *(*int32)(unsafe.Add(a, uint32(ax+12)))
+	b0 = *(*int32)(unsafe.Add(a, uint32(ax+16)))
+	b1 = *(*int32)(unsafe.Add(a, uint32(b0+32)))
+	if bZ != b1 {
+		goto ak
+	}
+	goto ai
+al:
+	m.StepsLeft = b - 1
+	az = Fn11124(m)
+	a = m.M
+	b = m.StepsLeft
+	*(*int32)(unsafe.Add(a, uint32(u)+12)) = az
+	b2 = *(*int32)(unsafe.Add(a, uint32(az+28)))
+	b3 = *(*int32)(unsafe.Add(a, uint32(b2+12)))
+	aA = b3
+	goto am
+}
+func Fn6485(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -28081,7 +23315,7 @@ j:
 	}
 	B = n
 	C = 44
-	p = 27750708
+	p = 27754420
 	X = A
 	Y = A
 w:
@@ -28177,7 +23411,7 @@ z:
 	D = a4 - 16
 	m.G0 = D
 	m.StepsLeft = b - 1
-	aa = Fn11109(m)
+	aa = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(D)+12)) = aa
@@ -28189,7 +23423,7 @@ z:
 	goto A
 B:
 	m.StepsLeft = b - 1
-	a9 = Fn5628(m, E, B, C, p)
+	a9 = Fn5643(m, E, B, C, p)
 	a = m.M
 	b = m.StepsLeft
 	ba = m.G1
@@ -28359,9 +23593,9 @@ L:
 	bI = m.G0
 	ak = bI - 16
 	m.G0 = ak
-	bJ = *(*int32)(unsafe.Add(a, _consts[24]))
+	bJ = *(*int32)(unsafe.Add(a, _consts[23]))
 	m.StepsLeft = b - 1
-	bK = Fn5770(m, 24)
+	bK = Fn5785(m, 24)
 	a = m.M
 	b = m.StepsLeft
 	j = bJ
@@ -28388,7 +23622,7 @@ ae:
 	goto Q
 ad:
 	m.StepsLeft = b - 1
-	bN = Fn5617(m, j, 8199, 24)
+	bN = Fn5632(m, j, 8199, 24)
 	a = m.M
 	b = m.StepsLeft
 	bO = m.G1
@@ -28403,7 +23637,7 @@ ad:
 	goto ae
 R:
 	m.StepsLeft = b - 1
-	an = Fn11109(m)
+	an = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(t)+12)) = an
@@ -28411,7 +23645,7 @@ R:
 	goto S
 T:
 	m.StepsLeft = b - 1
-	bS = Fn5616(m, v, u, 7, 24)
+	bS = Fn5631(m, v, u, 7, 24)
 	a = m.M
 	b = m.StepsLeft
 	ao = 1
@@ -28435,7 +23669,7 @@ V:
 	goto W
 X:
 	m.StepsLeft = b - 1
-	bW = Fn5714(m, 0, 4)
+	bW = Fn5729(m, 0, 4)
 	a = m.M
 	b = m.StepsLeft
 	bX = m.G1
@@ -28473,7 +23707,7 @@ r:
 	goto s
 t:
 	m.StepsLeft = b - 1
-	Fn5621(m, c, f)
+	Fn5636(m, c, f)
 	a = m.M
 	b = m.StepsLeft
 	cd = m.G1
@@ -28489,7 +23723,7 @@ u:
 	m.StepsLeft = b
 	return c
 }
-func Fn6561(m *base.Module, l0 int32) int32 {
+func Fn6576(m *base.Module, l0 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -28714,7 +23948,7 @@ p:
 r:
 	K = 1
 	m.StepsLeft = c - 1
-	aI = Fn12483(m, t, w, K, k)
+	aI = Fn12498(m, t, w, K, k)
 	a = m.M
 	c = m.StepsLeft
 	aJ = m.G1
@@ -28768,7 +24002,7 @@ A:
 	*(*int32)(unsafe.Add(a, _consts[6])) = 6
 	goto B
 }
-func Fn6652(m *base.Module, l0 int32) int32 {
+func Fn6667(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -28918,7 +24152,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27750880 {
+	if n == 27754592 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -28929,7 +24163,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27750880)
+	Fn5106(m, h, 27754592)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -28968,7 +24202,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25218859)
+	Fn5107(m, c, 25218926)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -28985,7 +24219,7 @@ t:
 	for {
 	}
 }
-func Fn6660(m *base.Module, l0 int32) int32 {
+func Fn6670(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -29135,7 +24369,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27750880 {
+	if n == 27754592 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -29146,7 +24380,634 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27750880)
+	Fn5106(m, h, 27754592)
+	a = m.M
+	b = m.StepsLeft
+	W = m.G1
+	if W == 1 {
+		y = g
+		z = h
+		A = 0
+		goto b
+	}
+	goto n
+o:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+q:
+	v = c + 20
+	if g&1 != 0 {
+		goto v
+	}
+	Z = *(*int32)(unsafe.Add(a, uint32(v)))
+	w = Z
+w:
+	aa = *(*int32)(unsafe.Add(a, uint32(w+8)))
+	m.StepsLeft = b
+	return aa << 29 >> 31 & 6
+v:
+	w = v
+	goto w
+r:
+	m.StepsLeft = b - 1
+	Fn5107(m, c, 25218926)
+	a = m.M
+	b = m.StepsLeft
+	x = 1
+	ac = m.G1
+	if ac == x {
+		y = i
+		z = j
+		A = x
+		goto b
+	}
+	goto s
+t:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn6671(m *base.Module, l0 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
+	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
+	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
+	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
+	f = 0
+	B = m.G1
+	if B == 2 {
+		goto c
+	}
+	c = l0
+	e = f
+	p = f
+d:
+	J = m.G1
+	if J == 2 {
+		goto e
+	}
+	l = f
+f:
+	R = m.G1
+	if R != 0 {
+		goto g
+	}
+	d = base.B2i32(c == 0)
+h:
+	S = m.G1
+	if S == 0 {
+		goto i
+	}
+	s = f
+	g = e
+	h = d
+j:
+	U = m.G1
+	if U == 0 {
+		goto k
+	}
+l:
+	V = m.G1
+	u = 0
+	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
+		goto m
+	}
+n:
+	X = m.G1
+	if X == 0 {
+		goto o
+	}
+p:
+	Y = m.G1
+	if Y == 0 {
+		goto q
+	}
+	i = g
+	j = h
+a:
+	ab = m.G1
+	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
+		goto r
+	}
+s:
+	ad = m.G1
+	if ad == 0 {
+		goto t
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	C = m.G2
+	D = m.G2
+	E = *(*int32)(unsafe.Add(a, uint32(D)))
+	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
+	F = m.G2
+	k = *(*int32)(unsafe.Add(a, uint32(F)))
+	G = *(*int32)(unsafe.Add(a, uint32(k)))
+	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
+	c = G
+	e = I
+	p = H
+	goto d
+b:
+	ae = m.G2
+	af = *(*int32)(unsafe.Add(a, uint32(ae)))
+	*(*int32)(unsafe.Add(a, uint32(af))) = A
+	ag = m.G2
+	ah = m.G2
+	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
+	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
+	aj = m.G2
+	o = *(*int32)(unsafe.Add(a, uint32(aj)))
+	*(*int32)(unsafe.Add(a, uint32(o))) = c
+	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
+	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
+	ak = m.G2
+	al = m.G2
+	am = *(*int32)(unsafe.Add(a, uint32(al)))
+	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
+	m.StepsLeft = b
+	return 0
+e:
+	K = m.G2
+	L = m.G2
+	N = *(*int32)(unsafe.Add(a, uint32(L)))
+	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
+	O = m.G2
+	P = *(*int32)(unsafe.Add(a, uint32(O)))
+	Q = *(*int32)(unsafe.Add(a, uint32(P)))
+	l = Q
+	goto f
+g:
+	d = p
+	goto h
+i:
+	if d != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	if c&3 != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	T = *(*int32)(unsafe.Add(a, uint32(c)))
+	if T&31 != 12 {
+		i = e
+		j = d
+		goto a
+	}
+	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
+	r = q & -2
+	s = r
+	g = q
+	h = r
+	goto j
+k:
+	n = s
+u:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if n == 27754592 {
+		goto p
+	}
+	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
+	if t != 0 {
+		n = t
+		goto u
+	}
+	goto l
+m:
+	m.StepsLeft = b - 1
+	Fn5106(m, h, 27754592)
+	a = m.M
+	b = m.StepsLeft
+	W = m.G1
+	if W == 1 {
+		y = g
+		z = h
+		A = 0
+		goto b
+	}
+	goto n
+o:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+q:
+	v = c + 20
+	if g&1 != 0 {
+		goto v
+	}
+	Z = *(*int32)(unsafe.Add(a, uint32(v)))
+	w = Z
+w:
+	aa = *(*int32)(unsafe.Add(a, uint32(w+8)))
+	m.StepsLeft = b
+	return aa << 28 >> 31 & 6
+v:
+	w = v
+	goto w
+r:
+	m.StepsLeft = b - 1
+	Fn5107(m, c, 25218926)
+	a = m.M
+	b = m.StepsLeft
+	x = 1
+	ac = m.G1
+	if ac == x {
+		y = i
+		z = j
+		A = x
+		goto b
+	}
+	goto s
+t:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn6673(m *base.Module, l0 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
+	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
+	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
+	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
+	f = 0
+	B = m.G1
+	if B == 2 {
+		goto c
+	}
+	c = l0
+	e = f
+	p = f
+d:
+	J = m.G1
+	if J == 2 {
+		goto e
+	}
+	l = f
+f:
+	R = m.G1
+	if R != 0 {
+		goto g
+	}
+	d = base.B2i32(c == 0)
+h:
+	S = m.G1
+	if S == 0 {
+		goto i
+	}
+	s = f
+	g = e
+	h = d
+j:
+	U = m.G1
+	if U == 0 {
+		goto k
+	}
+l:
+	V = m.G1
+	u = 0
+	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
+		goto m
+	}
+n:
+	X = m.G1
+	if X == 0 {
+		goto o
+	}
+p:
+	Y = m.G1
+	if Y == 0 {
+		goto q
+	}
+	i = g
+	j = h
+a:
+	ab = m.G1
+	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
+		goto r
+	}
+s:
+	ad = m.G1
+	if ad == 0 {
+		goto t
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	C = m.G2
+	D = m.G2
+	E = *(*int32)(unsafe.Add(a, uint32(D)))
+	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
+	F = m.G2
+	k = *(*int32)(unsafe.Add(a, uint32(F)))
+	G = *(*int32)(unsafe.Add(a, uint32(k)))
+	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
+	c = G
+	e = I
+	p = H
+	goto d
+b:
+	ae = m.G2
+	af = *(*int32)(unsafe.Add(a, uint32(ae)))
+	*(*int32)(unsafe.Add(a, uint32(af))) = A
+	ag = m.G2
+	ah = m.G2
+	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
+	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
+	aj = m.G2
+	o = *(*int32)(unsafe.Add(a, uint32(aj)))
+	*(*int32)(unsafe.Add(a, uint32(o))) = c
+	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
+	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
+	ak = m.G2
+	al = m.G2
+	am = *(*int32)(unsafe.Add(a, uint32(al)))
+	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
+	m.StepsLeft = b
+	return 0
+e:
+	K = m.G2
+	L = m.G2
+	N = *(*int32)(unsafe.Add(a, uint32(L)))
+	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
+	O = m.G2
+	P = *(*int32)(unsafe.Add(a, uint32(O)))
+	Q = *(*int32)(unsafe.Add(a, uint32(P)))
+	l = Q
+	goto f
+g:
+	d = p
+	goto h
+i:
+	if d != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	if c&3 != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	T = *(*int32)(unsafe.Add(a, uint32(c)))
+	if T&31 != 12 {
+		i = e
+		j = d
+		goto a
+	}
+	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
+	r = q & -2
+	s = r
+	g = q
+	h = r
+	goto j
+k:
+	n = s
+u:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if n == 27754592 {
+		goto p
+	}
+	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
+	if t != 0 {
+		n = t
+		goto u
+	}
+	goto l
+m:
+	m.StepsLeft = b - 1
+	Fn5106(m, h, 27754592)
+	a = m.M
+	b = m.StepsLeft
+	W = m.G1
+	if W == 1 {
+		y = g
+		z = h
+		A = 0
+		goto b
+	}
+	goto n
+o:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+q:
+	v = c + 20
+	if g&1 != 0 {
+		goto v
+	}
+	Z = *(*int32)(unsafe.Add(a, uint32(v)))
+	w = Z
+w:
+	aa = *(*int32)(unsafe.Add(a, uint32(w+8)))
+	m.StepsLeft = b
+	return aa << 25 >> 31 & 6
+v:
+	w = v
+	goto w
+r:
+	m.StepsLeft = b - 1
+	Fn5107(m, c, 25218926)
+	a = m.M
+	b = m.StepsLeft
+	x = 1
+	ac = m.G1
+	if ac == x {
+		y = i
+		z = j
+		A = x
+		goto b
+	}
+	goto s
+t:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn6675(m *base.Module, l0 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
+	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
+	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
+	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
+	f = 0
+	B = m.G1
+	if B == 2 {
+		goto c
+	}
+	c = l0
+	e = f
+	p = f
+d:
+	J = m.G1
+	if J == 2 {
+		goto e
+	}
+	l = f
+f:
+	R = m.G1
+	if R != 0 {
+		goto g
+	}
+	d = base.B2i32(c == 0)
+h:
+	S = m.G1
+	if S == 0 {
+		goto i
+	}
+	s = f
+	g = e
+	h = d
+j:
+	U = m.G1
+	if U == 0 {
+		goto k
+	}
+l:
+	V = m.G1
+	u = 0
+	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
+		goto m
+	}
+n:
+	X = m.G1
+	if X == 0 {
+		goto o
+	}
+p:
+	Y = m.G1
+	if Y == 0 {
+		goto q
+	}
+	i = g
+	j = h
+a:
+	ab = m.G1
+	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
+		goto r
+	}
+s:
+	ad = m.G1
+	if ad == 0 {
+		goto t
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	C = m.G2
+	D = m.G2
+	E = *(*int32)(unsafe.Add(a, uint32(D)))
+	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
+	F = m.G2
+	k = *(*int32)(unsafe.Add(a, uint32(F)))
+	G = *(*int32)(unsafe.Add(a, uint32(k)))
+	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
+	c = G
+	e = I
+	p = H
+	goto d
+b:
+	ae = m.G2
+	af = *(*int32)(unsafe.Add(a, uint32(ae)))
+	*(*int32)(unsafe.Add(a, uint32(af))) = A
+	ag = m.G2
+	ah = m.G2
+	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
+	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
+	aj = m.G2
+	o = *(*int32)(unsafe.Add(a, uint32(aj)))
+	*(*int32)(unsafe.Add(a, uint32(o))) = c
+	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
+	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
+	ak = m.G2
+	al = m.G2
+	am = *(*int32)(unsafe.Add(a, uint32(al)))
+	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
+	m.StepsLeft = b
+	return 0
+e:
+	K = m.G2
+	L = m.G2
+	N = *(*int32)(unsafe.Add(a, uint32(L)))
+	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
+	O = m.G2
+	P = *(*int32)(unsafe.Add(a, uint32(O)))
+	Q = *(*int32)(unsafe.Add(a, uint32(P)))
+	l = Q
+	goto f
+g:
+	d = p
+	goto h
+i:
+	if d != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	if c&3 != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	T = *(*int32)(unsafe.Add(a, uint32(c)))
+	if T&31 != 12 {
+		i = e
+		j = d
+		goto a
+	}
+	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
+	r = q & -2
+	s = r
+	g = q
+	h = r
+	goto j
+k:
+	n = s
+u:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if n == 27754592 {
+		goto p
+	}
+	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
+	if t != 0 {
+		n = t
+		goto u
+	}
+	goto l
+m:
+	m.StepsLeft = b - 1
+	Fn5106(m, h, 27754592)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -29177,7 +25038,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25218859)
+	Fn5107(m, c, 25218926)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -29194,7 +25055,7 @@ t:
 	for {
 	}
 }
-func Fn6676(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6691(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -29416,7 +25277,7 @@ w:
 	goto x
 y:
 	m.StepsLeft = b - 1
-	av = Fn10816(m, i, p, q)
+	av = Fn10831(m, i, p, q)
 	a = m.M
 	b = m.StepsLeft
 	aw = m.G1
@@ -29429,7 +25290,7 @@ y:
 	goto z
 A:
 	m.StepsLeft = b - 1
-	Fn5225(m, s)
+	Fn5240(m, s)
 	a = m.M
 	b = m.StepsLeft
 	B = 1
@@ -29459,7 +25320,7 @@ m:
 	goto n
 o:
 	m.StepsLeft = b - 1
-	aO = Fn6620(m, u, 3386, j)
+	aO = Fn6635(m, u, 3397, j)
 	a = m.M
 	b = m.StepsLeft
 	E = 1
@@ -29477,7 +25338,7 @@ q:
 	m.StepsLeft = b
 	return F
 }
-func Fn6700(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6715(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -29609,7 +25470,7 @@ j:
 	goto k
 l:
 	m.StepsLeft = b - 1
-	aY = Fn6622(m, e)
+	aY = Fn6637(m, e)
 	a = m.M
 	b = m.StepsLeft
 	aZ = m.G1
@@ -29623,7 +25484,7 @@ l:
 	goto m
 n:
 	*(*int32)(unsafe.Add(a, uint32(f)+12)) = d
-	*(*int32)(unsafe.Add(a, uint32(f)+8)) = 3388
+	*(*int32)(unsafe.Add(a, uint32(f)+8)) = 3399
 	*(*int32)(unsafe.Add(a, uint32(f)+4)) = e
 	u = f + 4
 	goto o
@@ -29821,7 +25682,7 @@ W:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if y == 27750880 {
+	if y == 27754592 {
 		am = y
 		goto H
 	}
@@ -29834,7 +25695,7 @@ W:
 	goto D
 E:
 	m.StepsLeft = b - 1
-	Fn5091(m, x, 27750880)
+	Fn5106(m, x, 27754592)
 	a = m.M
 	b = m.StepsLeft
 	bn = m.G1
@@ -29868,7 +25729,7 @@ X:
 	goto Y
 K:
 	m.StepsLeft = b - 1
-	bs = Fn6608(m, z)
+	bs = Fn6623(m, z)
 	a = m.M
 	b = m.StepsLeft
 	aq = 1
@@ -29897,7 +25758,7 @@ M:
 	goto d
 N:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25218859)
+	Fn5107(m, c, 25218926)
 	a = m.M
 	b = m.StepsLeft
 	bw = m.G1
@@ -29920,7 +25781,7 @@ R:
 	goto S
 T:
 	m.StepsLeft = b - 1
-	Fn5051(m, R, 25375676, 0)
+	Fn5066(m, R, 25375810, 0)
 	a = m.M
 	b = m.StepsLeft
 	bB = m.G1
@@ -29943,9 +25804,9 @@ r:
 	if bO == 2 {
 		goto Z
 	}
-	U = 3389
+	U = 3400
 	V = u
-	W = 3318
+	W = 3329
 	H = S
 	aw = T
 	ax = T
@@ -30044,7 +25905,7 @@ ad:
 	X = b7 - 16
 	m.G0 = X
 	m.StepsLeft = b - 1
-	az = Fn11109(m)
+	az = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(X)+12)) = az
@@ -30053,7 +25914,7 @@ ad:
 	goto ae
 af:
 	m.StepsLeft = b - 1
-	b9 = Fn5268(m, Y, U, V, W, H)
+	b9 = Fn5283(m, Y, U, V, W, H)
 	a = m.M
 	b = m.StepsLeft
 	ca = m.G1
@@ -30071,7 +25932,7 @@ t:
 	m.StepsLeft = b
 	return aD
 }
-func Fn6701(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn6716(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -30230,7 +26091,7 @@ t:
 k:
 	H = 0
 	m.StepsLeft = b - 1
-	Fn5051(m, h, 25376040, H)
+	Fn5066(m, h, 25376174, H)
 	a = m.M
 	b = m.StepsLeft
 	ar = m.G1
@@ -30358,7 +26219,7 @@ B:
 	goto C
 D:
 	m.StepsLeft = b - 1
-	aP = Fn9489(m, y, l, w, x)
+	aP = Fn9504(m, y, l, w, x)
 	a = m.M
 	b = m.StepsLeft
 	aQ = m.G1
@@ -30374,7 +26235,7 @@ s:
 	m.StepsLeft = b
 	return S
 }
-func Fn6761(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn6776(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -30505,7 +26366,7 @@ p:
 h:
 	n = 0
 	m.StepsLeft = b - 1
-	U = Fn6748(m, c, i, -1, 14, n, n)
+	U = Fn6763(m, c, i, -1, 14, n, n)
 	a = m.M
 	b = m.StepsLeft
 	V = m.G1
@@ -30526,7 +26387,7 @@ j:
 	return 1
 l:
 	m.StepsLeft = b - 1
-	Y = Fn6758(m, c, f, j, h)
+	Y = Fn6773(m, c, f, j, h)
 	a = m.M
 	b = m.StepsLeft
 	t = 1
@@ -30542,7 +26403,189 @@ o:
 	m.StepsLeft = b
 	return v
 }
-func Fn7070(m *base.Module, l0 int32, l1 int32) {
+func Fn6827(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
+	d := m.StepsLeft
+	if d < 0 {
+		d = base.StepsOut(m, d)
+	}
+	a := m.M
+	var f, E, F, G, H, I, b, J, K, L, N, O, P, Q, R, S int32
+	var g, i, j, k, l, n, t, u, v, T, U, V, W, X, Y, Z int32
+	var w, aa, x, ab, y, o, ac, ad, e, z, ae, A, af, p, ag, ah int32
+	var B, h, q, r, s, ai, C, aj, ak, D, al, am, an, ao, ap, aq int32
+	var ar, c, as, at, au int32
+	f = 0
+	E = m.G1
+	if E == 2 {
+		goto c
+	}
+	g = l0
+	i = l1
+	j = l2
+	k = l3
+	l = l4
+	n = l5
+	t = f
+	u = f
+	v = f
+d:
+	T = m.G1
+	if T == 2 {
+		goto e
+	}
+	w = f
+f:
+	aa = m.G1
+	if aa == 0 {
+		goto g
+	}
+	h = g
+	q = t
+	r = u
+	s = v
+h:
+	ai = m.G1
+	C = 0
+	if base.B2i32(ai == C)|base.B2i32(w == C) != 0 {
+		goto i
+	}
+	D = h
+j:
+	al = m.G1
+	if al == 0 {
+		goto k
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	F = m.G2
+	G = m.G2
+	H = *(*int32)(unsafe.Add(a, uint32(G)))
+	*(*int32)(unsafe.Add(a, uint32(F))) = H - 36
+	I = m.G2
+	b = *(*int32)(unsafe.Add(a, uint32(I)))
+	J = *(*int32)(unsafe.Add(a, uint32(b)))
+	K = *(*int32)(unsafe.Add(a, uint32(b)+4))
+	L = *(*int32)(unsafe.Add(a, uint32(b)+8))
+	N = *(*int32)(unsafe.Add(a, uint32(b)+12))
+	O = *(*int32)(unsafe.Add(a, uint32(b)+16))
+	P = *(*int32)(unsafe.Add(a, uint32(b)+20))
+	Q = *(*int32)(unsafe.Add(a, uint32(b)+24))
+	R = *(*int32)(unsafe.Add(a, uint32(b)+28))
+	S = *(*int32)(unsafe.Add(a, uint32(b)+32))
+	g = J
+	i = K
+	j = L
+	k = N
+	l = O
+	n = P
+	t = S
+	u = Q
+	v = R
+	goto d
+l:
+	am = m.G2
+	an = *(*int32)(unsafe.Add(a, uint32(am)))
+	*(*int32)(unsafe.Add(a, uint32(an))) = 0
+	ao = m.G2
+	ap = m.G2
+	aq = *(*int32)(unsafe.Add(a, uint32(ap)))
+	*(*int32)(unsafe.Add(a, uint32(ao))) = aq + 4
+	ar = m.G2
+	c = *(*int32)(unsafe.Add(a, uint32(ar)))
+	*(*int32)(unsafe.Add(a, uint32(c))) = h
+	*(*int32)(unsafe.Add(a, uint32(c)+4)) = i
+	*(*int32)(unsafe.Add(a, uint32(c)+8)) = j
+	*(*int32)(unsafe.Add(a, uint32(c)+12)) = k
+	*(*int32)(unsafe.Add(a, uint32(c)+16)) = l
+	*(*int32)(unsafe.Add(a, uint32(c)+20)) = n
+	*(*int32)(unsafe.Add(a, uint32(c)+24)) = r
+	*(*int32)(unsafe.Add(a, uint32(c)+28)) = s
+	*(*int32)(unsafe.Add(a, uint32(c)+32)) = q
+	as = m.G2
+	at = m.G2
+	au = *(*int32)(unsafe.Add(a, uint32(at)))
+	*(*int32)(unsafe.Add(a, uint32(as))) = au + 36
+	m.StepsLeft = d
+	return 0
+e:
+	U = m.G2
+	V = m.G2
+	W = *(*int32)(unsafe.Add(a, uint32(V)))
+	*(*int32)(unsafe.Add(a, uint32(U))) = W - 4
+	X = m.G2
+	Y = *(*int32)(unsafe.Add(a, uint32(X)))
+	Z = *(*int32)(unsafe.Add(a, uint32(Y)))
+	w = Z
+	goto f
+g:
+	x = g + 8
+	ab = *(*int32)(unsafe.Add(a, uint32(x)))
+	y = *(*int32)(unsafe.Add(a, uint32(ab+76)))
+	o = *(*int32)(unsafe.Add(a, uint32(g+4)))
+	ac = *(*int32)(unsafe.Add(a, uint32(o+28)))
+	ad = int32(*(*uint8)(unsafe.Add(a, uint32(o+84))))
+	if ad&64 != 0 {
+		p = 2
+		goto a
+	}
+	e = *(*int32)(unsafe.Add(a, uint32(o+28)))
+	z = *(*int32)(unsafe.Add(a, uint32(e)))
+	if e == 0 {
+		goto b
+	}
+	if e&3 != 0 {
+		goto b
+	}
+	if z&31 == 5 {
+		p = e
+		goto a
+	}
+b:
+	if z&8192 != 0 {
+		goto m
+	}
+	ae = *(*int32)(unsafe.Add(a, uint32(e+20)))
+	A = ae
+n:
+	af = *(*int32)(unsafe.Add(a, uint32(A+4)))
+	p = af
+a:
+	ag = *(*int32)(unsafe.Add(a, uint32(x)))
+	ah = *(*int32)(unsafe.Add(a, uint32(ag+100)))
+	if y != 0 {
+		goto o
+	}
+	B = 0
+p:
+	h = p
+	q = ac
+	r = B
+	s = ah
+	goto h
+m:
+	A = e + 12
+	goto n
+o:
+	B = y + 1
+	goto p
+i:
+	m.StepsLeft = d - 1
+	aj = Fn7134(m, i, j, q, h, n, k, r, l, s)
+	a = m.M
+	d = m.StepsLeft
+	ak = m.G1
+	if ak == 1 {
+		goto l
+	}
+	D = aj
+	goto j
+k:
+	m.StepsLeft = d
+	return D
+}
+func Fn7085(m *base.Module, l0 int32, l1 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -30692,7 +26735,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = b - 1
-	ap = Fn5813(m, l, g, 4, d)
+	ap = Fn5828(m, l, g, 4, d)
 	a = m.M
 	b = m.StepsLeft
 	aq = m.G1
@@ -30823,7 +26866,7 @@ z:
 	goto A
 B:
 	m.StepsLeft = b - 1
-	Fn5051(m, u, 25350031, v)
+	Fn5066(m, u, 25350165, v)
 	a = m.M
 	b = m.StepsLeft
 	aM = m.G1
@@ -30840,7 +26883,7 @@ s:
 	for {
 	}
 }
-func Fn7396(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7411(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -31102,7 +27145,7 @@ E:
 	goto F
 G:
 	m.StepsLeft = b - 1
-	a3 = Fn7642(m, k)
+	a3 = Fn7657(m, k)
 	a = m.M
 	b = m.StepsLeft
 	a4 = m.G1
@@ -31282,7 +27325,7 @@ V:
 	goto W
 X:
 	m.StepsLeft = b - 1
-	bB = Fn4241(m, i, 25248777)
+	bB = Fn4256(m, i, 25248878)
 	a = m.M
 	b = m.StepsLeft
 	bC = m.G1
@@ -31315,7 +27358,7 @@ ae:
 	goto ag
 ab:
 	m.StepsLeft = b - 1
-	Fn5051(m, G, 25248754, 0)
+	Fn5066(m, G, 25248855, 0)
 	a = m.M
 	b = m.StepsLeft
 	af = 1
@@ -31339,7 +27382,7 @@ x:
 	m.StepsLeft = b
 	return n
 }
-func Fn7423(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7438(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -31637,7 +27680,7 @@ E:
 		goto Q
 	}
 	m.StepsLeft = b - 1
-	bD = Fn12614(m, d, i+8)
+	bD = Fn12629(m, d, i+8)
 	a = m.M
 	b = m.StepsLeft
 	Q = 0
@@ -31687,7 +27730,7 @@ W:
 	goto X
 G:
 	m.StepsLeft = b - 1
-	a1 = Fn4247(m, F)
+	a1 = Fn4262(m, F)
 	a = m.M
 	b = m.StepsLeft
 	a2 = m.G1
@@ -31700,7 +27743,7 @@ G:
 	goto H
 I:
 	m.StepsLeft = b - 1
-	a4 = Fn4208(m, r)
+	a4 = Fn4223(m, r)
 	a = m.M
 	b = m.StepsLeft
 	W = 1
@@ -31714,7 +27757,7 @@ I:
 	goto J
 K:
 	m.StepsLeft = b - 1
-	a7 = Fn4251(m, h, s)
+	a7 = Fn4266(m, h, s)
 	a = m.M
 	b = m.StepsLeft
 	a8 = m.G1
@@ -31778,7 +27821,7 @@ aa:
 	goto ab
 s:
 	m.StepsLeft = b - 1
-	bp = Fn7404(m, f, n, 62)
+	bp = Fn7419(m, f, n, 62)
 	a = m.M
 	b = m.StepsLeft
 	ae = 1
@@ -31795,7 +27838,7 @@ v:
 	m.StepsLeft = b
 	return ag
 }
-func Fn7487(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7502(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -31927,7 +27970,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = b - 1
-	ae = Fn7642(m, h)
+	ae = Fn7657(m, h)
 	a = m.M
 	b = m.StepsLeft
 	af = m.G1
@@ -32020,7 +28063,7 @@ v:
 	goto w
 x:
 	m.StepsLeft = b - 1
-	ay = Fn4208(m, i)
+	ay = Fn4223(m, i)
 	a = m.M
 	b = m.StepsLeft
 	az = m.G1
@@ -32093,1165 +28136,7 @@ I:
 	H = 3
 	goto J
 }
-func Fn7488(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var o, ah, ai, aj, ak, al, p, am, an, ao, d, D, q, ap, aq, ar int32
-	var as, at, au, av, r, aw, i, ax, E, s, F, G, t, u, ay, H int32
-	var v, az, aA, aB, aC, aD, w, aE, aF, aG, h, I, J, aH, aI, aJ int32
-	var aK, aL, aM, aN, K, aO, L, aP, j, k, aQ, N, x, aR, aS, c int32
-	var aT, y, O, aU, P, Q, aV, aW, aX, aY, aZ, a0, z, a1, a2, a3 int32
-	var R, a4, A, a5, e, S, a6, f, B, a7, a8, a9, T, ba, bb, bc int32
-	var bd, be, bf, bg, g, bh, bi, bj, bk, bl, bm, bn, U, bo, bp, bq int32
-	var V, W, br, X, bs, bt, l, bu, bv, Y, bw, bx, by, bz, bA, bB int32
-	var Z, bC, bD, bE, bF, bG, aa, ab, bH, ac, n, bI, ad, ae, af, ag int32
-	var bJ, bK, bL, bM, bN, bO, C, bP, bQ, bR int32
-	o = 0
-	ah = m.G1
-	if ah == 2 {
-		goto e
-	}
-	d = l0
-	D = o
-	q = o
-f:
-	ap = m.G1
-	if ap == 2 {
-		goto g
-	}
-	r = o
-h:
-	aw = m.G1
-	if aw != 0 {
-		goto i
-	}
-	i = base.B2i32(d&1 == 0)
-j:
-	ax = m.G1
-	if ax == 0 {
-		goto k
-	}
-	t = d
-	u = i
-l:
-	ay = m.G1
-	H = 0
-	if base.B2i32(ay == H)|base.B2i32(r == H) != 0 {
-		goto m
-	}
-	A = t
-n:
-	a5 = m.G1
-	if a5 == 0 {
-		goto o
-	}
-	e = A
-	S = u
-p:
-	a6 = m.G1
-	if a6 == 0 {
-		goto q
-	}
-	f = S
-	B = q
-r:
-	a7 = m.G1
-	if a7 == 0 {
-		goto s
-	}
-t:
-	a9 = m.G1
-	if base.B2i32(a9 == 0)|base.B2i32(r == 1) != 0 {
-		goto u
-	}
-	ac = f
-v:
-	n = ac
-a:
-	bI = m.G1
-	if bI == 0 {
-		goto w
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-e:
-	ai = m.G2
-	aj = m.G2
-	ak = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(ai))) = ak - 12
-	al = m.G2
-	p = *(*int32)(unsafe.Add(a, uint32(al)))
-	am = *(*int32)(unsafe.Add(a, uint32(p)))
-	an = *(*int32)(unsafe.Add(a, uint32(p)+8))
-	ao = *(*int32)(unsafe.Add(a, uint32(p)+4))
-	d = am
-	D = ao
-	q = an
-	goto f
-b:
-	bJ = m.G2
-	bK = *(*int32)(unsafe.Add(a, uint32(bJ)))
-	*(*int32)(unsafe.Add(a, uint32(bK))) = ag
-	bL = m.G2
-	bM = m.G2
-	bN = *(*int32)(unsafe.Add(a, uint32(bM)))
-	*(*int32)(unsafe.Add(a, uint32(bL))) = bN + 4
-	bO = m.G2
-	C = *(*int32)(unsafe.Add(a, uint32(bO)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = ad
-	*(*int32)(unsafe.Add(a, uint32(C)+4)) = ae
-	*(*int32)(unsafe.Add(a, uint32(C)+8)) = af
-	bP = m.G2
-	bQ = m.G2
-	bR = *(*int32)(unsafe.Add(a, uint32(bQ)))
-	*(*int32)(unsafe.Add(a, uint32(bP))) = bR + 12
-	m.StepsLeft = b
-	return 0
-g:
-	aq = m.G2
-	ar = m.G2
-	as = *(*int32)(unsafe.Add(a, uint32(ar)))
-	*(*int32)(unsafe.Add(a, uint32(aq))) = as - 4
-	at = m.G2
-	au = *(*int32)(unsafe.Add(a, uint32(at)))
-	av = *(*int32)(unsafe.Add(a, uint32(au)))
-	r = av
-	goto h
-i:
-	i = D
-	goto j
-k:
-	if i != 0 {
-		e = d
-		S = i
-		goto p
-	}
-	E = d >> 31
-	s = d>>1 ^ E - E
-	F = base.B2i32(1073741823 < uint32(s))
-	if F != 0 {
-		t = s
-		u = F
-		goto l
-	}
-	G = 1
-	m.StepsLeft = b
-	return s<<(uint(G)%32) | G
-m:
-	v = 0
-	az = m.G1
-	if az == 2 {
-		goto x
-	}
-	h = 1073741824
-	I = v
-	J = v
-y:
-	aH = m.G1
-	if aH == 2 {
-		goto z
-	}
-	K = v
-A:
-	aO = m.G1
-	if aO == 0 {
-		goto B
-	}
-	j = I
-	k = J
-C:
-	aQ = m.G1
-	N = 0
-	if base.B2i32(aQ == N)|base.B2i32(K == N) != 0 {
-		goto D
-	}
-	c = j
-E:
-	aT = m.G1
-	if aT == 0 {
-		goto F
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	a4 = m.G1
-	if a4 == 1 {
-		ad = t
-		ae = u
-		af = q
-		ag = 0
-		goto b
-	}
-	A = R
-	goto n
-x:
-	aA = m.G2
-	aB = m.G2
-	aC = *(*int32)(unsafe.Add(a, uint32(aB)))
-	*(*int32)(unsafe.Add(a, uint32(aA))) = aC - 12
-	aD = m.G2
-	w = *(*int32)(unsafe.Add(a, uint32(aD)))
-	aE = *(*int32)(unsafe.Add(a, uint32(w)))
-	aF = *(*int32)(unsafe.Add(a, uint32(w)+4))
-	aG = *(*int32)(unsafe.Add(a, uint32(w)+8))
-	h = aE
-	I = aF
-	J = aG
-	goto y
-G:
-	aV = m.G2
-	aW = *(*int32)(unsafe.Add(a, uint32(aV)))
-	*(*int32)(unsafe.Add(a, uint32(aW))) = 0
-	aX = m.G2
-	aY = m.G2
-	aZ = *(*int32)(unsafe.Add(a, uint32(aY)))
-	*(*int32)(unsafe.Add(a, uint32(aX))) = aZ + 4
-	a0 = m.G2
-	z = *(*int32)(unsafe.Add(a, uint32(a0)))
-	*(*int32)(unsafe.Add(a, uint32(z))) = h
-	*(*int32)(unsafe.Add(a, uint32(z)+4)) = j
-	*(*int32)(unsafe.Add(a, uint32(z)+8)) = k
-	a1 = m.G2
-	a2 = m.G2
-	a3 = *(*int32)(unsafe.Add(a, uint32(a2)))
-	*(*int32)(unsafe.Add(a, uint32(a1))) = a3 + 12
-	R = 0
-	goto c
-z:
-	aI = m.G2
-	aJ = m.G2
-	aK = *(*int32)(unsafe.Add(a, uint32(aJ)))
-	*(*int32)(unsafe.Add(a, uint32(aI))) = aK - 4
-	aL = m.G2
-	aM = *(*int32)(unsafe.Add(a, uint32(aL)))
-	aN = *(*int32)(unsafe.Add(a, uint32(aM)))
-	K = aN
-	goto A
-B:
-	L = h >> 31
-	aP = *(*int32)(unsafe.Add(a, _consts[8]))
-	j = aP
-	k = L ^ h - L
-	goto C
-D:
-	x = 1
-	m.StepsLeft = b - 1
-	aR = Fn4189(m, j, x, x)
-	a = m.M
-	b = m.StepsLeft
-	aS = m.G1
-	if aS == x {
-		goto G
-	}
-	c = aR
-	goto E
-F:
-	y = *(*int32)(unsafe.Add(a, uint32(c)))
-	if y&16384 != 0 {
-		goto H
-	}
-	aU = *(*int32)(unsafe.Add(a, uint32(c+16)))
-	*(*int32)(unsafe.Add(a, uint32(aU))) = k
-	P = y
-	Q = 1
-I:
-	*(*int32)(unsafe.Add(a, uint32(c+12))) = Q
-	if h < 0 {
-		goto J
-	}
-K:
-	R = c
-	goto c
-H:
-	O = y&-16744449 | 32768
-	*(*int32)(unsafe.Add(a, uint32(c))) = O
-	P = O
-	Q = k
-	goto I
-J:
-	*(*int32)(unsafe.Add(a, uint32(c))) = P & -8193
-	goto K
-o:
-	m.StepsLeft = b
-	return A
-q:
-	f = 2
-	B = base.B2i32(e == 0)
-	goto r
-s:
-	if B != 0 {
-		n = f
-		goto a
-	}
-	if e&2 != 0 {
-		n = f
-		goto a
-	}
-	a8 = *(*int32)(unsafe.Add(a, uint32(e)))
-	if a8&31 != 10 {
-		n = f
-		goto a
-	}
-	goto t
-u:
-	T = 0
-	ba = m.G1
-	if ba == 2 {
-		goto L
-	}
-	g = e
-M:
-	bh = m.G1
-	if bh == 2 {
-		goto N
-	}
-	U = T
-O:
-	bo = m.G1
-	bp = m.G1
-	if bp != 0 {
-		goto P
-	}
-	bq = int32(*(*uint8)(unsafe.Add(a, uint32(g)+1)))
-	V = bq & 32
-Q:
-	if V != 0 {
-		goto R
-	}
-	W = 1
-S:
-	if W != 0 {
-		goto T
-	}
-	Y = g
-U:
-	bw = m.G1
-	if bw == 0 {
-		goto V
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-d:
-	ab = 1
-	bH = m.G1
-	if bH == ab {
-		ad = e
-		ae = f
-		af = B
-		ag = ab
-		goto b
-	}
-	ac = aa
-	goto v
-L:
-	bb = m.G2
-	bc = m.G2
-	bd = *(*int32)(unsafe.Add(a, uint32(bc)))
-	*(*int32)(unsafe.Add(a, uint32(bb))) = bd - 4
-	be = m.G2
-	bf = *(*int32)(unsafe.Add(a, uint32(be)))
-	bg = *(*int32)(unsafe.Add(a, uint32(bf)))
-	g = bg
-	goto M
-W:
-	bx = m.G2
-	by = *(*int32)(unsafe.Add(a, uint32(bx)))
-	*(*int32)(unsafe.Add(a, uint32(by))) = 0
-	bz = m.G2
-	bA = m.G2
-	bB = *(*int32)(unsafe.Add(a, uint32(bA)))
-	Z = 4
-	*(*int32)(unsafe.Add(a, uint32(bz))) = bB + Z
-	bC = m.G2
-	bD = *(*int32)(unsafe.Add(a, uint32(bC)))
-	*(*int32)(unsafe.Add(a, uint32(bD))) = g
-	bE = m.G2
-	bF = m.G2
-	bG = *(*int32)(unsafe.Add(a, uint32(bF)))
-	*(*int32)(unsafe.Add(a, uint32(bE))) = bG + Z
-	aa = 0
-	goto d
-N:
-	bi = m.G2
-	bj = m.G2
-	bk = *(*int32)(unsafe.Add(a, uint32(bj)))
-	*(*int32)(unsafe.Add(a, uint32(bi))) = bk - 4
-	bl = m.G2
-	bm = *(*int32)(unsafe.Add(a, uint32(bl)))
-	bn = *(*int32)(unsafe.Add(a, uint32(bm)))
-	U = bn
-	goto O
-P:
-	V = T
-	goto Q
-R:
-	W = bo
-	goto S
-T:
-	br = m.G1
-	X = 0
-	if base.B2i32(br == X)|base.B2i32(U == X) != 0 {
-		goto X
-	}
-	l = g
-Y:
-	bu = m.G1
-	if bu == 0 {
-		goto Z
-	}
-aa:
-	Y = l
-	goto U
-X:
-	m.StepsLeft = b - 1
-	bs = Fn4205(m, g)
-	a = m.M
-	b = m.StepsLeft
-	bt = m.G1
-	if bt == 1 {
-		goto W
-	}
-	l = bs
-	goto Y
-Z:
-	bv = *(*int32)(unsafe.Add(a, uint32(l)))
-	*(*int32)(unsafe.Add(a, uint32(l))) = bv | 8192
-	goto aa
-V:
-	aa = Y
-	goto d
-w:
-	m.StepsLeft = b
-	return n
-}
-func Fn7493(m *base.Module, l0 int32, l1 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var H, aL, aM, aN, aO, aP, p, aQ, aR, aS, aT, d, q, r, ac, aU int32
-	var aV, aW, aX, aY, aZ, a0, h, a1, a2, ad, i, a3, ae, I, a4, a5 int32
-	var a6, a7, a8, J, a9, ba, bb, c, af, ag, bc, bd, be, bf, bg, bh int32
-	var bi, j, bj, bk, ah, K, k, bl, bm, ai, aj, ak, s, bn, al, bo int32
-	var bp, L, bq, g, am, br, an, bs, f, l, bt, bu, ao, bv, t, bw int32
-	var N, u, bx, by, bz, ap, O, aq, bA, P, ar, bB, bC, Q, bD, bE int32
-	var bF, v, w, x, bG, bH, bI, bJ, bK, bL, R, bM, bN, bO, as, bP int32
-	var e, bQ, bR, bS, bT, bU, bV, bW, bX, y, bY, bZ, b0, b1, b2, b3 int32
-	var b4, b5, at, au, b6, b7, av, b8, b9, ca, cb, cc, cd, aw, ce, cf int32
-	var cg, ch, ci, ax, ay, cj, z, ck, cl, cm, cn, co, cp, az, cq, cr int32
-	var S, T, cs, ct, cu, cv, cw, cx, cy, cz, aA, cA, cB, cC, cD, cE int32
-	var cF, cG, aB, cH, cI, cJ, cK, cL, cM, A, cN, U, n, cO, V, aC int32
-	var cP, cQ, W, aD, cR, cS, X, aE, cT, cU, aF, B, cV, Y, Z, aG int32
-	var o, C, cW, aH, aa, cX, aI, aJ, aK, ab, cY, cZ, c0, D, E, F int32
-	var c1, c2, c3, c4, c5, c6, G, c7, c8, c9 int32
-	H = 0
-	aL = m.G1
-	if aL == 2 {
-		goto k
-	}
-	d = l0
-	q = l1
-	r = H
-	ac = H
-l:
-	aU = m.G1
-	if aU == 2 {
-		goto m
-	}
-	h = H
-n:
-	a1 = m.G1
-	if a1 == 0 {
-		goto o
-	}
-	i = ac
-p:
-	a3 = m.G1
-	ae = 0
-	if base.B2i32(a3 == ae)|base.B2i32(h == ae) != 0 {
-		goto q
-	}
-	e = q
-r:
-	bQ = m.G1
-	if base.B2i32(bQ == 0)|base.B2i32(h == 1) != 0 {
-		goto s
-	}
-	z = r
-t:
-	ck = m.G1
-	if base.B2i32(ck == 0)|base.B2i32(h == 2) != 0 {
-		goto u
-	}
-v:
-	cL = m.G1
-	if cL == 0 {
-		goto w
-	}
-	aK = e
-	ab = z
-x:
-	cY = m.G1
-	if base.B2i32(cY == 0)|base.B2i32(h == 3) != 0 {
-		goto y
-	}
-z:
-	c0 = m.G1
-	if c0 == 0 {
-		goto A
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-k:
-	aM = m.G2
-	aN = m.G2
-	aO = *(*int32)(unsafe.Add(a, uint32(aN)))
-	*(*int32)(unsafe.Add(a, uint32(aM))) = aO - 16
-	aP = m.G2
-	p = *(*int32)(unsafe.Add(a, uint32(aP)))
-	aQ = *(*int32)(unsafe.Add(a, uint32(p)))
-	aR = *(*int32)(unsafe.Add(a, uint32(p)+8))
-	aS = *(*int32)(unsafe.Add(a, uint32(p)+12))
-	aT = *(*int32)(unsafe.Add(a, uint32(p)+4))
-	d = aQ
-	q = aT
-	r = aS
-	ac = aR
-	goto l
-a:
-	c1 = m.G2
-	c2 = *(*int32)(unsafe.Add(a, uint32(c1)))
-	*(*int32)(unsafe.Add(a, uint32(c2))) = F
-	c3 = m.G2
-	c4 = m.G2
-	c5 = *(*int32)(unsafe.Add(a, uint32(c4)))
-	*(*int32)(unsafe.Add(a, uint32(c3))) = c5 + 4
-	c6 = m.G2
-	G = *(*int32)(unsafe.Add(a, uint32(c6)))
-	*(*int32)(unsafe.Add(a, uint32(G))) = d
-	*(*int32)(unsafe.Add(a, uint32(G)+4)) = D
-	*(*int32)(unsafe.Add(a, uint32(G)+8)) = i
-	*(*int32)(unsafe.Add(a, uint32(G)+12)) = E
-	c7 = m.G2
-	c8 = m.G2
-	c9 = *(*int32)(unsafe.Add(a, uint32(c8)))
-	*(*int32)(unsafe.Add(a, uint32(c7))) = c9 + 16
-	m.StepsLeft = b
-	return 0
-m:
-	aV = m.G2
-	aW = m.G2
-	aX = *(*int32)(unsafe.Add(a, uint32(aW)))
-	*(*int32)(unsafe.Add(a, uint32(aV))) = aX - 4
-	aY = m.G2
-	aZ = *(*int32)(unsafe.Add(a, uint32(aY)))
-	a0 = *(*int32)(unsafe.Add(a, uint32(aZ)))
-	h = a0
-	goto n
-o:
-	a2 = m.G0
-	ad = a2 - 16
-	m.G0 = ad
-	i = ad
-	goto p
-q:
-	I = 0
-	a4 = m.G1
-	if a4 == 2 {
-		goto B
-	}
-	c = q
-	af = I
-	ag = I
-C:
-	bc = m.G1
-	if bc == 2 {
-		goto D
-	}
-	j = I
-E:
-	bj = m.G1
-	if bj == 0 {
-		goto F
-	}
-	K = af
-	k = ag
-G:
-	bl = m.G1
-	if bl|K == 0 {
-		goto H
-	}
-	s = K
-I:
-	bn = m.G1
-	al = 0
-	if base.B2i32(bn == al)|base.B2i32(j == al) != 0 {
-		goto J
-	}
-	L = c
-K:
-	bq = m.G1
-	if bq == 0 {
-		O = L
-		aq = s
-		goto L
-	}
-	g = L
-	am = s
-M:
-	br = m.G1
-	if br == 0 {
-		goto N
-	}
-	f = g
-	l = am
-d:
-	bt = m.G1
-	if base.B2i32(bt == 0)|base.B2i32(j == 1) != 0 {
-		goto O
-	}
-	t = l
-P:
-	bw = m.G1
-	if base.B2i32(bw == 0)&base.B2i32(t == 2) != 0 {
-		P = f
-		ar = t
-		goto Q
-	}
-	N = f
-	u = t
-R:
-	bx = m.G1
-	if base.B2i32(bx == 0)|base.B2i32(j == 2) != 0 {
-		goto S
-	}
-	ap = N
-T:
-	O = ap
-	aq = u
-L:
-	bA = m.G1
-	if bA == 0 {
-		goto U
-	}
-	P = O
-	ar = aq
-Q:
-	bB = m.G1
-	if bB == 0 {
-		goto V
-	}
-	Q = P
-W:
-	bD = m.G1
-	if base.B2i32(bD == 0)|base.B2i32(j == 3) != 0 {
-		goto X
-	}
-Y:
-	bF = m.G1
-	if bF == 0 {
-		goto Z
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-e:
-	bP = m.G1
-	if bP == 1 {
-		D = q
-		E = r
-		F = 0
-		goto a
-	}
-	e = as
-	goto r
-B:
-	a5 = m.G2
-	a6 = m.G2
-	a7 = *(*int32)(unsafe.Add(a, uint32(a6)))
-	*(*int32)(unsafe.Add(a, uint32(a5))) = a7 - 12
-	a8 = m.G2
-	J = *(*int32)(unsafe.Add(a, uint32(a8)))
-	a9 = *(*int32)(unsafe.Add(a, uint32(J)))
-	ba = *(*int32)(unsafe.Add(a, uint32(J)+8))
-	bb = *(*int32)(unsafe.Add(a, uint32(J)+4))
-	c = a9
-	af = bb
-	ag = ba
-	goto C
-b:
-	bG = m.G2
-	bH = *(*int32)(unsafe.Add(a, uint32(bG)))
-	*(*int32)(unsafe.Add(a, uint32(bH))) = x
-	bI = m.G2
-	bJ = m.G2
-	bK = *(*int32)(unsafe.Add(a, uint32(bJ)))
-	*(*int32)(unsafe.Add(a, uint32(bI))) = bK + 4
-	bL = m.G2
-	R = *(*int32)(unsafe.Add(a, uint32(bL)))
-	*(*int32)(unsafe.Add(a, uint32(R))) = v
-	*(*int32)(unsafe.Add(a, uint32(R)+4)) = w
-	*(*int32)(unsafe.Add(a, uint32(R)+8)) = k
-	bM = m.G2
-	bN = m.G2
-	bO = *(*int32)(unsafe.Add(a, uint32(bN)))
-	*(*int32)(unsafe.Add(a, uint32(bM))) = bO + 12
-	as = 0
-	goto e
-D:
-	bd = m.G2
-	be = m.G2
-	bf = *(*int32)(unsafe.Add(a, uint32(be)))
-	*(*int32)(unsafe.Add(a, uint32(bd))) = bf - 4
-	bg = m.G2
-	bh = *(*int32)(unsafe.Add(a, uint32(bg)))
-	bi = *(*int32)(unsafe.Add(a, uint32(bh)))
-	j = bi
-	goto E
-F:
-	bk = m.G0
-	ah = bk - 16
-	m.G0 = ah
-	K = base.B2i32(c&255 == 14)
-	k = ah
-	goto G
-H:
-	bm = base.B2i32(c == 0)
-	if c == 0 {
-		f = c
-		l = bm
-		goto d
-	}
-	ai = c & 3
-	if ai != 0 {
-		f = c
-		l = ai
-		goto d
-	}
-	aj = *(*int32)(unsafe.Add(a, uint32(c)))
-	ak = base.B2i32(aj&31 != 20)
-	if aj&31 != 20 {
-		g = c
-		am = ak
-		goto M
-	}
-	s = ak
-	goto I
-J:
-	m.StepsLeft = b - 1
-	bo = Fn9952(m, c)
-	a = m.M
-	b = m.StepsLeft
-	bp = m.G1
-	if bp == 1 {
-		v = c
-		w = s
-		x = 0
-		goto b
-	}
-	L = bo
-	goto K
-N:
-	an = *(*int32)(unsafe.Add(a, uint32(g)))
-	bs = base.B2i32(an&31 != 5)
-	if an&31 != 5 {
-		f = g
-		l = bs
-		goto d
-	}
-	N = g
-	u = g
-	goto R
-O:
-	m.StepsLeft = b - 1
-	bu = Fn7640(m, f, 5, 25250524, 3377)
-	a = m.M
-	b = m.StepsLeft
-	ao = 1
-	bv = m.G1
-	if bv == ao {
-		v = f
-		w = l
-		x = ao
-		goto b
-	}
-	t = bu
-	goto P
-S:
-	m.StepsLeft = b - 1
-	by = Fn9964(m, u)
-	a = m.M
-	b = m.StepsLeft
-	bz = m.G1
-	if bz == 1 {
-		v = N
-		w = u
-		x = 2
-		goto b
-	}
-	ap = by
-	goto T
-U:
-	m.G0 = k + 16
-	as = O
-	goto e
-V:
-	*(*int32)(unsafe.Add(a, uint32(k))) = P
-	bC = *(*int32)(unsafe.Add(a, _consts[49]))
-	Q = bC
-	goto W
-X:
-	m.StepsLeft = b - 1
-	Fn5051(m, Q, 25250467, k)
-	a = m.M
-	b = m.StepsLeft
-	bE = m.G1
-	if bE == 1 {
-		v = Q
-		w = ar
-		x = 3
-		goto b
-	}
-	goto Y
-Z:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-s:
-	bR = m.G1
-	if bR == 2 {
-		goto aa
-	}
-	y = d
-ab:
-	bY = m.G1
-	bZ = m.G1
-	if bZ == 2 {
-		goto ac
-	}
-	at = 0
-ad:
-	if base.B2i32(bY == 0)|base.B2i32(at == 0) != 0 {
-		goto ae
-	}
-	av = y
-af:
-	b8 = m.G1
-	if b8 == 0 {
-		goto ag
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-f:
-	ay = 1
-	cj = m.G1
-	if cj == ay {
-		D = e
-		E = r
-		F = ay
-		goto a
-	}
-	z = ax
-	goto t
-aa:
-	bS = m.G2
-	bT = m.G2
-	bU = *(*int32)(unsafe.Add(a, uint32(bT)))
-	*(*int32)(unsafe.Add(a, uint32(bS))) = bU - 4
-	bV = m.G2
-	bW = *(*int32)(unsafe.Add(a, uint32(bV)))
-	bX = *(*int32)(unsafe.Add(a, uint32(bW)))
-	y = bX
-	goto ab
-ah:
-	b9 = m.G2
-	ca = *(*int32)(unsafe.Add(a, uint32(b9)))
-	*(*int32)(unsafe.Add(a, uint32(ca))) = 0
-	cb = m.G2
-	cc = m.G2
-	cd = *(*int32)(unsafe.Add(a, uint32(cc)))
-	aw = 4
-	*(*int32)(unsafe.Add(a, uint32(cb))) = cd + aw
-	ce = m.G2
-	cf = *(*int32)(unsafe.Add(a, uint32(ce)))
-	*(*int32)(unsafe.Add(a, uint32(cf))) = y
-	cg = m.G2
-	ch = m.G2
-	ci = *(*int32)(unsafe.Add(a, uint32(ch)))
-	*(*int32)(unsafe.Add(a, uint32(cg))) = ci + aw
-	ax = 0
-	goto f
-ac:
-	b0 = m.G2
-	b1 = m.G2
-	b2 = *(*int32)(unsafe.Add(a, uint32(b1)))
-	*(*int32)(unsafe.Add(a, uint32(b0))) = b2 - 4
-	b3 = m.G2
-	b4 = *(*int32)(unsafe.Add(a, uint32(b3)))
-	b5 = *(*int32)(unsafe.Add(a, uint32(b4)))
-	at = b5
-	goto ad
-ae:
-	au = 1
-	m.StepsLeft = b - 1
-	b6 = Fn4417(m, y, au, 10)
-	a = m.M
-	b = m.StepsLeft
-	b7 = m.G1
-	if b7 == au {
-		goto ah
-	}
-	av = b6
-	goto af
-ag:
-	ax = av
-	goto f
-u:
-	cl = m.G1
-	if cl == 2 {
-		goto ai
-	}
-	S = z
-	T = e
-aj:
-	cs = m.G1
-	ct = m.G1
-	if ct == 2 {
-		goto ak
-	}
-	aA = 0
-al:
-	if base.B2i32(cs == 0)|base.B2i32(aA == 0) != 0 {
-		goto am
-	}
-g:
-	cK = m.G1
-	if cK == 1 {
-		D = e
-		E = z
-		F = 2
-		goto a
-	}
-	goto v
-ai:
-	cm = m.G2
-	cn = m.G2
-	co = *(*int32)(unsafe.Add(a, uint32(cn)))
-	*(*int32)(unsafe.Add(a, uint32(cm))) = co - 8
-	cp = m.G2
-	az = *(*int32)(unsafe.Add(a, uint32(cp)))
-	cq = *(*int32)(unsafe.Add(a, uint32(az)))
-	cr = *(*int32)(unsafe.Add(a, uint32(az)+4))
-	S = cq
-	T = cr
-	goto aj
-an:
-	cB = m.G2
-	cC = *(*int32)(unsafe.Add(a, uint32(cB)))
-	*(*int32)(unsafe.Add(a, uint32(cC))) = 0
-	cD = m.G2
-	cE = m.G2
-	cF = *(*int32)(unsafe.Add(a, uint32(cE)))
-	*(*int32)(unsafe.Add(a, uint32(cD))) = cF + 4
-	cG = m.G2
-	aB = *(*int32)(unsafe.Add(a, uint32(cG)))
-	*(*int32)(unsafe.Add(a, uint32(aB))) = S
-	*(*int32)(unsafe.Add(a, uint32(aB)+4)) = T
-	cH = m.G2
-	cI = m.G2
-	cJ = *(*int32)(unsafe.Add(a, uint32(cI)))
-	*(*int32)(unsafe.Add(a, uint32(cH))) = cJ + 8
-	goto g
-ak:
-	cu = m.G2
-	cv = m.G2
-	cw = *(*int32)(unsafe.Add(a, uint32(cv)))
-	*(*int32)(unsafe.Add(a, uint32(cu))) = cw - 4
-	cx = m.G2
-	cy = *(*int32)(unsafe.Add(a, uint32(cx)))
-	cz = *(*int32)(unsafe.Add(a, uint32(cy)))
-	aA = cz
-	goto al
-am:
-	m.StepsLeft = b - 1
-	Fn10980(m, S, T)
-	a = m.M
-	b = m.StepsLeft
-	cA = m.G1
-	if cA == 1 {
-		goto an
-	}
-	goto g
-w:
-	cM = *(*int32)(unsafe.Add(a, _consts[49]))
-	A = 0
-	cN = m.G0
-	U = cN - 16
-	if 174 < uint32(e) {
-		goto ao
-	}
-	n = e
-ap:
-	if n == 0 {
-		Y = A
-		goto h
-	}
-	cO = *(*int32)(unsafe.Add(a, _consts[50]))
-	if uint32(cO) <= uint32(n) {
-		Y = A
-		goto h
-	}
-	V = *(*int32)(unsafe.Add(a, _consts[51]))
-	*(*int32)(unsafe.Add(a, uint32(U)+12)) = V
-	aC = V + 20
-	cP = int32(*(*uint8)(unsafe.Add(a, uint32(V+16))))
-	if cP&1 == 0 {
-		goto aq
-	}
-	W = aC
-ar:
-	aD = int32(uint32(n) >> 9)
-	cR = *(*int32)(unsafe.Add(a, uint32(W)))
-	if uint32(cR) <= uint32(aD) {
-		B = A
-		goto i
-	}
-	cS = *(*int32)(unsafe.Add(a, uint32(W+4)))
-	X = *(*int32)(unsafe.Add(a, uint32(cS+aD<<2)))
-	if X == 0 {
-		B = A
-		goto i
-	}
-	aE = X + 20
-	cT = int32(*(*uint8)(unsafe.Add(a, uint32(X+16))))
-	if cT&1 == 0 {
-		goto as
-	}
-	aF = aE
-at:
-	B = aF + n&511<<3 + 8
-i:
-	*(*int32)(unsafe.Add(a, uint32(U)+8)) = U + 12
-	if B == 0 {
-		goto au
-	}
-	cV = *(*int32)(unsafe.Add(a, uint32(B+4)))
-	Y = cV
-h:
-	Z = Y
-av:
-	if d == 0 {
-		goto j
-	}
-	if d&3 != 0 {
-		goto j
-	}
-	o = d + 4
-c:
-	C = *(*int32)(unsafe.Add(a, uint32(o)))
-	if C == 0 {
-		goto aw
-	}
-	cW = int32(*(*uint16)(unsafe.Add(a, uint32(C))))
-	if cW&8220 != 0 {
-		goto ax
-	}
-	aI = C
-ay:
-	aJ = aI
-az:
-	*(*int32)(unsafe.Add(a, uint32(i)+4)) = aJ
-	*(*int32)(unsafe.Add(a, uint32(i))) = Z
-	aK = Z
-	ab = cM
-	goto x
-ao:
-	n = int32(uint32(e) >> 4)
-	goto ap
-aq:
-	cQ = *(*int32)(unsafe.Add(a, uint32(aC)))
-	W = cQ
-	goto ar
-as:
-	cU = *(*int32)(unsafe.Add(a, uint32(aE)))
-	aF = cU
-	goto at
-au:
-	Z = 0
-	goto av
-j:
-	switch d {
-	case 0:
-		o = 28506500
-		goto c
-	default:
-	case 2:
-		goto aA
-	case 6:
-		goto aB
-	}
-	if d&1 != 0 {
-		goto aC
-	}
-	aG = 28507996
-aD:
-	o = aG
-	goto c
-aB:
-	o = 28506496
-	goto c
-aA:
-	o = 28506492
-	goto c
-aC:
-	aG = 28506428
-	goto aD
-aw:
-	aJ = 0
-	goto az
-ax:
-	aH = C
-aE:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	aa = *(*int32)(unsafe.Add(a, uint32(aH+20)))
-	cX = int32(*(*uint16)(unsafe.Add(a, uint32(aa))))
-	if cX&8220 != 0 {
-		aH = aa
-		goto aE
-	}
-	aI = aa
-	goto ay
-y:
-	m.StepsLeft = b - 1
-	Fn5051(m, ab, 25385961, i)
-	a = m.M
-	b = m.StepsLeft
-	cZ = m.G1
-	if cZ == 1 {
-		D = aK
-		E = ab
-		F = 3
-		goto a
-	}
-	goto z
-A:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn7537(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7552(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -33552,7 +28437,7 @@ D:
 		goto P
 	}
 	m.StepsLeft = b - 1
-	bC = Fn12614(m, d, i+8)
+	bC = Fn12629(m, d, i+8)
 	a = m.M
 	b = m.StepsLeft
 	Q = 0
@@ -33602,7 +28487,7 @@ V:
 	goto W
 F:
 	m.StepsLeft = b - 1
-	a1 = Fn4247(m, G)
+	a1 = Fn4262(m, G)
 	a = m.M
 	b = m.StepsLeft
 	a2 = m.G1
@@ -33615,7 +28500,7 @@ F:
 	goto G
 H:
 	m.StepsLeft = b - 1
-	a4 = Fn4208(m, q)
+	a4 = Fn4223(m, q)
 	a = m.M
 	b = m.StepsLeft
 	W = 1
@@ -33629,7 +28514,7 @@ H:
 	goto I
 J:
 	m.StepsLeft = b - 1
-	a7 = Fn4251(m, h, r)
+	a7 = Fn4266(m, h, r)
 	a = m.M
 	b = m.StepsLeft
 	a8 = m.G1
@@ -33694,7 +28579,7 @@ ab:
 	goto ac
 s:
 	m.StepsLeft = b - 1
-	bo = Fn7404(m, f, l, 139)
+	bo = Fn7419(m, f, l, 139)
 	a = m.M
 	b = m.StepsLeft
 	ae = 1
@@ -33711,7 +28596,936 @@ v:
 	m.StepsLeft = b
 	return ag
 }
-func Fn7582(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn7553(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var G, ap, aq, ar, as, at, v, au, av, aw, f, c, H, ax, ay, az int32
+	var aA, aB, aC, aD, w, aE, x, aF, aG, I, J, aH, p, aI, K, L int32
+	var aJ, aK, aL, aM, aN, g, aO, aP, aQ, h, y, N, aR, aS, aT, aU int32
+	var aV, aW, aX, q, aY, aZ, O, z, i, a0, P, Q, R, S, T, U int32
+	var A, a1, V, a2, a3, r, a4, a5, W, a6, s, a7, a8, a9, j, ba int32
+	var X, Y, e, bb, B, C, bc, bd, be, bf, bg, bh, k, bi, bj, bk int32
+	var Z, bl, t, bm, aa, l, ab, bn, ac, bo, ad, ae, n, o, bp, bq int32
+	var af, br, ag, ah, bs, ai, aj, ak, bt, bu, bv, bw, bx, by, D, bz int32
+	var bA, bB int32
+	var al, bC, bD, am, an, E, d, bE, ao, bF, F, u, bG, bH float64
+	G = 0
+	ap = m.G1
+	if ap == 2 {
+		goto f
+	}
+	f = l0
+	c = l1
+	H = G
+g:
+	ax = m.G1
+	if ax == 2 {
+		goto h
+	}
+	w = G
+i:
+	aE = m.G1
+	if aE != 0 {
+		goto j
+	}
+	x = c & 1
+k:
+	aF = m.G1
+	if aF == 0 {
+		goto l
+	}
+	p = x
+m:
+	aI = m.G1
+	K = 0
+	if base.B2i32(aI == K)|base.B2i32(w == K) != 0 {
+		goto n
+	}
+	t = c
+o:
+	bm = m.G1
+	if bm == 0 {
+		goto p
+	}
+	l = t
+	ab = p
+q:
+	bn = m.G1
+	if bn == 0 {
+		goto r
+	}
+	n = l
+	o = ab
+b:
+	bp = m.G1
+	if base.B2i32(bp == 0)|base.B2i32(w == 1) != 0 {
+		goto s
+	}
+	ag = o
+t:
+	ah = ag
+u:
+	bs = m.G1
+	if bs == 0 {
+		goto v
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+f:
+	aq = m.G2
+	ar = m.G2
+	as = *(*int32)(unsafe.Add(a, uint32(ar)))
+	*(*int32)(unsafe.Add(a, uint32(aq))) = as - 12
+	at = m.G2
+	v = *(*int32)(unsafe.Add(a, uint32(at)))
+	au = *(*int32)(unsafe.Add(a, uint32(v)))
+	av = *(*int32)(unsafe.Add(a, uint32(v)+8))
+	aw = *(*int32)(unsafe.Add(a, uint32(v)+4))
+	f = au
+	c = aw
+	H = av
+	goto g
+d:
+	bt = m.G2
+	bu = *(*int32)(unsafe.Add(a, uint32(bt)))
+	*(*int32)(unsafe.Add(a, uint32(bu))) = ak
+	bv = m.G2
+	bw = m.G2
+	bx = *(*int32)(unsafe.Add(a, uint32(bw)))
+	*(*int32)(unsafe.Add(a, uint32(bv))) = bx + 4
+	by = m.G2
+	D = *(*int32)(unsafe.Add(a, uint32(by)))
+	*(*int32)(unsafe.Add(a, uint32(D))) = f
+	*(*int32)(unsafe.Add(a, uint32(D)+4)) = ai
+	*(*int32)(unsafe.Add(a, uint32(D)+8)) = aj
+	bz = m.G2
+	bA = m.G2
+	bB = *(*int32)(unsafe.Add(a, uint32(bA)))
+	*(*int32)(unsafe.Add(a, uint32(bz))) = bB + 12
+	m.StepsLeft = b
+	return 0
+h:
+	ay = m.G2
+	az = m.G2
+	aA = *(*int32)(unsafe.Add(a, uint32(az)))
+	*(*int32)(unsafe.Add(a, uint32(ay))) = aA - 4
+	aB = m.G2
+	aC = *(*int32)(unsafe.Add(a, uint32(aB)))
+	aD = *(*int32)(unsafe.Add(a, uint32(aC)))
+	w = aD
+	goto i
+j:
+	x = H
+	goto k
+l:
+	if x == 0 {
+		goto w
+	}
+x:
+	p = 0
+	goto m
+w:
+	aG = base.B2i32(c == 0)
+	if c == 0 {
+		n = c
+		o = aG
+		goto b
+	}
+	I = c & 2
+	if I != 0 {
+		n = c
+		o = I
+		goto b
+	}
+	J = *(*int32)(unsafe.Add(a, uint32(c)))
+	aH = base.B2i32(J&31 != 10)
+	if J&31 != 10 {
+		l = c
+		ab = aH
+		goto q
+	}
+	goto x
+n:
+	L = 0
+	al = float64(0)
+	aJ = m.G1
+	if aJ == 2 {
+		goto y
+	}
+	h = c
+	y = f
+	am = al
+	an = al
+	N = L
+z:
+	aR = m.G1
+	if aR == 2 {
+		goto A
+	}
+	q = L
+B:
+	aY = m.G1
+	if aY == 0 {
+		goto C
+	}
+	z = y
+	d = am
+	i = N
+D:
+	a0 = m.G1
+	if a0 == 0 {
+		goto E
+	}
+	A = z
+	F = d
+	u = an
+F:
+	a1 = m.G1
+	V = 0
+	if base.B2i32(a1 == V)|base.B2i32(q == V) != 0 {
+		goto G
+	}
+	r = A
+H:
+	a4 = m.G1
+	if base.B2i32(a4 == 0)|base.B2i32(q == 1) != 0 {
+		goto I
+	}
+	s = r
+J:
+	a7 = m.G1
+	if base.B2i32(a7 == 0)|base.B2i32(q == 2) != 0 {
+		goto K
+	}
+	j = s
+L:
+	ba = m.G1
+	if ba == 0 {
+		goto M
+	}
+	Y = j
+N:
+	e = Y
+a:
+	bb = m.G1
+	if bb == 0 {
+		goto O
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+e:
+	bl = m.G1
+	if bl == 1 {
+		ai = c
+		aj = p
+		ak = 0
+		goto d
+	}
+	t = Z
+	goto o
+y:
+	aK = m.G2
+	aL = m.G2
+	aM = *(*int32)(unsafe.Add(a, uint32(aL)))
+	*(*int32)(unsafe.Add(a, uint32(aK))) = aM - 28
+	aN = m.G2
+	g = *(*int32)(unsafe.Add(a, uint32(aN)))
+	aO = *(*int32)(unsafe.Add(a, uint32(g)))
+	bC = *(*float64)(unsafe.Add(a, uint32(g)+8))
+	bD = *(*float64)(unsafe.Add(a, uint32(g)+16))
+	aP = *(*int32)(unsafe.Add(a, uint32(g)+24))
+	aQ = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	h = aO
+	y = aQ
+	am = bC
+	an = bD
+	N = aP
+	goto z
+c:
+	bc = m.G2
+	bd = *(*int32)(unsafe.Add(a, uint32(bc)))
+	*(*int32)(unsafe.Add(a, uint32(bd))) = C
+	be = m.G2
+	bf = m.G2
+	bg = *(*int32)(unsafe.Add(a, uint32(bf)))
+	*(*int32)(unsafe.Add(a, uint32(be))) = bg + 4
+	bh = m.G2
+	k = *(*int32)(unsafe.Add(a, uint32(bh)))
+	*(*int32)(unsafe.Add(a, uint32(k))) = h
+	*(*int32)(unsafe.Add(a, uint32(k)+4)) = B
+	*(*float64)(unsafe.Add(a, uint32(k)+8)) = F
+	*(*float64)(unsafe.Add(a, uint32(k)+16)) = u
+	*(*int32)(unsafe.Add(a, uint32(k)+24)) = i
+	bi = m.G2
+	bj = m.G2
+	bk = *(*int32)(unsafe.Add(a, uint32(bj)))
+	*(*int32)(unsafe.Add(a, uint32(bi))) = bk + 28
+	Z = 0
+	goto e
+A:
+	aS = m.G2
+	aT = m.G2
+	aU = *(*int32)(unsafe.Add(a, uint32(aT)))
+	*(*int32)(unsafe.Add(a, uint32(aS))) = aU - 4
+	aV = m.G2
+	aW = *(*int32)(unsafe.Add(a, uint32(aV)))
+	aX = *(*int32)(unsafe.Add(a, uint32(aW)))
+	q = aX
+	goto B
+C:
+	aZ = m.G0
+	O = aZ - 16
+	m.G0 = O
+	E = *(*float64)(unsafe.Add(a, uint32(y+12)))
+	z = base.F64_eq(E, E)
+	d = E
+	i = O
+	goto D
+E:
+	if z == 0 {
+		goto P
+	}
+	if base.F64_eq(base.F64_abs(d), math.Float64frombits(uint64(0x7ff0000000000000))) != 0 {
+		goto Q
+	}
+	m.StepsLeft = b - 1
+	bE = Fn12629(m, d, i+8)
+	a = m.M
+	b = m.StepsLeft
+	Q = 0
+	R = base.B2i32(h&1 == Q)
+	if R == Q {
+		goto R
+	}
+	bF = *(*float64)(unsafe.Add(a, uint32(i)+8))
+	A = R
+	F = bF
+	u = bE
+	goto F
+P:
+	e = 2
+	goto a
+Q:
+	if base.F64_gt(d, float64(0)) != 0 {
+		goto S
+	}
+	P = 3
+T:
+	e = P
+	goto a
+S:
+	P = -1
+	goto T
+R:
+	S = 1
+	ao = base.F64_convert_i32_s(h >> (uint(S) % 32))
+	if base.F64_gt(ao, d) != 0 {
+		goto U
+	}
+	T = S
+V:
+	if base.F64_gt(d, ao) != 0 {
+		goto W
+	}
+	U = T
+X:
+	e = U
+	goto a
+U:
+	T = 3
+	goto V
+W:
+	U = -1
+	goto X
+G:
+	m.StepsLeft = b - 1
+	a2 = Fn4262(m, F)
+	a = m.M
+	b = m.StepsLeft
+	a3 = m.G1
+	if a3 == 1 {
+		B = A
+		C = 0
+		goto c
+	}
+	r = a2
+	goto H
+I:
+	m.StepsLeft = b - 1
+	a5 = Fn4223(m, r)
+	a = m.M
+	b = m.StepsLeft
+	W = 1
+	a6 = m.G1
+	if a6 == W {
+		B = r
+		C = W
+		goto c
+	}
+	s = a5
+	goto J
+K:
+	m.StepsLeft = b - 1
+	a8 = Fn4266(m, h, s)
+	a = m.M
+	b = m.StepsLeft
+	a9 = m.G1
+	if a9 == 1 {
+		B = s
+		C = 2
+		goto c
+	}
+	j = a8
+	goto L
+M:
+	if base.F64_eq(u, float64(0)) != 0 {
+		e = j
+		goto a
+	}
+	if j != 1 {
+		e = j
+		goto a
+	}
+	if base.F64_lt(u, float64(0)) != 0 {
+		goto Y
+	}
+	X = -1
+Z:
+	Y = X
+	goto N
+Y:
+	X = 3
+	goto Z
+O:
+	m.G0 = i + 16
+	Z = e
+	goto e
+p:
+	if t&1 == 0 {
+		ah = p
+		goto u
+	}
+	if 1 < t {
+		goto aa
+	}
+	aa = 0
+ab:
+	m.StepsLeft = b
+	return aa
+aa:
+	aa = 6
+	goto ab
+r:
+	ac = *(*int32)(unsafe.Add(a, uint32(l)))
+	bo = base.B2i32(ac&31 != 4)
+	if ac&31 != 4 {
+		n = l
+		o = bo
+		goto b
+	}
+	ad = 12
+	bG = *(*float64)(unsafe.Add(a, uint32(f+ad)))
+	bH = *(*float64)(unsafe.Add(a, uint32(l+ad)))
+	if base.F64_lt(bG, bH) != 0 {
+		goto ac
+	}
+	ae = 0
+ad:
+	m.StepsLeft = b
+	return ae
+ac:
+	ae = 6
+	goto ad
+s:
+	m.StepsLeft = b - 1
+	bq = Fn7419(m, f, n, 60)
+	a = m.M
+	b = m.StepsLeft
+	af = 1
+	br = m.G1
+	if br == af {
+		ai = n
+		aj = o
+		ak = af
+		goto d
+	}
+	ag = bq
+	goto t
+v:
+	m.StepsLeft = b
+	return ah
+}
+func Fn7554(m *base.Module, l0 int32, l1 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var G, aq, ar, as, at, au, v, av, aw, ax, f, c, H, ay, az, aA int32
+	var aB, aC, aD, aE, w, aF, x, aG, aH, I, J, aI, p, aJ, K, L int32
+	var aK, aL, aM, aN, aO, g, aP, aQ, aR, h, y, N, aS, aT, aU, aV int32
+	var aW, aX, aY, q, aZ, a0, O, z, i, a1, P, Q, R, S, T, U int32
+	var A, a2, V, a3, a4, r, a5, a6, W, a7, s, a8, a9, ba, j, bb int32
+	var X, Y, e, bc, B, C, bd, be, bf, bg, bh, bi, k, bj, bk, bl int32
+	var Z, bm, t, bn, aa, ab, l, ac, bo, ad, bp, ae, af, n, o, bq int32
+	var br, ag, bs, ah, ai, bt, aj, ak, al, bu, bv, bw, bx, by, bz, D int32
+	var bA, bB, bC int32
+	var am, bD, bE, an, ao, E, d, bF, ap, bG, F, u, bH, bI float64
+	G = 0
+	aq = m.G1
+	if aq == 2 {
+		goto f
+	}
+	f = l0
+	c = l1
+	H = G
+g:
+	ay = m.G1
+	if ay == 2 {
+		goto h
+	}
+	w = G
+i:
+	aF = m.G1
+	if aF != 0 {
+		goto j
+	}
+	x = c & 1
+k:
+	aG = m.G1
+	if aG == 0 {
+		goto l
+	}
+	p = x
+m:
+	aJ = m.G1
+	K = 0
+	if base.B2i32(aJ == K)|base.B2i32(w == K) != 0 {
+		goto n
+	}
+	t = c
+o:
+	bn = m.G1
+	if bn == 0 {
+		goto p
+	}
+	l = t
+	ac = p
+q:
+	bo = m.G1
+	if bo == 0 {
+		goto r
+	}
+	n = l
+	o = ac
+b:
+	bq = m.G1
+	if base.B2i32(bq == 0)|base.B2i32(w == 1) != 0 {
+		goto s
+	}
+	ah = o
+t:
+	ai = ah
+u:
+	bt = m.G1
+	if bt == 0 {
+		goto v
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+f:
+	ar = m.G2
+	as = m.G2
+	at = *(*int32)(unsafe.Add(a, uint32(as)))
+	*(*int32)(unsafe.Add(a, uint32(ar))) = at - 12
+	au = m.G2
+	v = *(*int32)(unsafe.Add(a, uint32(au)))
+	av = *(*int32)(unsafe.Add(a, uint32(v)))
+	aw = *(*int32)(unsafe.Add(a, uint32(v)+8))
+	ax = *(*int32)(unsafe.Add(a, uint32(v)+4))
+	f = av
+	c = ax
+	H = aw
+	goto g
+d:
+	bu = m.G2
+	bv = *(*int32)(unsafe.Add(a, uint32(bu)))
+	*(*int32)(unsafe.Add(a, uint32(bv))) = al
+	bw = m.G2
+	bx = m.G2
+	by = *(*int32)(unsafe.Add(a, uint32(bx)))
+	*(*int32)(unsafe.Add(a, uint32(bw))) = by + 4
+	bz = m.G2
+	D = *(*int32)(unsafe.Add(a, uint32(bz)))
+	*(*int32)(unsafe.Add(a, uint32(D))) = f
+	*(*int32)(unsafe.Add(a, uint32(D)+4)) = aj
+	*(*int32)(unsafe.Add(a, uint32(D)+8)) = ak
+	bA = m.G2
+	bB = m.G2
+	bC = *(*int32)(unsafe.Add(a, uint32(bB)))
+	*(*int32)(unsafe.Add(a, uint32(bA))) = bC + 12
+	m.StepsLeft = b
+	return 0
+h:
+	az = m.G2
+	aA = m.G2
+	aB = *(*int32)(unsafe.Add(a, uint32(aA)))
+	*(*int32)(unsafe.Add(a, uint32(az))) = aB - 4
+	aC = m.G2
+	aD = *(*int32)(unsafe.Add(a, uint32(aC)))
+	aE = *(*int32)(unsafe.Add(a, uint32(aD)))
+	w = aE
+	goto i
+j:
+	x = H
+	goto k
+l:
+	if x == 0 {
+		goto w
+	}
+x:
+	p = 0
+	goto m
+w:
+	aH = base.B2i32(c == 0)
+	if c == 0 {
+		n = c
+		o = aH
+		goto b
+	}
+	I = c & 2
+	if I != 0 {
+		n = c
+		o = I
+		goto b
+	}
+	J = *(*int32)(unsafe.Add(a, uint32(c)))
+	aI = base.B2i32(J&31 != 10)
+	if J&31 != 10 {
+		l = c
+		ac = aI
+		goto q
+	}
+	goto x
+n:
+	L = 0
+	am = float64(0)
+	aK = m.G1
+	if aK == 2 {
+		goto y
+	}
+	h = c
+	y = f
+	an = am
+	ao = am
+	N = L
+z:
+	aS = m.G1
+	if aS == 2 {
+		goto A
+	}
+	q = L
+B:
+	aZ = m.G1
+	if aZ == 0 {
+		goto C
+	}
+	z = y
+	d = an
+	i = N
+D:
+	a1 = m.G1
+	if a1 == 0 {
+		goto E
+	}
+	A = z
+	F = d
+	u = ao
+F:
+	a2 = m.G1
+	V = 0
+	if base.B2i32(a2 == V)|base.B2i32(q == V) != 0 {
+		goto G
+	}
+	r = A
+H:
+	a5 = m.G1
+	if base.B2i32(a5 == 0)|base.B2i32(q == 1) != 0 {
+		goto I
+	}
+	s = r
+J:
+	a8 = m.G1
+	if base.B2i32(a8 == 0)|base.B2i32(q == 2) != 0 {
+		goto K
+	}
+	j = s
+L:
+	bb = m.G1
+	if bb == 0 {
+		goto M
+	}
+	Y = j
+N:
+	e = Y
+a:
+	bc = m.G1
+	if bc == 0 {
+		goto O
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+e:
+	bm = m.G1
+	if bm == 1 {
+		aj = c
+		ak = p
+		al = 0
+		goto d
+	}
+	t = Z
+	goto o
+y:
+	aL = m.G2
+	aM = m.G2
+	aN = *(*int32)(unsafe.Add(a, uint32(aM)))
+	*(*int32)(unsafe.Add(a, uint32(aL))) = aN - 28
+	aO = m.G2
+	g = *(*int32)(unsafe.Add(a, uint32(aO)))
+	aP = *(*int32)(unsafe.Add(a, uint32(g)))
+	bD = *(*float64)(unsafe.Add(a, uint32(g)+8))
+	bE = *(*float64)(unsafe.Add(a, uint32(g)+16))
+	aQ = *(*int32)(unsafe.Add(a, uint32(g)+24))
+	aR = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	h = aP
+	y = aR
+	an = bD
+	ao = bE
+	N = aQ
+	goto z
+c:
+	bd = m.G2
+	be = *(*int32)(unsafe.Add(a, uint32(bd)))
+	*(*int32)(unsafe.Add(a, uint32(be))) = C
+	bf = m.G2
+	bg = m.G2
+	bh = *(*int32)(unsafe.Add(a, uint32(bg)))
+	*(*int32)(unsafe.Add(a, uint32(bf))) = bh + 4
+	bi = m.G2
+	k = *(*int32)(unsafe.Add(a, uint32(bi)))
+	*(*int32)(unsafe.Add(a, uint32(k))) = h
+	*(*int32)(unsafe.Add(a, uint32(k)+4)) = B
+	*(*float64)(unsafe.Add(a, uint32(k)+8)) = F
+	*(*float64)(unsafe.Add(a, uint32(k)+16)) = u
+	*(*int32)(unsafe.Add(a, uint32(k)+24)) = i
+	bj = m.G2
+	bk = m.G2
+	bl = *(*int32)(unsafe.Add(a, uint32(bk)))
+	*(*int32)(unsafe.Add(a, uint32(bj))) = bl + 28
+	Z = 0
+	goto e
+A:
+	aT = m.G2
+	aU = m.G2
+	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
+	*(*int32)(unsafe.Add(a, uint32(aT))) = aV - 4
+	aW = m.G2
+	aX = *(*int32)(unsafe.Add(a, uint32(aW)))
+	aY = *(*int32)(unsafe.Add(a, uint32(aX)))
+	q = aY
+	goto B
+C:
+	a0 = m.G0
+	O = a0 - 16
+	m.G0 = O
+	E = *(*float64)(unsafe.Add(a, uint32(y+12)))
+	z = base.F64_eq(E, E)
+	d = E
+	i = O
+	goto D
+E:
+	if z == 0 {
+		goto P
+	}
+	if base.F64_eq(base.F64_abs(d), math.Float64frombits(uint64(0x7ff0000000000000))) != 0 {
+		goto Q
+	}
+	m.StepsLeft = b - 1
+	bF = Fn12629(m, d, i+8)
+	a = m.M
+	b = m.StepsLeft
+	Q = 0
+	R = base.B2i32(h&1 == Q)
+	if R == Q {
+		goto R
+	}
+	bG = *(*float64)(unsafe.Add(a, uint32(i)+8))
+	A = R
+	F = bG
+	u = bF
+	goto F
+P:
+	e = 2
+	goto a
+Q:
+	if base.F64_gt(d, float64(0)) != 0 {
+		goto S
+	}
+	P = 3
+T:
+	e = P
+	goto a
+S:
+	P = -1
+	goto T
+R:
+	S = 1
+	ap = base.F64_convert_i32_s(h >> (uint(S) % 32))
+	if base.F64_gt(ap, d) != 0 {
+		goto U
+	}
+	T = S
+V:
+	if base.F64_gt(d, ap) != 0 {
+		goto W
+	}
+	U = T
+X:
+	e = U
+	goto a
+U:
+	T = 3
+	goto V
+W:
+	U = -1
+	goto X
+G:
+	m.StepsLeft = b - 1
+	a3 = Fn4262(m, F)
+	a = m.M
+	b = m.StepsLeft
+	a4 = m.G1
+	if a4 == 1 {
+		B = A
+		C = 0
+		goto c
+	}
+	r = a3
+	goto H
+I:
+	m.StepsLeft = b - 1
+	a6 = Fn4223(m, r)
+	a = m.M
+	b = m.StepsLeft
+	W = 1
+	a7 = m.G1
+	if a7 == W {
+		B = r
+		C = W
+		goto c
+	}
+	s = a6
+	goto J
+K:
+	m.StepsLeft = b - 1
+	a9 = Fn4266(m, h, s)
+	a = m.M
+	b = m.StepsLeft
+	ba = m.G1
+	if ba == 1 {
+		B = s
+		C = 2
+		goto c
+	}
+	j = a9
+	goto L
+M:
+	if base.F64_eq(u, float64(0)) != 0 {
+		e = j
+		goto a
+	}
+	if j != 1 {
+		e = j
+		goto a
+	}
+	if base.F64_lt(u, float64(0)) != 0 {
+		goto Y
+	}
+	X = -1
+Z:
+	Y = X
+	goto N
+Y:
+	X = 3
+	goto Z
+O:
+	m.G0 = i + 16
+	Z = e
+	goto e
+p:
+	if t&1 == 0 {
+		ai = p
+		goto u
+	}
+	aa = 0
+	if aa <= t {
+		goto aa
+	}
+	ab = aa
+ab:
+	m.StepsLeft = b
+	return ab
+aa:
+	ab = 6
+	goto ab
+r:
+	ad = *(*int32)(unsafe.Add(a, uint32(l)))
+	bp = base.B2i32(ad&31 != 4)
+	if ad&31 != 4 {
+		n = l
+		o = bp
+		goto b
+	}
+	ae = 12
+	bH = *(*float64)(unsafe.Add(a, uint32(f+ae)))
+	bI = *(*float64)(unsafe.Add(a, uint32(l+ae)))
+	if base.F64_le(bH, bI) != 0 {
+		goto ac
+	}
+	af = 0
+ad:
+	m.StepsLeft = b
+	return af
+ac:
+	af = 6
+	goto ad
+s:
+	m.StepsLeft = b - 1
+	br = Fn7419(m, f, n, 138)
+	a = m.M
+	b = m.StepsLeft
+	ag = 1
+	bs = m.G1
+	if bs == ag {
+		aj = n
+		ak = o
+		al = ag
+		goto d
+	}
+	ah = br
+	goto t
+v:
+	m.StepsLeft = b
+	return ai
+}
+func Fn7597(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -33862,7 +29676,7 @@ z:
 	goto o
 y:
 	m.StepsLeft = b - 1
-	ad = Fn7433(m, e, g, 3697)
+	ad = Fn7448(m, e, g, 3697)
 	a = m.M
 	b = m.StepsLeft
 	ae = m.G1
@@ -33972,7 +29786,7 @@ C:
 	goto D
 E:
 	m.StepsLeft = b - 1
-	az = Fn4273(m, k, o, 3697)
+	az = Fn4288(m, k, o, 3697)
 	a = m.M
 	b = m.StepsLeft
 	aA = m.G1
@@ -33986,7 +29800,7 @@ G:
 	goto d
 v:
 	m.StepsLeft = b - 1
-	aO = Fn7466(m, f, g)
+	aO = Fn7481(m, f, g)
 	a = m.M
 	b = m.StepsLeft
 	aP = m.G1
@@ -34035,7 +29849,7 @@ K:
 	q = 0
 	goto e
 }
-func Fn7636(m *base.Module, l0 int32) int32 {
+func Fn7651(m *base.Module, l0 int32) int32 {
 	a := m.StepsLeft
 	b := m.M
 	var e, a1, a2, bf, ae, c, f, af, g, ag, ah, ai, h, a3, i, j int32
@@ -34105,7 +29919,7 @@ q:
 		ad = aa
 		goto b
 	}
-	aY = 27759161
+	aY = 27762873
 	aZ = l0 + 4
 y:
 	a--
@@ -34147,7 +29961,7 @@ p:
 		Z = W
 		goto c
 	}
-	aU = 27759153
+	aU = 27762865
 	aV = l0 + 4
 z:
 	a--
@@ -34202,7 +30016,7 @@ B:
 		R = O
 		goto e
 	}
-	aM = 27759137
+	aM = 27762849
 	aN = l0 + 4
 C:
 	a--
@@ -34243,7 +30057,7 @@ D:
 		N = J
 		goto f
 	}
-	aI = 27759129
+	aI = 27762841
 	aJ = l0 + 4
 E:
 	a--
@@ -34284,7 +30098,7 @@ F:
 		I = F
 		goto g
 	}
-	aE = 27759121
+	aE = 27762833
 	aF = l0 + 4
 G:
 	a--
@@ -34325,7 +30139,7 @@ t:
 		j = g
 		goto h
 	}
-	ag = 27759073
+	ag = 27762785
 	ah = l0 + 4
 H:
 	a--
@@ -34366,7 +30180,7 @@ w:
 		E = B
 		goto i
 	}
-	aA = 27759113
+	aA = 27762825
 	aB = l0 + 4
 I:
 	a--
@@ -34408,7 +30222,7 @@ v:
 		A = x
 		goto j
 	}
-	aw = 27759105
+	aw = 27762817
 	ax = l0 + 4
 J:
 	a--
@@ -34450,7 +30264,7 @@ x:
 		s = p
 		goto k
 	}
-	ao = 27759089
+	ao = 27762801
 	ap = l0 + 4
 K:
 	a--
@@ -34488,7 +30302,7 @@ k:
 		w = t
 		goto l
 	}
-	as = 27759097
+	as = 27762809
 	at = l0 + 4
 M:
 	a--
@@ -34529,7 +30343,7 @@ u:
 		o = k
 		goto m
 	}
-	ak = 27759081
+	ak = 27762793
 	al = l0 + 4
 N:
 	a--
@@ -34573,7 +30387,7 @@ A:
 		V = S
 		goto n
 	}
-	aQ = 27759145
+	aQ = 27762857
 	aR = l0 + 4
 O:
 	a--
@@ -34603,7 +30417,7 @@ n:
 	m.StepsLeft = a
 	return 9
 }
-func Fn7771(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn7786(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -34729,7 +30543,7 @@ f:
 h:
 	t = 0
 	m.StepsLeft = b - 1
-	Fn7770(m, e, 25171932, t)
+	Fn7785(m, e, 25171932, t)
 	a = m.M
 	b = m.StepsLeft
 	U = m.G1
@@ -34776,7 +30590,7 @@ u:
 	goto v
 w:
 	m.StepsLeft = b - 1
-	Fn7770(m, e, 25297250, f)
+	Fn7785(m, e, 25297367, f)
 	a = m.M
 	b = m.StepsLeft
 	w = 1
@@ -34797,7 +30611,7 @@ y:
 	goto z
 p:
 	m.StepsLeft = b - 1
-	Fn7770(m, e, 25404256, 0)
+	Fn7785(m, e, 25404390, 0)
 	a = m.M
 	b = m.StepsLeft
 	ad = m.G1
@@ -34811,7 +30625,7 @@ r:
 	m.G0 = f + 16
 	goto s
 }
-func Fn7825(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn7840(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -34913,7 +30727,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	N = Fn7381(m, h, 81, 36, 4)
+	N = Fn7396(m, h, 81, 36, 4)
 	a = m.M
 	c = m.StepsLeft
 	O = m.G1
@@ -34945,7 +30759,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn7833(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn7848(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -35047,7 +30861,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	N = Fn7381(m, i, 46, 44, 4)
+	N = Fn7396(m, i, 46, 44, 4)
 	a = m.M
 	c = m.StepsLeft
 	O = m.G1
@@ -35081,7 +30895,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn7837(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn7852(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -35184,7 +30998,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	O = Fn7381(m, k, 43, 36, 4)
+	O = Fn7396(m, k, 43, 36, 4)
 	a = m.M
 	c = m.StepsLeft
 	P = m.G1
@@ -35217,7 +31031,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn7838(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn7853(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -35319,7 +31133,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	N = Fn7381(m, h, 24, 36, 4)
+	N = Fn7396(m, h, 24, 36, 4)
 	a = m.M
 	c = m.StepsLeft
 	O = m.G1
@@ -35351,7 +31165,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn7864(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn7879(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -35453,7 +31267,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	N = Fn7381(m, i, 78, 44, 4)
+	N = Fn7396(m, i, 78, 44, 4)
 	a = m.M
 	c = m.StepsLeft
 	O = m.G1
@@ -35487,7 +31301,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn7931(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn7946(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -35590,7 +31404,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	O = Fn7381(m, k, 64, 36, 4)
+	O = Fn7396(m, k, 64, 36, 4)
 	a = m.M
 	c = m.StepsLeft
 	P = m.G1
@@ -35623,7 +31437,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn8041(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn8056(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -35725,7 +31539,7 @@ e:
 	goto f
 g:
 	m.StepsLeft = c - 1
-	N = Fn7381(m, h, 57, 36, 4)
+	N = Fn7396(m, h, 57, 36, 4)
 	a = m.M
 	c = m.StepsLeft
 	O = m.G1
@@ -35757,216 +31571,7 @@ i:
 	m.StepsLeft = c
 	return b
 }
-func Fn8110(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
-	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
-	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
-	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
-	f = 0
-	B = m.G1
-	if B == 2 {
-		goto c
-	}
-	c = l0
-	e = f
-	p = f
-d:
-	J = m.G1
-	if J == 2 {
-		goto e
-	}
-	l = f
-f:
-	R = m.G1
-	if R != 0 {
-		goto g
-	}
-	d = base.B2i32(c == 0)
-h:
-	S = m.G1
-	if S == 0 {
-		goto i
-	}
-	s = f
-	g = e
-	h = d
-j:
-	U = m.G1
-	if U == 0 {
-		goto k
-	}
-l:
-	V = m.G1
-	u = 0
-	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
-		goto m
-	}
-n:
-	X = m.G1
-	if X == 0 {
-		goto o
-	}
-p:
-	Y = m.G1
-	if Y == 0 {
-		goto q
-	}
-	i = g
-	j = h
-a:
-	ab = m.G1
-	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
-		goto r
-	}
-s:
-	ad = m.G1
-	if ad == 0 {
-		goto t
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
-	F = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(k)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	c = G
-	e = I
-	p = H
-	goto d
-b:
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(af))) = A
-	ag = m.G2
-	ah = m.G2
-	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
-	aj = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = c
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
-	m.StepsLeft = b
-	return 0
-e:
-	K = m.G2
-	L = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(L)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	l = Q
-	goto f
-g:
-	d = p
-	goto h
-i:
-	if d != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	if c&3 != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	T = *(*int32)(unsafe.Add(a, uint32(c)))
-	if T&31 != 12 {
-		i = e
-		j = d
-		goto a
-	}
-	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
-	r = q & -2
-	s = r
-	g = q
-	h = r
-	goto j
-k:
-	n = s
-u:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if n == 27855952 {
-		goto p
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
-	if t != 0 {
-		n = t
-		goto u
-	}
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Fn5091(m, h, 27855952)
-	a = m.M
-	b = m.StepsLeft
-	W = m.G1
-	if W == 1 {
-		y = g
-		z = h
-		A = 0
-		goto b
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	v = c + 20
-	if g&1 != 0 {
-		goto v
-	}
-	Z = *(*int32)(unsafe.Add(a, uint32(v)))
-	w = Z
-w:
-	aa = *(*int32)(unsafe.Add(a, uint32(w)))
-	m.StepsLeft = b
-	return aa
-v:
-	w = v
-	goto w
-r:
-	m.StepsLeft = b - 1
-	Fn5092(m, c, 25282180)
-	a = m.M
-	b = m.StepsLeft
-	x = 1
-	ac = m.G1
-	if ac == x {
-		y = i
-		z = j
-		A = x
-		goto b
-	}
-	goto s
-t:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn8111(m *base.Module, l0 int32) int32 {
+func Fn8126(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -36116,7 +31721,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27855952 {
+	if n == 27859664 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -36127,7 +31732,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27855952)
+	Fn5106(m, h, 27859664)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -36159,7 +31764,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25282180)
+	Fn5107(m, c, 25282297)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -36176,7 +31781,7 @@ t:
 	for {
 	}
 }
-func Fn8117(m *base.Module, l0 int32) int32 {
+func Fn8136(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -36326,7 +31931,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27855952 {
+	if n == 27859472 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -36337,425 +31942,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27855952)
-	a = m.M
-	b = m.StepsLeft
-	W = m.G1
-	if W == 1 {
-		y = g
-		z = h
-		A = 0
-		goto b
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	v = c + 20
-	if g&1 != 0 {
-		goto v
-	}
-	Z = *(*int32)(unsafe.Add(a, uint32(v)))
-	w = Z
-w:
-	aa = *(*int32)(unsafe.Add(a, uint32(w)))
-	m.StepsLeft = b
-	return aa
-v:
-	w = v
-	goto w
-r:
-	m.StepsLeft = b - 1
-	Fn5092(m, c, 25282180)
-	a = m.M
-	b = m.StepsLeft
-	x = 1
-	ac = m.G1
-	if ac == x {
-		y = i
-		z = j
-		A = x
-		goto b
-	}
-	goto s
-t:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn8120(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
-	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
-	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
-	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
-	f = 0
-	B = m.G1
-	if B == 2 {
-		goto c
-	}
-	c = l0
-	e = f
-	p = f
-d:
-	J = m.G1
-	if J == 2 {
-		goto e
-	}
-	l = f
-f:
-	R = m.G1
-	if R != 0 {
-		goto g
-	}
-	d = base.B2i32(c == 0)
-h:
-	S = m.G1
-	if S == 0 {
-		goto i
-	}
-	s = f
-	g = e
-	h = d
-j:
-	U = m.G1
-	if U == 0 {
-		goto k
-	}
-l:
-	V = m.G1
-	u = 0
-	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
-		goto m
-	}
-n:
-	X = m.G1
-	if X == 0 {
-		goto o
-	}
-p:
-	Y = m.G1
-	if Y == 0 {
-		goto q
-	}
-	i = g
-	j = h
-a:
-	ab = m.G1
-	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
-		goto r
-	}
-s:
-	ad = m.G1
-	if ad == 0 {
-		goto t
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
-	F = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(k)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	c = G
-	e = I
-	p = H
-	goto d
-b:
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(af))) = A
-	ag = m.G2
-	ah = m.G2
-	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
-	aj = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = c
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
-	m.StepsLeft = b
-	return 0
-e:
-	K = m.G2
-	L = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(L)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	l = Q
-	goto f
-g:
-	d = p
-	goto h
-i:
-	if d != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	if c&3 != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	T = *(*int32)(unsafe.Add(a, uint32(c)))
-	if T&31 != 12 {
-		i = e
-		j = d
-		goto a
-	}
-	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
-	r = q & -2
-	s = r
-	g = q
-	h = r
-	goto j
-k:
-	n = s
-u:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if n == 27855760 {
-		goto p
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
-	if t != 0 {
-		n = t
-		goto u
-	}
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Fn5091(m, h, 27855760)
-	a = m.M
-	b = m.StepsLeft
-	W = m.G1
-	if W == 1 {
-		y = g
-		z = h
-		A = 0
-		goto b
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	v = c + 20
-	if g&1 != 0 {
-		goto v
-	}
-	Z = *(*int32)(unsafe.Add(a, uint32(v)))
-	w = Z
-w:
-	aa = *(*int32)(unsafe.Add(a, uint32(w)))
-	m.StepsLeft = b
-	return aa
-v:
-	w = v
-	goto w
-r:
-	m.StepsLeft = b - 1
-	Fn5092(m, c, 25273420)
-	a = m.M
-	b = m.StepsLeft
-	x = 1
-	ac = m.G1
-	if ac == x {
-		y = i
-		z = j
-		A = x
-		goto b
-	}
-	goto s
-t:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn8121(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
-	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
-	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
-	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
-	f = 0
-	B = m.G1
-	if B == 2 {
-		goto c
-	}
-	c = l0
-	e = f
-	p = f
-d:
-	J = m.G1
-	if J == 2 {
-		goto e
-	}
-	l = f
-f:
-	R = m.G1
-	if R != 0 {
-		goto g
-	}
-	d = base.B2i32(c == 0)
-h:
-	S = m.G1
-	if S == 0 {
-		goto i
-	}
-	s = f
-	g = e
-	h = d
-j:
-	U = m.G1
-	if U == 0 {
-		goto k
-	}
-l:
-	V = m.G1
-	u = 0
-	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
-		goto m
-	}
-n:
-	X = m.G1
-	if X == 0 {
-		goto o
-	}
-p:
-	Y = m.G1
-	if Y == 0 {
-		goto q
-	}
-	i = g
-	j = h
-a:
-	ab = m.G1
-	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
-		goto r
-	}
-s:
-	ad = m.G1
-	if ad == 0 {
-		goto t
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
-	F = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(k)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	c = G
-	e = I
-	p = H
-	goto d
-b:
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(af))) = A
-	ag = m.G2
-	ah = m.G2
-	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
-	aj = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = c
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
-	m.StepsLeft = b
-	return 0
-e:
-	K = m.G2
-	L = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(L)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	l = Q
-	goto f
-g:
-	d = p
-	goto h
-i:
-	if d != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	if c&3 != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	T = *(*int32)(unsafe.Add(a, uint32(c)))
-	if T&31 != 12 {
-		i = e
-		j = d
-		goto a
-	}
-	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
-	r = q & -2
-	s = r
-	g = q
-	h = r
-	goto j
-k:
-	n = s
-u:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if n == 27855760 {
-		goto p
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
-	if t != 0 {
-		n = t
-		goto u
-	}
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Fn5091(m, h, 27855760)
+	Fn5106(m, h, 27859472)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -36786,7 +31973,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25273420)
+	Fn5107(m, c, 25273537)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -36803,7 +31990,7 @@ t:
 	for {
 	}
 }
-func Fn8158(m *base.Module, l0 int32) int32 {
+func Fn8173(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -36953,7 +32140,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27855952 {
+	if n == 27859664 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -36964,7 +32151,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27855952)
+	Fn5106(m, h, 27859664)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -36995,7 +32182,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25282180)
+	Fn5107(m, c, 25282297)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -37012,7 +32199,7 @@ t:
 	for {
 	}
 }
-func Fn8219(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn8234(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -37153,7 +32340,7 @@ h:
 	goto i
 j:
 	m.StepsLeft = b - 1
-	af = Fn8212(m, i, f, g)
+	af = Fn8227(m, i, f, g)
 	a = m.M
 	b = m.StepsLeft
 	ag = m.G1
@@ -37279,7 +32466,7 @@ D:
 	goto E
 F:
 	m.StepsLeft = b - 1
-	aC = Fn5617(m, l, 8, 40)
+	aC = Fn5632(m, l, 8, 40)
 	a = m.M
 	b = m.StepsLeft
 	aD = m.G1
@@ -37297,7 +32484,7 @@ x:
 	goto y
 t:
 	m.StepsLeft = b - 1
-	aS = Fn6005(m, t, f, g)
+	aS = Fn6020(m, t, f, g)
 	a = m.M
 	b = m.StepsLeft
 	aT = m.G1
@@ -37312,7 +32499,7 @@ u:
 	m.StepsLeft = b
 	return 0
 }
-func Fn8278(m *base.Module, l0 int32) int32 {
+func Fn8289(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -37462,7 +32649,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27856156 {
+	if n == 27859868 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -37473,7 +32660,224 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27856156)
+	Fn5106(m, h, 27859868)
+	a = m.M
+	b = m.StepsLeft
+	X = m.G1
+	if X == 1 {
+		z = g
+		A = h
+		B = 0
+		goto b
+	}
+	goto n
+o:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+q:
+	v = c + 20
+	if g&1 != 0 {
+		goto v
+	}
+	aa = *(*int32)(unsafe.Add(a, uint32(v)))
+	w = aa
+w:
+	ab = int32(*(*uint8)(unsafe.Add(a, uint32(w+4))))
+	if ab == 127 {
+		goto x
+	}
+	x = 0
+y:
+	m.StepsLeft = b
+	return x
+v:
+	w = v
+	goto w
+x:
+	x = 6
+	goto y
+r:
+	m.StepsLeft = b - 1
+	Fn5107(m, c, 25188938)
+	a = m.M
+	b = m.StepsLeft
+	y = 1
+	ad = m.G1
+	if ad == y {
+		z = i
+		A = j
+		B = y
+		goto b
+	}
+	goto s
+t:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn8293(m *base.Module, l0 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var f, C, D, E, F, G, k, H, I, J, c, e, p, K, L, N int32
+	var O, P, Q, R, l, S, d, T, U, q, r, s, g, h, V, n int32
+	var t, W, u, X, Y, Z, v, aa, w, ab, x, i, j, ac, y, ad int32
+	var ae, z, A, B, af, ag, ah, ai, aj, ak, o, al, am, an int32
+	f = 0
+	C = m.G1
+	if C == 2 {
+		goto c
+	}
+	c = l0
+	e = f
+	p = f
+d:
+	K = m.G1
+	if K == 2 {
+		goto e
+	}
+	l = f
+f:
+	S = m.G1
+	if S != 0 {
+		goto g
+	}
+	d = base.B2i32(c == 0)
+h:
+	T = m.G1
+	if T == 0 {
+		goto i
+	}
+	s = f
+	g = e
+	h = d
+j:
+	V = m.G1
+	if V == 0 {
+		goto k
+	}
+l:
+	W = m.G1
+	u = 0
+	if base.B2i32(W == u)|base.B2i32(l == u) != 0 {
+		goto m
+	}
+n:
+	Y = m.G1
+	if Y == 0 {
+		goto o
+	}
+p:
+	Z = m.G1
+	if Z == 0 {
+		goto q
+	}
+	i = g
+	j = h
+a:
+	ac = m.G1
+	if base.B2i32(ac == 0)|base.B2i32(l == 1) != 0 {
+		goto r
+	}
+s:
+	ae = m.G1
+	if ae == 0 {
+		goto t
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	D = m.G2
+	E = m.G2
+	F = *(*int32)(unsafe.Add(a, uint32(E)))
+	*(*int32)(unsafe.Add(a, uint32(D))) = F - 12
+	G = m.G2
+	k = *(*int32)(unsafe.Add(a, uint32(G)))
+	H = *(*int32)(unsafe.Add(a, uint32(k)))
+	I = *(*int32)(unsafe.Add(a, uint32(k)+4))
+	J = *(*int32)(unsafe.Add(a, uint32(k)+8))
+	c = H
+	e = J
+	p = I
+	goto d
+b:
+	af = m.G2
+	ag = *(*int32)(unsafe.Add(a, uint32(af)))
+	*(*int32)(unsafe.Add(a, uint32(ag))) = B
+	ah = m.G2
+	ai = m.G2
+	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
+	*(*int32)(unsafe.Add(a, uint32(ah))) = aj + 4
+	ak = m.G2
+	o = *(*int32)(unsafe.Add(a, uint32(ak)))
+	*(*int32)(unsafe.Add(a, uint32(o))) = c
+	*(*int32)(unsafe.Add(a, uint32(o)+4)) = A
+	*(*int32)(unsafe.Add(a, uint32(o)+8)) = z
+	al = m.G2
+	am = m.G2
+	an = *(*int32)(unsafe.Add(a, uint32(am)))
+	*(*int32)(unsafe.Add(a, uint32(al))) = an + 12
+	m.StepsLeft = b
+	return 0
+e:
+	L = m.G2
+	N = m.G2
+	O = *(*int32)(unsafe.Add(a, uint32(N)))
+	*(*int32)(unsafe.Add(a, uint32(L))) = O - 4
+	P = m.G2
+	Q = *(*int32)(unsafe.Add(a, uint32(P)))
+	R = *(*int32)(unsafe.Add(a, uint32(Q)))
+	l = R
+	goto f
+g:
+	d = p
+	goto h
+i:
+	if d != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	if c&3 != 0 {
+		i = e
+		j = d
+		goto a
+	}
+	U = *(*int32)(unsafe.Add(a, uint32(c)))
+	if U&31 != 12 {
+		i = e
+		j = d
+		goto a
+	}
+	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
+	r = q & -2
+	s = r
+	g = q
+	h = r
+	goto j
+k:
+	n = s
+u:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if n == 27859868 {
+		goto p
+	}
+	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
+	if t != 0 {
+		n = t
+		goto u
+	}
+	goto l
+m:
+	m.StepsLeft = b - 1
+	Fn5106(m, h, 27859868)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -37512,7 +32916,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25188871)
+	Fn5107(m, c, 25188938)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -37529,7 +32933,803 @@ t:
 	for {
 	}
 }
-func Fn8432(m *base.Module, l0 int32) {
+func Fn8375(m *base.Module) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var d, N, O, P, Q, R, i, S, T, U, q, r, s, V, W, X int32
+	var Y, Z, aa, ab, t, ac, ad, u, ae, e, j, c, af, v, w, ag int32
+	var ah, ai, x, y, aj, ak, z, k, A, f, l, al, B, n, am, an int32
+	var ao, ap, aq, C, ar, as, D, E, at, au, av, aw, ax, ay, az, F int32
+	var aA, aB, aC, o, g, aD, G, H, aE, aF, I, aG, aH, aI, aJ, aK int32
+	var aL, aM, J, aN, aO, aP, K, aQ, L, aR, h, aS, aT, aU, aV, aW int32
+	var aX, aY, aZ, p, a0, a1, a2 int32
+	d = 0
+	N = m.G1
+	if N == 2 {
+		goto c
+	}
+	q = d
+	r = d
+	s = d
+d:
+	V = m.G1
+	if V == 2 {
+		goto e
+	}
+	t = d
+f:
+	ac = m.G1
+	if ac == 0 {
+		goto g
+	}
+	e = q
+	j = r
+	c = s
+h:
+	af = m.G1
+	if af == 0 {
+		goto i
+	}
+	f = e
+	l = j
+j:
+	al = m.G1
+	B = 0
+	if base.B2i32(al == B)|base.B2i32(t == B) != 0 {
+		goto k
+	}
+	L = l
+l:
+	aR = m.G1
+	if aR == 0 {
+		goto m
+	}
+n:
+	h = f
+a:
+	aS = m.G1
+	if aS == 0 {
+		goto o
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	O = m.G2
+	P = m.G2
+	Q = *(*int32)(unsafe.Add(a, uint32(P)))
+	*(*int32)(unsafe.Add(a, uint32(O))) = Q - 12
+	R = m.G2
+	i = *(*int32)(unsafe.Add(a, uint32(R)))
+	S = *(*int32)(unsafe.Add(a, uint32(i)))
+	T = *(*int32)(unsafe.Add(a, uint32(i)+8))
+	U = *(*int32)(unsafe.Add(a, uint32(i)+4))
+	q = S
+	r = U
+	s = T
+	goto d
+p:
+	aU = m.G2
+	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
+	*(*int32)(unsafe.Add(a, uint32(aV))) = 0
+	aW = m.G2
+	aX = m.G2
+	aY = *(*int32)(unsafe.Add(a, uint32(aX)))
+	*(*int32)(unsafe.Add(a, uint32(aW))) = aY + 4
+	aZ = m.G2
+	p = *(*int32)(unsafe.Add(a, uint32(aZ)))
+	*(*int32)(unsafe.Add(a, uint32(p))) = f
+	*(*int32)(unsafe.Add(a, uint32(p)+4)) = l
+	*(*int32)(unsafe.Add(a, uint32(p)+8)) = c
+	a0 = m.G2
+	a1 = m.G2
+	a2 = *(*int32)(unsafe.Add(a, uint32(a1)))
+	*(*int32)(unsafe.Add(a, uint32(a0))) = a2 + 12
+	m.StepsLeft = b
+	return 0
+e:
+	W = m.G2
+	X = m.G2
+	Y = *(*int32)(unsafe.Add(a, uint32(X)))
+	*(*int32)(unsafe.Add(a, uint32(W))) = Y - 4
+	Z = m.G2
+	aa = *(*int32)(unsafe.Add(a, uint32(Z)))
+	ab = *(*int32)(unsafe.Add(a, uint32(aa)))
+	t = ab
+	goto f
+g:
+	ad = m.G0
+	u = ad - 16
+	m.G0 = u
+	ae = *(*int32)(unsafe.Add(a, _consts[34]))
+	e = 28506764
+	j = ae
+	c = u
+	goto h
+i:
+	if j != 0 {
+		h = e
+		goto a
+	}
+	v = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(c)+8)) = v
+	w = *(*int32)(unsafe.Add(a, uint32(v+28)))
+	ag = *(*int32)(unsafe.Add(a, uint32(w+12)))
+	ah = *(*int32)(unsafe.Add(a, uint32(w+16)))
+	ai = *(*int32)(unsafe.Add(a, uint32(ah+32)))
+	if ag == ai {
+		h = e
+		goto a
+	}
+	x = *(*int32)(unsafe.Add(a, _consts[34]))
+	if x != 0 {
+		goto q
+	}
+	y = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(c)+12)) = y
+	aj = *(*int32)(unsafe.Add(a, uint32(y+28)))
+	ak = *(*int32)(unsafe.Add(a, uint32(aj+12)))
+	z = ak
+r:
+	k = z + 300
+	A = *(*int32)(unsafe.Add(a, uint32(k)))
+	if A != 0 {
+		h = k
+		goto a
+	}
+	f = k
+	l = A
+	goto j
+q:
+	z = x
+	goto r
+k:
+	n = 0
+	am = m.G1
+	if am == 2 {
+		goto s
+	}
+	D = n
+	E = n
+t:
+	at = m.G1
+	if at == 2 {
+		goto u
+	}
+	F = n
+v:
+	aA = m.G1
+	if aA == 0 {
+		goto w
+	}
+	o = D
+	g = E
+x:
+	aD = m.G1
+	G = 0
+	if base.B2i32(aD == G)|base.B2i32(F == G) != 0 {
+		goto y
+	}
+	I = g
+z:
+	aG = m.G1
+	if aG == 0 {
+		goto A
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+b:
+	aQ = m.G1
+	if aQ == 1 {
+		goto p
+	}
+	L = K
+	goto l
+s:
+	an = m.G2
+	ao = m.G2
+	ap = *(*int32)(unsafe.Add(a, uint32(ao)))
+	*(*int32)(unsafe.Add(a, uint32(an))) = ap - 8
+	aq = m.G2
+	C = *(*int32)(unsafe.Add(a, uint32(aq)))
+	ar = *(*int32)(unsafe.Add(a, uint32(C)))
+	as = *(*int32)(unsafe.Add(a, uint32(C)+4))
+	D = as
+	E = ar
+	goto t
+B:
+	aH = m.G2
+	aI = *(*int32)(unsafe.Add(a, uint32(aH)))
+	*(*int32)(unsafe.Add(a, uint32(aI))) = 0
+	aJ = m.G2
+	aK = m.G2
+	aL = *(*int32)(unsafe.Add(a, uint32(aK)))
+	*(*int32)(unsafe.Add(a, uint32(aJ))) = aL + 4
+	aM = m.G2
+	J = *(*int32)(unsafe.Add(a, uint32(aM)))
+	*(*int32)(unsafe.Add(a, uint32(J))) = g
+	*(*int32)(unsafe.Add(a, uint32(J)+4)) = o
+	aN = m.G2
+	aO = m.G2
+	aP = *(*int32)(unsafe.Add(a, uint32(aO)))
+	*(*int32)(unsafe.Add(a, uint32(aN))) = aP + 8
+	K = 0
+	goto b
+u:
+	au = m.G2
+	av = m.G2
+	aw = *(*int32)(unsafe.Add(a, uint32(av)))
+	*(*int32)(unsafe.Add(a, uint32(au))) = aw - 4
+	ax = m.G2
+	ay = *(*int32)(unsafe.Add(a, uint32(ax)))
+	az = *(*int32)(unsafe.Add(a, uint32(ay)))
+	F = az
+	goto v
+w:
+	aB = *(*int32)(unsafe.Add(a, _consts[67]))
+	aC = *(*int32)(unsafe.Add(a, _consts[68]))
+	o = aC
+	g = aB
+	goto x
+y:
+	H = 1
+	m.StepsLeft = b - 1
+	aE = Fn6379(m, g, H, o, 25331958)
+	a = m.M
+	b = m.StepsLeft
+	aF = m.G1
+	if aF == H {
+		goto B
+	}
+	I = aE
+	goto z
+A:
+	K = I
+	goto b
+m:
+	*(*int32)(unsafe.Add(a, uint32(f))) = L
+	goto n
+o:
+	aT = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.G0 = c + 16
+	m.StepsLeft = b
+	return aT
+}
+func Fn8376(m *base.Module) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var d, L, N, O, P, Q, i, R, S, T, q, r, s, U, V, W int32
+	var X, Y, Z, aa, t, ab, ac, u, ad, e, j, c, ae, v, w, af int32
+	var ag, ah, x, y, ai, aj, z, k, A, f, l, ak, B, n, al, am int32
+	var an, ao, ap, C, aq, ar, D, E, as, at, au, av, aw, ax, ay, F int32
+	var az, aA, aB, o, g, aC, G, aD, aE, H, aF, aG, aH, aI, aJ, aK int32
+	var aL, I, aM, aN, aO, J, aP, K, aQ, h, aR, aS, aT, aU, aV, aW int32
+	var aX, aY, p, aZ, a0, a1 int32
+	d = 0
+	L = m.G1
+	if L == 2 {
+		goto c
+	}
+	q = d
+	r = d
+	s = d
+d:
+	U = m.G1
+	if U == 2 {
+		goto e
+	}
+	t = d
+f:
+	ab = m.G1
+	if ab == 0 {
+		goto g
+	}
+	e = q
+	j = r
+	c = s
+h:
+	ae = m.G1
+	if ae == 0 {
+		goto i
+	}
+	f = e
+	l = j
+j:
+	ak = m.G1
+	B = 0
+	if base.B2i32(ak == B)|base.B2i32(t == B) != 0 {
+		goto k
+	}
+	K = l
+l:
+	aQ = m.G1
+	if aQ == 0 {
+		goto m
+	}
+n:
+	h = f
+a:
+	aR = m.G1
+	if aR == 0 {
+		goto o
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	N = m.G2
+	O = m.G2
+	P = *(*int32)(unsafe.Add(a, uint32(O)))
+	*(*int32)(unsafe.Add(a, uint32(N))) = P - 12
+	Q = m.G2
+	i = *(*int32)(unsafe.Add(a, uint32(Q)))
+	R = *(*int32)(unsafe.Add(a, uint32(i)))
+	S = *(*int32)(unsafe.Add(a, uint32(i)+8))
+	T = *(*int32)(unsafe.Add(a, uint32(i)+4))
+	q = R
+	r = T
+	s = S
+	goto d
+p:
+	aT = m.G2
+	aU = *(*int32)(unsafe.Add(a, uint32(aT)))
+	*(*int32)(unsafe.Add(a, uint32(aU))) = 0
+	aV = m.G2
+	aW = m.G2
+	aX = *(*int32)(unsafe.Add(a, uint32(aW)))
+	*(*int32)(unsafe.Add(a, uint32(aV))) = aX + 4
+	aY = m.G2
+	p = *(*int32)(unsafe.Add(a, uint32(aY)))
+	*(*int32)(unsafe.Add(a, uint32(p))) = f
+	*(*int32)(unsafe.Add(a, uint32(p)+4)) = l
+	*(*int32)(unsafe.Add(a, uint32(p)+8)) = c
+	aZ = m.G2
+	a0 = m.G2
+	a1 = *(*int32)(unsafe.Add(a, uint32(a0)))
+	*(*int32)(unsafe.Add(a, uint32(aZ))) = a1 + 12
+	m.StepsLeft = b
+	return 0
+e:
+	V = m.G2
+	W = m.G2
+	X = *(*int32)(unsafe.Add(a, uint32(W)))
+	*(*int32)(unsafe.Add(a, uint32(V))) = X - 4
+	Y = m.G2
+	Z = *(*int32)(unsafe.Add(a, uint32(Y)))
+	aa = *(*int32)(unsafe.Add(a, uint32(Z)))
+	t = aa
+	goto f
+g:
+	ac = m.G0
+	u = ac - 16
+	m.G0 = u
+	ad = *(*int32)(unsafe.Add(a, _consts[34]))
+	e = 28506768
+	j = ad
+	c = u
+	goto h
+i:
+	if j != 0 {
+		h = e
+		goto a
+	}
+	v = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(c)+8)) = v
+	w = *(*int32)(unsafe.Add(a, uint32(v+28)))
+	af = *(*int32)(unsafe.Add(a, uint32(w+12)))
+	ag = *(*int32)(unsafe.Add(a, uint32(w+16)))
+	ah = *(*int32)(unsafe.Add(a, uint32(ag+32)))
+	if af == ah {
+		h = e
+		goto a
+	}
+	x = *(*int32)(unsafe.Add(a, _consts[34]))
+	if x != 0 {
+		goto q
+	}
+	y = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(c)+12)) = y
+	ai = *(*int32)(unsafe.Add(a, uint32(y+28)))
+	aj = *(*int32)(unsafe.Add(a, uint32(ai+12)))
+	z = aj
+r:
+	k = z + 304
+	A = *(*int32)(unsafe.Add(a, uint32(k)))
+	if A != 0 {
+		h = k
+		goto a
+	}
+	f = k
+	l = A
+	goto j
+q:
+	z = x
+	goto r
+k:
+	n = 0
+	al = m.G1
+	if al == 2 {
+		goto s
+	}
+	D = n
+	E = n
+t:
+	as = m.G1
+	if as == 2 {
+		goto u
+	}
+	F = n
+v:
+	az = m.G1
+	if az == 0 {
+		goto w
+	}
+	o = D
+	g = E
+x:
+	aC = m.G1
+	G = 0
+	if base.B2i32(aC == G)|base.B2i32(F == G) != 0 {
+		goto y
+	}
+	H = g
+z:
+	aF = m.G1
+	if aF == 0 {
+		goto A
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+b:
+	aP = m.G1
+	if aP == 1 {
+		goto p
+	}
+	K = J
+	goto l
+s:
+	am = m.G2
+	an = m.G2
+	ao = *(*int32)(unsafe.Add(a, uint32(an)))
+	*(*int32)(unsafe.Add(a, uint32(am))) = ao - 8
+	ap = m.G2
+	C = *(*int32)(unsafe.Add(a, uint32(ap)))
+	aq = *(*int32)(unsafe.Add(a, uint32(C)))
+	ar = *(*int32)(unsafe.Add(a, uint32(C)+4))
+	D = ar
+	E = aq
+	goto t
+B:
+	aG = m.G2
+	aH = *(*int32)(unsafe.Add(a, uint32(aG)))
+	*(*int32)(unsafe.Add(a, uint32(aH))) = 0
+	aI = m.G2
+	aJ = m.G2
+	aK = *(*int32)(unsafe.Add(a, uint32(aJ)))
+	*(*int32)(unsafe.Add(a, uint32(aI))) = aK + 4
+	aL = m.G2
+	I = *(*int32)(unsafe.Add(a, uint32(aL)))
+	*(*int32)(unsafe.Add(a, uint32(I))) = g
+	*(*int32)(unsafe.Add(a, uint32(I)+4)) = o
+	aM = m.G2
+	aN = m.G2
+	aO = *(*int32)(unsafe.Add(a, uint32(aN)))
+	*(*int32)(unsafe.Add(a, uint32(aM))) = aO + 8
+	J = 0
+	goto b
+u:
+	at = m.G2
+	au = m.G2
+	av = *(*int32)(unsafe.Add(a, uint32(au)))
+	*(*int32)(unsafe.Add(a, uint32(at))) = av - 4
+	aw = m.G2
+	ax = *(*int32)(unsafe.Add(a, uint32(aw)))
+	ay = *(*int32)(unsafe.Add(a, uint32(ax)))
+	F = ay
+	goto v
+w:
+	aA = *(*int32)(unsafe.Add(a, _consts[69]))
+	aB = *(*int32)(unsafe.Add(a, _consts[68]))
+	o = aB
+	g = aA
+	goto x
+y:
+	m.StepsLeft = b - 1
+	aD = Fn6379(m, g, 131074, o, 25331927)
+	a = m.M
+	b = m.StepsLeft
+	aE = m.G1
+	if aE == 1 {
+		goto B
+	}
+	H = aD
+	goto z
+A:
+	J = H
+	goto b
+m:
+	*(*int32)(unsafe.Add(a, uint32(f))) = K
+	goto n
+o:
+	aS = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.G0 = c + 16
+	m.StepsLeft = b
+	return aS
+}
+func Fn8377(m *base.Module) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var d, L, N, O, P, Q, i, R, S, T, q, r, s, U, V, W int32
+	var X, Y, Z, aa, t, ab, ac, u, ad, e, j, c, ae, v, w, af int32
+	var ag, ah, x, y, ai, aj, z, k, A, f, l, ak, B, n, al, am int32
+	var an, ao, ap, C, aq, ar, D, E, as, at, au, av, aw, ax, ay, F int32
+	var az, aA, aB, o, g, aC, G, aD, aE, H, aF, aG, aH, aI, aJ, aK int32
+	var aL, I, aM, aN, aO, J, aP, K, aQ, h, aR, aS, aT, aU, aV, aW int32
+	var aX, aY, p, aZ, a0, a1 int32
+	d = 0
+	L = m.G1
+	if L == 2 {
+		goto c
+	}
+	q = d
+	r = d
+	s = d
+d:
+	U = m.G1
+	if U == 2 {
+		goto e
+	}
+	t = d
+f:
+	ab = m.G1
+	if ab == 0 {
+		goto g
+	}
+	e = q
+	j = r
+	c = s
+h:
+	ae = m.G1
+	if ae == 0 {
+		goto i
+	}
+	f = e
+	l = j
+j:
+	ak = m.G1
+	B = 0
+	if base.B2i32(ak == B)|base.B2i32(t == B) != 0 {
+		goto k
+	}
+	K = l
+l:
+	aQ = m.G1
+	if aQ == 0 {
+		goto m
+	}
+n:
+	h = f
+a:
+	aR = m.G1
+	if aR == 0 {
+		goto o
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	N = m.G2
+	O = m.G2
+	P = *(*int32)(unsafe.Add(a, uint32(O)))
+	*(*int32)(unsafe.Add(a, uint32(N))) = P - 12
+	Q = m.G2
+	i = *(*int32)(unsafe.Add(a, uint32(Q)))
+	R = *(*int32)(unsafe.Add(a, uint32(i)))
+	S = *(*int32)(unsafe.Add(a, uint32(i)+8))
+	T = *(*int32)(unsafe.Add(a, uint32(i)+4))
+	q = R
+	r = T
+	s = S
+	goto d
+p:
+	aT = m.G2
+	aU = *(*int32)(unsafe.Add(a, uint32(aT)))
+	*(*int32)(unsafe.Add(a, uint32(aU))) = 0
+	aV = m.G2
+	aW = m.G2
+	aX = *(*int32)(unsafe.Add(a, uint32(aW)))
+	*(*int32)(unsafe.Add(a, uint32(aV))) = aX + 4
+	aY = m.G2
+	p = *(*int32)(unsafe.Add(a, uint32(aY)))
+	*(*int32)(unsafe.Add(a, uint32(p))) = f
+	*(*int32)(unsafe.Add(a, uint32(p)+4)) = l
+	*(*int32)(unsafe.Add(a, uint32(p)+8)) = c
+	aZ = m.G2
+	a0 = m.G2
+	a1 = *(*int32)(unsafe.Add(a, uint32(a0)))
+	*(*int32)(unsafe.Add(a, uint32(aZ))) = a1 + 12
+	m.StepsLeft = b
+	return 0
+e:
+	V = m.G2
+	W = m.G2
+	X = *(*int32)(unsafe.Add(a, uint32(W)))
+	*(*int32)(unsafe.Add(a, uint32(V))) = X - 4
+	Y = m.G2
+	Z = *(*int32)(unsafe.Add(a, uint32(Y)))
+	aa = *(*int32)(unsafe.Add(a, uint32(Z)))
+	t = aa
+	goto f
+g:
+	ac = m.G0
+	u = ac - 16
+	m.G0 = u
+	ad = *(*int32)(unsafe.Add(a, _consts[34]))
+	e = 28506772
+	j = ad
+	c = u
+	goto h
+i:
+	if j != 0 {
+		h = e
+		goto a
+	}
+	v = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(c)+8)) = v
+	w = *(*int32)(unsafe.Add(a, uint32(v+28)))
+	af = *(*int32)(unsafe.Add(a, uint32(w+12)))
+	ag = *(*int32)(unsafe.Add(a, uint32(w+16)))
+	ah = *(*int32)(unsafe.Add(a, uint32(ag+32)))
+	if af == ah {
+		h = e
+		goto a
+	}
+	x = *(*int32)(unsafe.Add(a, _consts[34]))
+	if x != 0 {
+		goto q
+	}
+	y = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(c)+12)) = y
+	ai = *(*int32)(unsafe.Add(a, uint32(y+28)))
+	aj = *(*int32)(unsafe.Add(a, uint32(ai+12)))
+	z = aj
+r:
+	k = z + 308
+	A = *(*int32)(unsafe.Add(a, uint32(k)))
+	if A != 0 {
+		h = k
+		goto a
+	}
+	f = k
+	l = A
+	goto j
+q:
+	z = x
+	goto r
+k:
+	n = 0
+	al = m.G1
+	if al == 2 {
+		goto s
+	}
+	D = n
+	E = n
+t:
+	as = m.G1
+	if as == 2 {
+		goto u
+	}
+	F = n
+v:
+	az = m.G1
+	if az == 0 {
+		goto w
+	}
+	o = D
+	g = E
+x:
+	aC = m.G1
+	G = 0
+	if base.B2i32(aC == G)|base.B2i32(F == G) != 0 {
+		goto y
+	}
+	H = g
+z:
+	aF = m.G1
+	if aF == 0 {
+		goto A
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+b:
+	aP = m.G1
+	if aP == 1 {
+		goto p
+	}
+	K = J
+	goto l
+s:
+	am = m.G2
+	an = m.G2
+	ao = *(*int32)(unsafe.Add(a, uint32(an)))
+	*(*int32)(unsafe.Add(a, uint32(am))) = ao - 8
+	ap = m.G2
+	C = *(*int32)(unsafe.Add(a, uint32(ap)))
+	aq = *(*int32)(unsafe.Add(a, uint32(C)))
+	ar = *(*int32)(unsafe.Add(a, uint32(C)+4))
+	D = ar
+	E = aq
+	goto t
+B:
+	aG = m.G2
+	aH = *(*int32)(unsafe.Add(a, uint32(aG)))
+	*(*int32)(unsafe.Add(a, uint32(aH))) = 0
+	aI = m.G2
+	aJ = m.G2
+	aK = *(*int32)(unsafe.Add(a, uint32(aJ)))
+	*(*int32)(unsafe.Add(a, uint32(aI))) = aK + 4
+	aL = m.G2
+	I = *(*int32)(unsafe.Add(a, uint32(aL)))
+	*(*int32)(unsafe.Add(a, uint32(I))) = g
+	*(*int32)(unsafe.Add(a, uint32(I)+4)) = o
+	aM = m.G2
+	aN = m.G2
+	aO = *(*int32)(unsafe.Add(a, uint32(aN)))
+	*(*int32)(unsafe.Add(a, uint32(aM))) = aO + 8
+	J = 0
+	goto b
+u:
+	at = m.G2
+	au = m.G2
+	av = *(*int32)(unsafe.Add(a, uint32(au)))
+	*(*int32)(unsafe.Add(a, uint32(at))) = av - 4
+	aw = m.G2
+	ax = *(*int32)(unsafe.Add(a, uint32(aw)))
+	ay = *(*int32)(unsafe.Add(a, uint32(ax)))
+	F = ay
+	goto v
+w:
+	aA = *(*int32)(unsafe.Add(a, _consts[70]))
+	aB = *(*int32)(unsafe.Add(a, _consts[68]))
+	o = aB
+	g = aA
+	goto x
+y:
+	m.StepsLeft = b - 1
+	aD = Fn6379(m, g, 10, o, 25331936)
+	a = m.M
+	b = m.StepsLeft
+	aE = m.G1
+	if aE == 1 {
+		goto B
+	}
+	H = aD
+	goto z
+A:
+	J = H
+	goto b
+m:
+	*(*int32)(unsafe.Add(a, uint32(f))) = K
+	goto n
+o:
+	aS = *(*int32)(unsafe.Add(a, uint32(h)))
+	m.G0 = c + 16
+	m.StepsLeft = b
+	return aS
+}
+func Fn8447(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -37621,8 +33821,8 @@ d:
 	e = N
 	goto e
 f:
-	P = 28472656
-	s = *(*int32)(unsafe.Add(a, _consts[67]))
+	P = 28476368
+	s = *(*int32)(unsafe.Add(a, _consts[71]))
 	j = base.B2i32(s == P)
 	t = s
 	goto g
@@ -37683,7 +33883,7 @@ n:
 	goto o
 p:
 	m.StepsLeft = b - 1
-	Fn5686(m, d, f)
+	Fn5701(m, d, f)
 	a = m.M
 	b = m.StepsLeft
 	U = m.G1
@@ -37699,7 +33899,7 @@ r:
 	goto s
 t:
 	m.StepsLeft = b - 1
-	Fn5686(m, d, g)
+	Fn5701(m, d, g)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -37716,7 +33916,7 @@ v:
 	goto w
 x:
 	m.StepsLeft = b - 1
-	Fn5686(m, d, k)
+	Fn5701(m, d, k)
 	a = m.M
 	b = m.StepsLeft
 	ac = m.G1
@@ -37728,8 +33928,8 @@ x:
 	goto y
 z:
 	l = *(*int32)(unsafe.Add(a, uint32(c)))
-	ae = base.B2i32(l != 28472656)
-	if l != 28472656 {
+	ae = base.B2i32(l != 28476368)
+	if l != 28476368 {
 		v = ae
 		c = l
 		goto m
@@ -37737,7 +33937,7 @@ z:
 	goto A
 	goto l
 }
-func Fn8494(m *base.Module, l0 int32) {
+func Fn8509(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -37875,7 +34075,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5684(m, j)
+	Fn5699(m, j)
 	a = m.M
 	b = m.StepsLeft
 	al = m.G1
@@ -37890,7 +34090,7 @@ m:
 o:
 	f = 0
 	q = *(*int32)(unsafe.Add(a, _consts[4]))
-	an = *(*int32)(unsafe.Add(a, _consts[21]))
+	an = *(*int32)(unsafe.Add(a, _consts[34]))
 	if an == f {
 		goto v
 	}
@@ -37900,12 +34100,12 @@ w:
 		d = f
 		goto b
 	}
-	aq = *(*int32)(unsafe.Add(a, _consts[68]))
+	aq = *(*int32)(unsafe.Add(a, _consts[72]))
 	if aq != 0 {
 		d = f
 		goto b
 	}
-	ar = int32(*(*uint8)(unsafe.Add(a, _consts[69])))
+	ar = int32(*(*uint8)(unsafe.Add(a, _consts[73])))
 	if ar&1 != 0 {
 		d = f
 		goto b
@@ -37944,7 +34144,7 @@ x:
 	at = m.G0
 	s = at - 16
 	m.G0 = s
-	E = *(*int32)(unsafe.Add(a, _consts[21]))
+	E = *(*int32)(unsafe.Add(a, _consts[34]))
 	if E == r {
 		goto z
 	}
@@ -37957,7 +34157,7 @@ C:
 	u = k
 d:
 	m.StepsLeft = b - 1
-	aw = Fn5597(m, u)
+	aw = Fn5612(m, u)
 	a = m.M
 	b = m.StepsLeft
 	G = aw
@@ -37975,7 +34175,7 @@ E:
 	goto D
 z:
 	m.StepsLeft = b - 1
-	t = Fn11109(m)
+	t = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(s)+12)) = t
@@ -37992,14 +34192,14 @@ z:
 	k = au
 	goto A
 B:
-	av = *(*int32)(unsafe.Add(a, _consts[70]))
+	av = *(*int32)(unsafe.Add(a, _consts[45]))
 	if av == 0 {
 		goto E
 	}
 	goto C
 q:
 	m.StepsLeft = b - 1
-	aC = Fn9399(m, v, l, w)
+	aC = Fn9414(m, v, l, w)
 	a = m.M
 	b = m.StepsLeft
 	J = 1
@@ -38025,7 +34225,7 @@ t:
 	m.G0 = e + 16
 	goto u
 }
-func Fn8543(m *base.Module, l0 int32) int32 {
+func Fn8558(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -38175,7 +34375,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27857464 {
+	if n == 27861176 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -38186,7 +34386,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27857464)
+	Fn5106(m, h, 27861176)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -38218,7 +34418,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25307086)
+	Fn5107(m, c, 25307203)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -38235,7 +34435,7 @@ t:
 	for {
 	}
 }
-func Fn8632(m *base.Module, l0 int32) int32 {
+func Fn8647(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -38356,7 +34556,7 @@ a:
 d:
 	switch c {
 	case 0:
-		d = 28506500
+		d = 28510228
 		goto a
 	default:
 	case 2:
@@ -38367,18 +34567,18 @@ d:
 	if c&1 != 0 {
 		goto u
 	}
-	x = 28507996
+	x = 28511708
 v:
 	d = x
 	goto a
 t:
-	d = 28506496
+	d = 28510224
 	goto a
 s:
-	d = 28506492
+	d = 28510220
 	goto a
 u:
-	x = 28506428
+	x = 28510156
 	goto v
 l:
 	z = 0
@@ -38508,7 +34708,7 @@ C:
 	goto b
 E:
 	m.StepsLeft = b - 1
-	aF = Fn4210(m, h)
+	aF = Fn4225(m, h)
 	a = m.M
 	b = m.StepsLeft
 	aG = m.G1
@@ -38525,7 +34725,7 @@ G:
 	goto b
 I:
 	m.StepsLeft = b - 1
-	aJ = Fn4261(m, i)
+	aJ = Fn4276(m, i)
 	a = m.M
 	b = m.StepsLeft
 	J = 1
@@ -38547,7 +34747,7 @@ n:
 	goto o
 p:
 	m.StepsLeft = b - 1
-	aZ = Fn8633(m, p, t, k)
+	aZ = Fn8648(m, p, t, k)
 	a = m.M
 	b = m.StepsLeft
 	Q = 1
@@ -38564,7 +34764,415 @@ r:
 	m.StepsLeft = b
 	return R
 }
-func Fn8765(m *base.Module, l0 int32) int32 {
+func Fn8734(m *base.Module, l0 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var H, R, S, T, U, V, I, W, X, d, s, Y, Z, aa, ab, ac int32
+	var ad, ae, h, af, J, t, ag, ah, ai, aj, ak, u, al, am, an, i int32
+	var K, v, ao, ap, aq, ar, as, at, au, j, av, aw, L, e, ax, N int32
+	var ay, az, f, aA, k, aB, l, aC, aD, aE, n, aF, O, aG, aH, o int32
+	var aI, aJ, aK, w, aL, aM, aN, x, y, z, aO, aP, aQ, aR, aS, aT int32
+	var A, aU, aV, aW, aX, aY, P, aZ, a0, B, a1, p, q, a2, C, a3 int32
+	var a4, c, a5, D, a6, a7, a8, r, a9, ba, bb, g, bc, E, F, G int32
+	var bd, be, bf, bg, bh, bi, Q, bj, bk, bl int32
+	var bm float64
+	H = 0
+	R = m.G1
+	if R == 2 {
+		goto f
+	}
+	d = l0
+	s = H
+g:
+	Y = m.G1
+	if Y == 2 {
+		goto h
+	}
+	h = H
+i:
+	af = m.G1
+	J = 0
+	if base.B2i32(af == J)|base.B2i32(h == J) != 0 {
+		goto j
+	}
+k:
+	aY = m.G1
+	if aY == 0 {
+		goto l
+	}
+	p = d
+	q = s
+m:
+	a2 = m.G1
+	if base.B2i32(a2 == 0)|base.B2i32(h == 1) != 0 {
+		goto n
+	}
+	c = p
+o:
+	a5 = m.G1
+	if a5 != 0 {
+		goto p
+	}
+	D = base.B2i32(c == 0)
+q:
+	a6 = m.G1
+	if a6 == 0 {
+		goto r
+	}
+	r = c
+s:
+	a9 = m.G1
+	if base.B2i32(a9 == 0)|base.B2i32(h == 2) != 0 {
+		goto t
+	}
+u:
+	bb = m.G1
+	if bb == 0 {
+		goto v
+	}
+	g = r
+a:
+	bc = m.G1
+	if bc == 0 {
+		goto w
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+f:
+	S = m.G2
+	T = m.G2
+	U = *(*int32)(unsafe.Add(a, uint32(T)))
+	*(*int32)(unsafe.Add(a, uint32(S))) = U - 8
+	V = m.G2
+	I = *(*int32)(unsafe.Add(a, uint32(V)))
+	W = *(*int32)(unsafe.Add(a, uint32(I)))
+	X = *(*int32)(unsafe.Add(a, uint32(I)+4))
+	d = W
+	s = X
+	goto g
+b:
+	bd = m.G2
+	be = *(*int32)(unsafe.Add(a, uint32(bd)))
+	*(*int32)(unsafe.Add(a, uint32(be))) = G
+	bf = m.G2
+	bg = m.G2
+	bh = *(*int32)(unsafe.Add(a, uint32(bg)))
+	*(*int32)(unsafe.Add(a, uint32(bf))) = bh + 4
+	bi = m.G2
+	Q = *(*int32)(unsafe.Add(a, uint32(bi)))
+	*(*int32)(unsafe.Add(a, uint32(Q))) = E
+	*(*int32)(unsafe.Add(a, uint32(Q)+4)) = F
+	bj = m.G2
+	bk = m.G2
+	bl = *(*int32)(unsafe.Add(a, uint32(bk)))
+	*(*int32)(unsafe.Add(a, uint32(bj))) = bl + 8
+	m.StepsLeft = b
+	return 0
+h:
+	Z = m.G2
+	aa = m.G2
+	ab = *(*int32)(unsafe.Add(a, uint32(aa)))
+	*(*int32)(unsafe.Add(a, uint32(Z))) = ab - 4
+	ac = m.G2
+	ad = *(*int32)(unsafe.Add(a, uint32(ac)))
+	ae = *(*int32)(unsafe.Add(a, uint32(ad)))
+	h = ae
+	goto i
+j:
+	t = 0
+	ag = m.G1
+	if ag == 2 {
+		goto x
+	}
+	i = d
+	K = t
+	v = t
+y:
+	ao = m.G1
+	if ao == 2 {
+		goto z
+	}
+	j = t
+A:
+	av = m.G1
+	if av == 0 {
+		goto B
+	}
+	e = K
+C:
+	ax = m.G1
+	N = 0
+	if base.B2i32(ax == N)|base.B2i32(j == N) != 0 {
+		goto D
+	}
+	f = i
+E:
+	aA = m.G1
+	if aA != 0 {
+		goto F
+	}
+	k = base.B2i32(f == -1)
+G:
+	aB = m.G1
+	if aB == 0 {
+		goto H
+	}
+	n = f
+I:
+	aF = m.G1
+	if base.B2i32(aF == 0)|base.B2i32(j == 1) != 0 {
+		goto J
+	}
+K:
+	aH = m.G1
+	if aH == 0 {
+		goto L
+	}
+	o = n
+d:
+	aI = m.G1
+	if aI == 0 {
+		goto M
+	}
+	w = o
+N:
+	aL = m.G1
+	if base.B2i32(aL == 0)|base.B2i32(j == 2) != 0 {
+		goto O
+	}
+P:
+	aN = m.G1
+	if aN == 0 {
+		goto Q
+	}
+e:
+	aX = m.G1
+	if aX == 1 {
+		E = d
+		F = s
+		G = 0
+		goto b
+	}
+	goto k
+x:
+	ah = m.G2
+	ai = m.G2
+	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
+	*(*int32)(unsafe.Add(a, uint32(ah))) = aj - 12
+	ak = m.G2
+	u = *(*int32)(unsafe.Add(a, uint32(ak)))
+	al = *(*int32)(unsafe.Add(a, uint32(u)))
+	am = *(*int32)(unsafe.Add(a, uint32(u)+8))
+	an = *(*int32)(unsafe.Add(a, uint32(u)+4))
+	i = al
+	K = an
+	v = am
+	goto y
+c:
+	aO = m.G2
+	aP = *(*int32)(unsafe.Add(a, uint32(aO)))
+	*(*int32)(unsafe.Add(a, uint32(aP))) = z
+	aQ = m.G2
+	aR = m.G2
+	aS = *(*int32)(unsafe.Add(a, uint32(aR)))
+	*(*int32)(unsafe.Add(a, uint32(aQ))) = aS + 4
+	aT = m.G2
+	A = *(*int32)(unsafe.Add(a, uint32(aT)))
+	*(*int32)(unsafe.Add(a, uint32(A))) = x
+	*(*int32)(unsafe.Add(a, uint32(A)+4)) = e
+	*(*int32)(unsafe.Add(a, uint32(A)+8)) = y
+	aU = m.G2
+	aV = m.G2
+	aW = *(*int32)(unsafe.Add(a, uint32(aV)))
+	*(*int32)(unsafe.Add(a, uint32(aU))) = aW + 12
+	goto e
+z:
+	ap = m.G2
+	aq = m.G2
+	ar = *(*int32)(unsafe.Add(a, uint32(aq)))
+	*(*int32)(unsafe.Add(a, uint32(ap))) = ar - 4
+	as = m.G2
+	at = *(*int32)(unsafe.Add(a, uint32(as)))
+	au = *(*int32)(unsafe.Add(a, uint32(at)))
+	j = au
+	goto A
+B:
+	aw = m.G0
+	L = aw - 16
+	m.G0 = L
+	e = L
+	goto C
+D:
+	m.StepsLeft = b - 1
+	ay = Fn4591(m, i)
+	a = m.M
+	b = m.StepsLeft
+	az = m.G1
+	if az == 1 {
+		x = i
+		y = v
+		z = 0
+		goto c
+	}
+	f = ay
+	goto E
+F:
+	k = v
+	goto G
+H:
+	if k != 0 {
+		aE = *(*int32)(unsafe.Add(a, _consts[48]))
+		n = aE
+		goto I
+	}
+	if 3 <= uint32(f) {
+		goto R
+	}
+S:
+	m.G0 = e + 16
+	goto e
+R:
+	m.StepsLeft = b - 1
+	l = Fn4598(m, f)
+	a = m.M
+	b = m.StepsLeft
+	aC = *(*int32)(unsafe.Add(a, uint32(l+12)))
+	if aC != 1 {
+		o = l
+		goto d
+	}
+	m.StepsLeft = b - 1
+	aD = Fn4588(m, l)
+	a = m.M
+	b = m.StepsLeft
+	if aD != 0 {
+		o = l
+		goto d
+	}
+	goto S
+J:
+	m.StepsLeft = b - 1
+	Fn5066(m, n, 25186992, 0)
+	a = m.M
+	b = m.StepsLeft
+	O = 1
+	aG = m.G1
+	if aG == O {
+		x = n
+		y = k
+		z = O
+		goto c
+	}
+	goto K
+L:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+M:
+	aJ = *(*int32)(unsafe.Add(a, uint32(o+4)))
+	*(*int32)(unsafe.Add(a, uint32(e))) = aJ
+	aK = *(*int32)(unsafe.Add(a, _consts[74]))
+	w = aK
+	goto N
+O:
+	m.StepsLeft = b - 1
+	Fn5066(m, w, 25205985, e)
+	a = m.M
+	b = m.StepsLeft
+	aM = m.G1
+	if aM == 1 {
+		x = w
+		y = k
+		z = 2
+		goto c
+	}
+	goto P
+Q:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+l:
+	P = d + 16
+	aZ = int32(*(*uint8)(unsafe.Add(a, uint32(d)+1)))
+	if aZ&32 != 0 {
+		goto T
+	}
+	B = P
+U:
+	a1 = *(*int32)(unsafe.Add(a, uint32(d+12)))
+	p = B + a1
+	q = B
+	goto m
+T:
+	a0 = *(*int32)(unsafe.Add(a, uint32(P)))
+	B = a0
+	goto U
+n:
+	C = 1
+	m.StepsLeft = b - 1
+	a3 = Fn8706(m, q, p, 0, C)
+	a = m.M
+	b = m.StepsLeft
+	a4 = m.G1
+	if a4 == C {
+		E = p
+		F = q
+		G = C
+		goto b
+	}
+	c = a3
+	goto o
+p:
+	D = q
+	goto q
+r:
+	if D != 0 {
+		g = c
+		goto a
+	}
+	if c&3 != 0 {
+		g = c
+		goto a
+	}
+	a7 = *(*int32)(unsafe.Add(a, uint32(c)))
+	if a7&31 != 4 {
+		g = c
+		goto a
+	}
+	bm = *(*float64)(unsafe.Add(a, uint32(c+12)))
+	if base.F64_eq(bm, float64(0)) != 0 {
+		g = c
+		goto a
+	}
+	a8 = *(*int32)(unsafe.Add(a, _consts[75]))
+	r = a8
+	goto s
+t:
+	m.StepsLeft = b - 1
+	Fn5066(m, r, 25166574, 0)
+	a = m.M
+	b = m.StepsLeft
+	ba = m.G1
+	if ba == 1 {
+		E = r
+		F = D
+		G = 2
+		goto b
+	}
+	goto u
+v:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+w:
+	m.StepsLeft = b
+	return g
+}
+func Fn8780(m *base.Module, l0 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -38824,7 +35432,7 @@ z:
 	goto A
 B:
 	m.StepsLeft = c - 1
-	aG = Fn9607(m, i, u, j)
+	aG = Fn9622(m, i, u, j)
 	a = m.M
 	c = m.StepsLeft
 	aH = m.G1
@@ -38837,7 +35445,7 @@ B:
 	goto C
 D:
 	m.StepsLeft = c - 1
-	Fn9587(m, k, i)
+	Fn9602(m, k, i)
 	a = m.M
 	c = m.StepsLeft
 	G = 1
@@ -38855,12 +35463,12 @@ o:
 	m.StepsLeft = c
 	return f
 q:
-	aX = *(*int32)(unsafe.Add(a, _consts[49]))
+	aX = *(*int32)(unsafe.Add(a, _consts[48]))
 	x = aX
 	goto r
 s:
 	m.StepsLeft = c - 1
-	Fn5051(m, x, 25300172, 0)
+	Fn5066(m, x, 25300289, 0)
 	a = m.M
 	c = m.StepsLeft
 	P = 1
@@ -38878,178 +35486,551 @@ u:
 	for {
 	}
 }
-func Fn8768(m *base.Module, l0 int32) int32 {
+func Fn8801(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
 	a := m.M
-	var t, u, v, w, x, y, z, c, A, B, C, D, E, F, G, i int32
-	var H, d, I, J, j, K, k, L, l, n, g, N, o, e, O, p int32
-	var f, P, h, Q, q, r, R, S, T, U, V, W, X, s, Y, Z int32
-	var aa, ab, ac int32
-	t = m.G1
-	if t == 2 {
-		goto b
+	var af, aF, aG, aH, aI, aJ, A, aK, aL, aM, k, B, ag, aN, aO, aP int32
+	var aQ, aR, aS, aT, l, aU, aV, n, o, p, aW, ah, C, aX, aY, g int32
+	var aZ, D, a0, a1, q, a2, r, a3, a4, a5, a6, a7, h, a8, a9, ba int32
+	var bb, bc, c, d, E, F, G, bd, be, bf, bg, bh, bi, bj, s, bk int32
+	var ai, bl, bm, H, bn, t, bo, bp, aj, I, bq, J, ak, al, u, v int32
+	var K, w, am, an, br, bs, ao, bt, ap, L, bu, bv, bw, N, x, bx int32
+	var by, bz, aq, O, bA, P, Q, R, S, T, U, bB, bC, bD, bE, bF int32
+	var bG, i, bH, bI, bJ, ar, as, bK, f, at, bL, au, bM, V, bN, bO int32
+	var bP, bQ, bR, W, bS, bT, bU, j, av, aw, bV, bW, bX, bY, bZ, b0 int32
+	var b1, ax, b2, ay, b3, y, z, b4, az, X, b5, b6, e, b7, Y, aA int32
+	var b8, aB, aC, b9, ca, cb, cc, cd, ce, Z, cf, cg, ch, aD, ci, aE int32
+	var aa, cj, ab, ac, ad, ck, cl, cm, cn, co, cp, ae, cq, cr, cs int32
+	af = 0
+	aF = m.G1
+	if aF == 2 {
+		goto g
 	}
-	c = l0
-c:
-	A = m.G1
-	if A == 2 {
-		goto d
-	}
-	i = 0
-e:
-	H = m.G1
-	if H == 0 {
-		goto f
-	}
-	h = c
-g:
-	Q = m.G1
-	q = 0
-	if base.B2i32(Q == q)|base.B2i32(i == q) != 0 {
-		goto h
-	}
-i:
-	S = m.G1
-	if S == 0 {
-		goto j
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-b:
-	u = m.G2
-	v = m.G2
-	w = *(*int32)(unsafe.Add(a, uint32(v)))
-	*(*int32)(unsafe.Add(a, uint32(u))) = w - 4
-	x = m.G2
-	y = *(*int32)(unsafe.Add(a, uint32(x)))
-	z = *(*int32)(unsafe.Add(a, uint32(y)))
-	c = z
-	goto c
-k:
-	T = m.G2
-	U = *(*int32)(unsafe.Add(a, uint32(T)))
-	*(*int32)(unsafe.Add(a, uint32(U))) = r
-	V = m.G2
-	W = m.G2
-	X = *(*int32)(unsafe.Add(a, uint32(W)))
-	s = 4
-	*(*int32)(unsafe.Add(a, uint32(V))) = X + s
-	Y = m.G2
-	Z = *(*int32)(unsafe.Add(a, uint32(Y)))
-	*(*int32)(unsafe.Add(a, uint32(Z))) = h
-	aa = m.G2
-	ab = m.G2
-	ac = *(*int32)(unsafe.Add(a, uint32(ab)))
-	*(*int32)(unsafe.Add(a, uint32(aa))) = ac + s
-	m.StepsLeft = b
-	return 0
-d:
-	B = m.G2
-	C = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(C)))
-	*(*int32)(unsafe.Add(a, uint32(B))) = D - 4
-	E = m.G2
-	F = *(*int32)(unsafe.Add(a, uint32(E)))
-	G = *(*int32)(unsafe.Add(a, uint32(F)))
-	i = G
-	goto e
-f:
-	d = 2
-	if c == d {
-		f = d
-		goto a
-	}
-	I = *(*int32)(unsafe.Add(a, uint32(c+16)))
-	if I == 0 {
-		goto l
-	}
-	J = *(*int32)(unsafe.Add(a, uint32(c)))
-	j = J & 8192
-	if j != 0 {
-		goto m
-	}
-	k = c + 36
-n:
-	L = *(*int32)(unsafe.Add(a, uint32(k)))
-	if L == -1 {
-		f = d
-		goto a
-	}
-	l = *(*int32)(unsafe.Add(a, uint32(c+28)))
-	n = l
-	g = l<<2 - 4
-o:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if j != 0 {
-		goto p
-	}
-	o = c + 36
-q:
-	e = n - 1
-	if 0 < e {
-		goto r
-	}
-s:
-	if e < 0 {
-		f = d
-		goto a
-	}
-	if e != 0 {
-		goto t
-	}
-	p = 0
-u:
-	f = p
-a:
-	m.StepsLeft = b
-	return f
-l:
-	P = *(*int32)(unsafe.Add(a, _consts[49]))
-	h = P
-	goto g
-m:
-	K = *(*int32)(unsafe.Add(a, uint32(c+44)))
-	k = K
-	goto n
-p:
-	N = *(*int32)(unsafe.Add(a, uint32(c+44)))
-	o = N
-	goto q
-r:
-	O = *(*int32)(unsafe.Add(a, uint32(o+g)))
-	if O == -1 {
-		n = e
-		g = g - 4
-		goto o
-	}
-	goto s
-t:
-	p = 6
-	goto u
+	k = l0
+	B = l1
+	ag = af
 h:
-	r = 0
-	m.StepsLeft = b - 1
-	Fn5051(m, h, 25300172, r)
-	a = m.M
-	b = m.StepsLeft
-	R = m.G1
-	if R == 1 {
+	aN = m.G1
+	if aN == 2 {
+		goto i
+	}
+	l = af
+j:
+	aU = m.G1
+	if aU == 0 {
 		goto k
 	}
-	goto i
-j:
+	o = B
+	p = ag
+l:
+	aW = m.G1
+	ah = 0
+	if base.B2i32(aW == ah)|base.B2i32(l == ah) != 0 {
+		goto m
+	}
+	g = o
+n:
+	aZ = m.G1
+	if aZ != 0 {
+		goto o
+	}
+	D = base.B2i32(0 <= g)
+p:
+	a0 = m.G1
+	if a0 == 0 {
+		goto q
+	}
+	q = D
+r:
+	a2 = m.G1
+	if base.B2i32(a2 == 0)|base.B2i32(l == 1) != 0 {
+		goto s
+	}
+	f = g
+t:
+	at = 1
+	bL = m.G1
+	au = 0
+	if base.B2i32(bL == au)&base.B2i32(au <= f+1073741824) != 0 {
+		aa = f<<(uint(at)%32) | at
+		goto c
+	}
+	bM = m.G1
+	if base.B2i32(bM == 0)|base.B2i32(l == 2) != 0 {
+		goto u
+	}
+	aE = f
+v:
+	aa = aE
+c:
+	cj = m.G1
+	if cj == 0 {
+		goto w
+	}
 	base.Wasm_trap_unreachable()
 	for {
 	}
+g:
+	aG = m.G2
+	aH = m.G2
+	aI = *(*int32)(unsafe.Add(a, uint32(aH)))
+	*(*int32)(unsafe.Add(a, uint32(aG))) = aI - 12
+	aJ = m.G2
+	A = *(*int32)(unsafe.Add(a, uint32(aJ)))
+	aK = *(*int32)(unsafe.Add(a, uint32(A)))
+	aL = *(*int32)(unsafe.Add(a, uint32(A)+8))
+	aM = *(*int32)(unsafe.Add(a, uint32(A)+4))
+	k = aK
+	B = aM
+	ag = aL
+	goto h
+a:
+	ck = m.G2
+	cl = *(*int32)(unsafe.Add(a, uint32(ck)))
+	*(*int32)(unsafe.Add(a, uint32(cl))) = ad
+	cm = m.G2
+	cn = m.G2
+	co = *(*int32)(unsafe.Add(a, uint32(cn)))
+	*(*int32)(unsafe.Add(a, uint32(cm))) = co + 4
+	cp = m.G2
+	ae = *(*int32)(unsafe.Add(a, uint32(cp)))
+	*(*int32)(unsafe.Add(a, uint32(ae))) = ab
+	*(*int32)(unsafe.Add(a, uint32(ae)+4)) = ac
+	*(*int32)(unsafe.Add(a, uint32(ae)+8)) = p
+	cq = m.G2
+	cr = m.G2
+	cs = *(*int32)(unsafe.Add(a, uint32(cr)))
+	*(*int32)(unsafe.Add(a, uint32(cq))) = cs + 12
+	m.StepsLeft = b
+	return 0
+i:
+	aO = m.G2
+	aP = m.G2
+	aQ = *(*int32)(unsafe.Add(a, uint32(aP)))
+	*(*int32)(unsafe.Add(a, uint32(aO))) = aQ - 4
+	aR = m.G2
+	aS = *(*int32)(unsafe.Add(a, uint32(aR)))
+	aT = *(*int32)(unsafe.Add(a, uint32(aS)))
+	l = aT
+	goto j
+k:
+	aV = m.G0
+	n = aV - 16
+	m.G0 = n
+	*(*int32)(unsafe.Add(a, uint32(n)+12)) = B
+	o = n + 12
+	p = n
+	goto l
+m:
+	C = 0
+	m.StepsLeft = b - 1
+	aX = Fn8802(m, k, o, C, C)
+	a = m.M
+	b = m.StepsLeft
+	aY = m.G1
+	if aY == 1 {
+		ab = k
+		ac = o
+		ad = C
+		goto a
+	}
+	g = aX
+	goto n
+o:
+	D = k
+	goto p
+q:
+	if D == 0 {
+		aa = 2
+		goto c
+	}
+	a1 = *(*int32)(unsafe.Add(a, uint32(p)+12))
+	q = a1
+	goto r
+s:
+	r = 0
+	a3 = m.G1
+	if a3 == 2 {
+		goto x
+	}
+	c = q
+	d = g
+	E = r
+	F = r
+	G = r
+y:
+	bd = m.G1
+	if bd == 2 {
+		goto z
+	}
+	s = r
+A:
+	bk = m.G1
+	ai = 0
+	if base.B2i32(bk == ai)|base.B2i32(s == ai) != 0 {
+		goto B
+	}
+	H = E
+C:
+	bn = m.G1
+	if bn != 0 {
+		goto D
+	}
+	t = base.B2i32(d < 0)
+E:
+	bo = m.G1
+	bp = m.G1
+	if bp != 0 {
+		goto F
+	}
+	if t != 0 {
+		O = d
+		goto d
+	}
+	if H != 0 {
+		O = d
+		goto d
+	}
+	aj = c + 16
+	I = *(*int32)(unsafe.Add(a, uint32(c)))
+	if I&8192 != 0 {
+		goto G
+	}
+	J = aj
+H:
+	ak = 127
+	al = int32(uint32(I)>>22) & ak
+	u = al
+	v = J
+	K = I
+	w = d + J
+	am = base.B2i32(al != ak)
+I:
+	if am != 0 {
+		goto J
+	}
+	an = 1
+K:
+	if an != 0 {
+		goto L
+	}
+	L = u
+M:
+	bu = m.G1
+	if bu == 0 {
+		goto N
+	}
+	N = c
+	x = L
+O:
+	bx = m.G1
+	if base.B2i32(bx == 0)|base.B2i32(s == 2) != 0 {
+		goto P
+	}
+	aq = x
+Q:
+	O = aq
+d:
+	bA = m.G1
+	if bA == 0 {
+		goto R
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+e:
+	as = 1
+	bK = m.G1
+	if bK == as {
+		ab = q
+		ac = g
+		ad = as
+		goto a
+	}
+	f = ar
+	goto t
+x:
+	a4 = m.G2
+	a5 = m.G2
+	a6 = *(*int32)(unsafe.Add(a, uint32(a5)))
+	*(*int32)(unsafe.Add(a, uint32(a4))) = a6 - 20
+	a7 = m.G2
+	h = *(*int32)(unsafe.Add(a, uint32(a7)))
+	a8 = *(*int32)(unsafe.Add(a, uint32(h)))
+	a9 = *(*int32)(unsafe.Add(a, uint32(h)+8))
+	ba = *(*int32)(unsafe.Add(a, uint32(h)+12))
+	bb = *(*int32)(unsafe.Add(a, uint32(h)+16))
+	bc = *(*int32)(unsafe.Add(a, uint32(h)+4))
+	c = a8
+	d = bc
+	E = a9
+	F = ba
+	G = bb
+	goto y
+b:
+	bB = m.G2
+	bC = *(*int32)(unsafe.Add(a, uint32(bB)))
+	*(*int32)(unsafe.Add(a, uint32(bC))) = U
+	bD = m.G2
+	bE = m.G2
+	bF = *(*int32)(unsafe.Add(a, uint32(bE)))
+	*(*int32)(unsafe.Add(a, uint32(bD))) = bF + 4
+	bG = m.G2
+	i = *(*int32)(unsafe.Add(a, uint32(bG)))
+	*(*int32)(unsafe.Add(a, uint32(i))) = P
+	*(*int32)(unsafe.Add(a, uint32(i)+4)) = Q
+	*(*int32)(unsafe.Add(a, uint32(i)+8)) = R
+	*(*int32)(unsafe.Add(a, uint32(i)+12)) = S
+	*(*int32)(unsafe.Add(a, uint32(i)+16)) = T
+	bH = m.G2
+	bI = m.G2
+	bJ = *(*int32)(unsafe.Add(a, uint32(bI)))
+	*(*int32)(unsafe.Add(a, uint32(bH))) = bJ + 20
+	ar = 0
+	goto e
+z:
+	be = m.G2
+	bf = m.G2
+	bg = *(*int32)(unsafe.Add(a, uint32(bf)))
+	*(*int32)(unsafe.Add(a, uint32(be))) = bg - 4
+	bh = m.G2
+	bi = *(*int32)(unsafe.Add(a, uint32(bh)))
+	bj = *(*int32)(unsafe.Add(a, uint32(bi)))
+	s = bj
+	goto A
+B:
+	m.StepsLeft = b - 1
+	bl = Fn9595(m, c)
+	a = m.M
+	b = m.StepsLeft
+	bm = m.G1
+	if bm == 1 {
+		P = c
+		Q = d
+		R = E
+		S = F
+		T = G
+		U = 0
+		goto b
+	}
+	H = bl
+	goto C
+D:
+	t = F
+	goto E
+F:
+	u = d
+	v = H
+	K = t
+	w = G
+	am = t
+	goto I
+G:
+	bq = *(*int32)(unsafe.Add(a, uint32(aj)))
+	J = bq
+	goto H
+J:
+	an = bo
+	goto K
+L:
+	br = m.G1
+	if base.B2i32(br == 0)|base.B2i32(s == 1) != 0 {
+		goto S
+	}
+	ap = u
+T:
+	L = ap
+	goto M
+S:
+	m.StepsLeft = b - 1
+	bs = Fn4591(m, c)
+	a = m.M
+	b = m.StepsLeft
+	ao = 1
+	bt = m.G1
+	if bt == ao {
+		P = c
+		Q = u
+		R = v
+		S = K
+		T = w
+		U = ao
+		goto b
+	}
+	ap = bs
+	goto T
+N:
+	m.StepsLeft = b - 1
+	bv = Fn4598(m, L)
+	a = m.M
+	b = m.StepsLeft
+	bw = *(*int32)(unsafe.Add(a, uint32(c)))
+	N = bw & 3145728
+	x = bv
+	goto O
+P:
+	m.StepsLeft = b - 1
+	by = Fn9592(m, v, w, x, N)
+	a = m.M
+	b = m.StepsLeft
+	bz = m.G1
+	if bz == 1 {
+		P = N
+		Q = x
+		R = v
+		S = K
+		T = w
+		U = 2
+		goto b
+	}
+	aq = by
+	goto Q
+R:
+	ar = O
+	goto e
+u:
+	V = 0
+	bN = m.G1
+	if bN == 2 {
+		goto U
+	}
+	j = f
+	av = V
+	aw = V
+V:
+	bV = m.G1
+	if bV == 2 {
+		goto W
+	}
+	ax = V
+X:
+	b2 = m.G1
+	if b2 == 0 {
+		goto Y
+	}
+	y = av
+	z = aw
+Z:
+	b4 = m.G1
+	az = 0
+	if base.B2i32(b4 == az)|base.B2i32(ax == az) != 0 {
+		goto aa
+	}
+	e = y
+ab:
+	b7 = m.G1
+	if b7 == 0 {
+		goto ac
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+f:
+	ci = m.G1
+	if ci == 1 {
+		ab = q
+		ac = f
+		ad = 2
+		goto a
+	}
+	aE = aD
+	goto v
+U:
+	bO = m.G2
+	bP = m.G2
+	bQ = *(*int32)(unsafe.Add(a, uint32(bP)))
+	*(*int32)(unsafe.Add(a, uint32(bO))) = bQ - 12
+	bR = m.G2
+	W = *(*int32)(unsafe.Add(a, uint32(bR)))
+	bS = *(*int32)(unsafe.Add(a, uint32(W)))
+	bT = *(*int32)(unsafe.Add(a, uint32(W)+4))
+	bU = *(*int32)(unsafe.Add(a, uint32(W)+8))
+	j = bS
+	av = bT
+	aw = bU
+	goto V
+ad:
+	b9 = m.G2
+	ca = *(*int32)(unsafe.Add(a, uint32(b9)))
+	*(*int32)(unsafe.Add(a, uint32(ca))) = 0
+	cb = m.G2
+	cc = m.G2
+	cd = *(*int32)(unsafe.Add(a, uint32(cc)))
+	*(*int32)(unsafe.Add(a, uint32(cb))) = cd + 4
+	ce = m.G2
+	Z = *(*int32)(unsafe.Add(a, uint32(ce)))
+	*(*int32)(unsafe.Add(a, uint32(Z))) = j
+	*(*int32)(unsafe.Add(a, uint32(Z)+4)) = y
+	*(*int32)(unsafe.Add(a, uint32(Z)+8)) = z
+	cf = m.G2
+	cg = m.G2
+	ch = *(*int32)(unsafe.Add(a, uint32(cg)))
+	*(*int32)(unsafe.Add(a, uint32(cf))) = ch + 12
+	aD = 0
+	goto f
+W:
+	bW = m.G2
+	bX = m.G2
+	bY = *(*int32)(unsafe.Add(a, uint32(bX)))
+	*(*int32)(unsafe.Add(a, uint32(bW))) = bY - 4
+	bZ = m.G2
+	b0 = *(*int32)(unsafe.Add(a, uint32(bZ)))
+	b1 = *(*int32)(unsafe.Add(a, uint32(b0)))
+	ax = b1
+	goto X
+Y:
+	ay = j >> 31
+	b3 = *(*int32)(unsafe.Add(a, _consts[8]))
+	y = b3
+	z = ay ^ j - ay
+	goto Z
+aa:
+	X = 1
+	m.StepsLeft = b - 1
+	b5 = Fn4204(m, y, X, X)
+	a = m.M
+	b = m.StepsLeft
+	b6 = m.G1
+	if b6 == X {
+		goto ad
+	}
+	e = b5
+	goto ab
+ac:
+	Y = *(*int32)(unsafe.Add(a, uint32(e)))
+	if Y&16384 != 0 {
+		goto ae
+	}
+	b8 = *(*int32)(unsafe.Add(a, uint32(e+16)))
+	*(*int32)(unsafe.Add(a, uint32(b8))) = z
+	aB = Y
+	aC = 1
+af:
+	*(*int32)(unsafe.Add(a, uint32(e+12))) = aC
+	if j < 0 {
+		goto ag
+	}
+ah:
+	aD = e
+	goto f
+ae:
+	aA = Y&-16744449 | 32768
+	*(*int32)(unsafe.Add(a, uint32(e))) = aA
+	aB = aA
+	aC = z
+	goto af
+ag:
+	*(*int32)(unsafe.Add(a, uint32(e))) = aB & -8193
+	goto ah
+w:
+	m.G0 = p + 16
+	m.StepsLeft = b
+	return aa
 }
-func Fn8802(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn8817(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -39176,7 +36157,7 @@ k:
 	goto l
 m:
 	ax = m.G0
-	f = *(*int32)(unsafe.Add(a, _consts[37]))
+	f = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(ax-16)+12)) = f
 	ay = *(*int32)(unsafe.Add(a, uint32(f+8)))
 	d = ay
@@ -39411,7 +36392,7 @@ K:
 	goto L
 M:
 	m.StepsLeft = b - 1
-	bb = Fn9607(m, n, A, o)
+	bb = Fn9622(m, n, A, o)
 	a = m.M
 	b = m.StepsLeft
 	bc = m.G1
@@ -39424,7 +36405,7 @@ M:
 	goto N
 O:
 	m.StepsLeft = b - 1
-	Fn9587(m, p, n)
+	Fn9602(m, p, n)
 	a = m.M
 	b = m.StepsLeft
 	U = 1
@@ -39442,12 +36423,12 @@ s:
 	m.StepsLeft = b
 	return i
 u:
-	bs = *(*int32)(unsafe.Add(a, _consts[49]))
+	bs = *(*int32)(unsafe.Add(a, _consts[48]))
 	D = bs
 	goto v
 w:
 	m.StepsLeft = b - 1
-	Fn5051(m, D, 25300172, 0)
+	Fn5066(m, D, 25300289, 0)
 	a = m.M
 	b = m.StepsLeft
 	ac = 1
@@ -39465,1046 +36446,7 @@ y:
 	for {
 	}
 }
-func Fn8822(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var C, ah, ai, aj, ak, al, D, am, an, d, E, ao, ap, aq, ar, as int32
-	var at, au, g, av, aw, h, ax, i, F, G, H, ay, I, s, az, j int32
-	var t, aA, J, K, aB, aC, k, L, aD, N, aE, O, l, n, aF, P int32
-	var aG, aH, aI, aJ, aK, Q, aL, aM, o, R, aN, aO, aP, aQ, aR, aS int32
-	var aT, S, aU, aV, u, aW, T, aX, aY, U, aZ, a0, a1, a2, a3, a4 int32
-	var a5, V, a6, a7, a8, W, X, a9, p, ba, e, bb, bc, bd, be, bf int32
-	var q, bg, bh, bi, bj, f, Y, Z, aa, bk, bl, bm, bn, bo, bp, bq int32
-	var ab, br, bs, v, w, ac, c, x, ad, ae, bt, bu, y, bv, af, bw int32
-	var bx, by, bz, bA, bB, bC, bD, bE, bF, r, bG, bH, bI, bJ, bK, z int32
-	var A, B, bL, bM, bN, bO, bP, bQ, ag, bR, bS, bT int32
-	_ = bw
-	C = 0
-	ah = m.G1
-	if ah == 2 {
-		goto e
-	}
-	d = l0
-	E = C
-f:
-	ao = m.G1
-	if ao == 2 {
-		goto g
-	}
-	g = C
-h:
-	av = m.G1
-	if av == 0 {
-		goto i
-	}
-	h = E
-j:
-	ax = m.G1
-	if ax == 0 {
-		goto k
-	}
-	j = d
-	t = h
-l:
-	aA = m.G1
-	J = 0
-	if base.B2i32(aA == J)|base.B2i32(g == J) != 0 {
-		goto m
-	}
-n:
-	aC = m.G1
-	if aC == 0 {
-		goto o
-	}
-	k = j
-	L = t
-p:
-	aD = m.G1
-	if aD == 0 {
-		goto q
-	}
-	l = k
-	n = L
-r:
-	aF = m.G1
-	if base.B2i32(aF == 0)|base.B2i32(g == 1) != 0 {
-		goto s
-	}
-	p = n
-t:
-	ba = m.G1
-	if base.B2i32(ba == 0)|base.B2i32(g == 2) != 0 {
-		goto u
-	}
-v:
-	bK = m.G1
-	if bK == 0 {
-		goto w
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-e:
-	ai = m.G2
-	aj = m.G2
-	ak = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(ai))) = ak - 8
-	al = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(al)))
-	am = *(*int32)(unsafe.Add(a, uint32(D)))
-	an = *(*int32)(unsafe.Add(a, uint32(D)+4))
-	d = am
-	E = an
-	goto f
-a:
-	bL = m.G2
-	bM = *(*int32)(unsafe.Add(a, uint32(bL)))
-	*(*int32)(unsafe.Add(a, uint32(bM))) = B
-	bN = m.G2
-	bO = m.G2
-	bP = *(*int32)(unsafe.Add(a, uint32(bO)))
-	*(*int32)(unsafe.Add(a, uint32(bN))) = bP + 4
-	bQ = m.G2
-	ag = *(*int32)(unsafe.Add(a, uint32(bQ)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = z
-	*(*int32)(unsafe.Add(a, uint32(ag)+4)) = A
-	bR = m.G2
-	bS = m.G2
-	bT = *(*int32)(unsafe.Add(a, uint32(bS)))
-	*(*int32)(unsafe.Add(a, uint32(bR))) = bT + 8
-	m.StepsLeft = b
-	return 0
-g:
-	ap = m.G2
-	aq = m.G2
-	ar = *(*int32)(unsafe.Add(a, uint32(aq)))
-	*(*int32)(unsafe.Add(a, uint32(ap))) = ar - 4
-	as = m.G2
-	at = *(*int32)(unsafe.Add(a, uint32(as)))
-	au = *(*int32)(unsafe.Add(a, uint32(at)))
-	g = au
-	goto h
-i:
-	aw = int32(*(*uint8)(unsafe.Add(a, uint32(d)+2)))
-	h = base.B2i32(aw&2 == 0)
-	goto j
-k:
-	if h != 0 {
-		s = h
-		goto b
-	}
-	i = *(*int32)(unsafe.Add(a, uint32(d+12)))
-	if i == 0 {
-		s = i
-		goto b
-	}
-	F = i + 16
-	G = int32(*(*uint8)(unsafe.Add(a, uint32(i)+1)))
-	H = base.B2i32(G&32 == 0)
-	if G&32 == 0 {
-		goto x
-	}
-	ay = *(*int32)(unsafe.Add(a, uint32(F)))
-	I = ay
-y:
-	if I != 0 {
-		k = d
-		L = H
-		goto p
-	}
-	s = H
-b:
-	az = *(*int32)(unsafe.Add(a, _consts[49]))
-	j = az
-	t = s
-	goto l
-x:
-	I = F
-	goto y
-m:
-	K = 0
-	m.StepsLeft = b - 1
-	Fn5051(m, j, 25221526, K)
-	a = m.M
-	b = m.StepsLeft
-	aB = m.G1
-	if aB == 1 {
-		z = j
-		A = t
-		B = K
-		goto a
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	N = *(*int32)(unsafe.Add(a, uint32(k+88)))
-	if N == 0 {
-		goto z
-	}
-	aE = *(*int32)(unsafe.Add(a, uint32(N+12)))
-	O = aE
-A:
-	l = k + 20
-	n = O
-	goto r
-z:
-	O = 0
-	goto A
-s:
-	P = 0
-	aG = m.G1
-	if aG == 2 {
-		goto B
-	}
-	o = n
-	R = P
-C:
-	aN = m.G1
-	if aN == 2 {
-		goto D
-	}
-	S = P
-E:
-	aU = m.G1
-	if aU == 0 {
-		goto F
-	}
-	u = R
-G:
-	aW = m.G1
-	T = 0
-	if base.B2i32(aW == T)|base.B2i32(S == T) != 0 {
-		goto H
-	}
-	U = o
-I:
-	aZ = m.G1
-	if aZ == 0 {
-		goto J
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	X = 1
-	a9 = m.G1
-	if a9 == X {
-		z = l
-		A = n
-		B = X
-		goto a
-	}
-	p = W
-	goto t
-B:
-	aH = m.G2
-	aI = m.G2
-	aJ = *(*int32)(unsafe.Add(a, uint32(aI)))
-	*(*int32)(unsafe.Add(a, uint32(aH))) = aJ - 8
-	aK = m.G2
-	Q = *(*int32)(unsafe.Add(a, uint32(aK)))
-	aL = *(*int32)(unsafe.Add(a, uint32(Q)))
-	aM = *(*int32)(unsafe.Add(a, uint32(Q)+4))
-	o = aL
-	R = aM
-	goto C
-K:
-	a0 = m.G2
-	a1 = *(*int32)(unsafe.Add(a, uint32(a0)))
-	*(*int32)(unsafe.Add(a, uint32(a1))) = 0
-	a2 = m.G2
-	a3 = m.G2
-	a4 = *(*int32)(unsafe.Add(a, uint32(a3)))
-	*(*int32)(unsafe.Add(a, uint32(a2))) = a4 + 4
-	a5 = m.G2
-	V = *(*int32)(unsafe.Add(a, uint32(a5)))
-	*(*int32)(unsafe.Add(a, uint32(V))) = o
-	*(*int32)(unsafe.Add(a, uint32(V)+4)) = u
-	a6 = m.G2
-	a7 = m.G2
-	a8 = *(*int32)(unsafe.Add(a, uint32(a7)))
-	*(*int32)(unsafe.Add(a, uint32(a6))) = a8 + 8
-	W = 0
-	goto c
-D:
-	aO = m.G2
-	aP = m.G2
-	aQ = *(*int32)(unsafe.Add(a, uint32(aP)))
-	*(*int32)(unsafe.Add(a, uint32(aO))) = aQ - 4
-	aR = m.G2
-	aS = *(*int32)(unsafe.Add(a, uint32(aR)))
-	aT = *(*int32)(unsafe.Add(a, uint32(aS)))
-	S = aT
-	goto E
-F:
-	aV = *(*int32)(unsafe.Add(a, _consts[24]))
-	u = aV
-	goto G
-H:
-	m.StepsLeft = b - 1
-	aX = Fn3979(m, u, o)
-	a = m.M
-	b = m.StepsLeft
-	aY = m.G1
-	if aY == 1 {
-		goto K
-	}
-	U = aX
-	goto I
-J:
-	W = U
-	goto c
-u:
-	e = 0
-	bb = m.G1
-	if bb == 2 {
-		goto L
-	}
-	f = l
-	Y = e
-	Z = e
-	aa = e
-M:
-	bk = m.G1
-	if bk == 2 {
-		goto N
-	}
-	ab = e
-O:
-	br = m.G1
-	if br == 0 {
-		goto P
-	}
-	c = Y
-	x = Z
-	ad = aa
-	ae = e
-Q:
-	bt = m.G1
-	if bt == 0 {
-		goto R
-	}
-	y = f
-S:
-	bv = m.G1
-	af = 0
-	if base.B2i32(bv == af)|base.B2i32(ab == af) != 0 {
-		goto T
-	}
-U:
-	by = m.G1
-	if by != 0 {
-	}
-V:
-	bz = m.G1
-	if bz == 0 {
-		goto W
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-d:
-	bJ = m.G1
-	if bJ == 1 {
-		z = l
-		A = p
-		B = 2
-		goto a
-	}
-	goto v
-L:
-	bc = m.G2
-	bd = m.G2
-	be = *(*int32)(unsafe.Add(a, uint32(bd)))
-	*(*int32)(unsafe.Add(a, uint32(bc))) = be - 16
-	bf = m.G2
-	q = *(*int32)(unsafe.Add(a, uint32(bf)))
-	bg = *(*int32)(unsafe.Add(a, uint32(q)))
-	bh = *(*int32)(unsafe.Add(a, uint32(q)+4))
-	bi = *(*int32)(unsafe.Add(a, uint32(q)+8))
-	bj = *(*int32)(unsafe.Add(a, uint32(q)+12))
-	f = bg
-	Y = bh
-	Z = bj
-	aa = bi
-	goto M
-X:
-	bA = m.G2
-	bB = *(*int32)(unsafe.Add(a, uint32(bA)))
-	*(*int32)(unsafe.Add(a, uint32(bB))) = 0
-	bC = m.G2
-	bD = m.G2
-	bE = *(*int32)(unsafe.Add(a, uint32(bD)))
-	*(*int32)(unsafe.Add(a, uint32(bC))) = bE + 4
-	bF = m.G2
-	r = *(*int32)(unsafe.Add(a, uint32(bF)))
-	*(*int32)(unsafe.Add(a, uint32(r))) = y
-	*(*int32)(unsafe.Add(a, uint32(r)+4)) = c
-	*(*int32)(unsafe.Add(a, uint32(r)+8)) = ad
-	*(*int32)(unsafe.Add(a, uint32(r)+12)) = x
-	bG = m.G2
-	bH = m.G2
-	bI = *(*int32)(unsafe.Add(a, uint32(bH)))
-	*(*int32)(unsafe.Add(a, uint32(bG))) = bI + 16
-	goto d
-N:
-	bl = m.G2
-	bm = m.G2
-	bn = *(*int32)(unsafe.Add(a, uint32(bm)))
-	*(*int32)(unsafe.Add(a, uint32(bl))) = bn - 4
-	bo = m.G2
-	bp = *(*int32)(unsafe.Add(a, uint32(bo)))
-	bq = *(*int32)(unsafe.Add(a, uint32(bp)))
-	ab = bq
-	goto O
-P:
-	bs = m.G0
-	v = bs - 32
-	m.G0 = v
-	w = 0
-	*(*int32)(unsafe.Add(a, uint32(v)+24)) = w
-	ac = *(*int32)(unsafe.Add(a, uint32(f+68)))
-	c = v
-	x = ac
-	ad = w
-	ae = base.B2i32(ac == w)
-	goto Q
-R:
-	if ae != 0 {
-		goto V
-	}
-	*(*int32)(unsafe.Add(a, uint32(c)+20)) = p
-	*(*int32)(unsafe.Add(a, uint32(c)+12)) = 4274
-	*(*int32)(unsafe.Add(a, uint32(c)+16)) = f
-	bu = *(*int32)(unsafe.Add(a, uint32(f+60)))
-	*(*int32)(unsafe.Add(a, uint32(c)+28)) = bu
-	y = c + 12
-	goto S
-T:
-	m.StepsLeft = b - 1
-	bw = Fn9420(m, x, 4281, y)
-	a = m.M
-	b = m.StepsLeft
-	bx = m.G1
-	if bx == 1 {
-		goto X
-	}
-	goto U
-W:
-	m.G0 = c + 32
-	goto d
-w:
-	m.StepsLeft = b
-	return p
-}
-func Fn8823(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var V, aH, aI, aJ, aK, aL, W, aM, aN, f, X, aO, aP, aQ, aR, aS int32
-	var aT, aU, j, aV, aW, k, aX, l, Y, Z, aa, aY, ab, E, aZ, n int32
-	var F, a0, ac, ad, a1, a2, o, ae, a3, af, a4, ag, p, q, a5, r int32
-	var a6, a7, a8, a9, ba, s, bb, bc, bd, be, c, ah, G, g, bf, bg int32
-	var bh, bi, bj, bk, bl, t, bm, u, bn, bo, ai, v, w, bp, aj, bq int32
-	var br, d, bs, x, bt, bu, ak, y, z, bv, bw, al, bx, am, by, bz int32
-	var an, ao, ap, aq, ar, bA, as, at, au, av, bB, bC, H, bD, bE, bF int32
-	var I, J, K, L, N, bG, bH, bI, bJ, bK, bL, A, bM, bN, bO, aw int32
-	var ax, bP, B, bQ, h, bR, bS, bT, bU, bV, C, bW, bX, bY, bZ, i int32
-	var ay, az, aA, b0, b1, b2, b3, b4, b5, b6, aB, b7, b8, O, P, aC int32
-	var e, Q, aD, aE, b9, ca, R, cb, aF, cc, cd, ce, cf, cg, ch, ci int32
-	var cj, ck, cl, D, cm, cn, co, cp, cq, S, T, U, cr, cs, ct, cu int32
-	var cv, cw, aG, cx, cy, cz int32
-	_ = cc
-	V = 0
-	aH = m.G1
-	if aH == 2 {
-		goto g
-	}
-	f = l0
-	X = V
-h:
-	aO = m.G1
-	if aO == 2 {
-		goto i
-	}
-	j = V
-j:
-	aV = m.G1
-	if aV == 0 {
-		goto k
-	}
-	k = X
-l:
-	aX = m.G1
-	if aX == 0 {
-		goto m
-	}
-	n = f
-	F = k
-n:
-	a0 = m.G1
-	ac = 0
-	if base.B2i32(a0 == ac)|base.B2i32(j == ac) != 0 {
-		goto o
-	}
-p:
-	a2 = m.G1
-	if a2 == 0 {
-		goto q
-	}
-	o = n
-	ae = F
-r:
-	a3 = m.G1
-	if a3 == 0 {
-		goto s
-	}
-	p = o
-	q = ae
-t:
-	a5 = m.G1
-	if base.B2i32(a5 == 0)|base.B2i32(j == 1) != 0 {
-		goto u
-	}
-	B = q
-v:
-	bQ = m.G1
-	if base.B2i32(bQ == 0)|base.B2i32(j == 2) != 0 {
-		goto w
-	}
-x:
-	cq = m.G1
-	if cq == 0 {
-		goto y
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-g:
-	aI = m.G2
-	aJ = m.G2
-	aK = *(*int32)(unsafe.Add(a, uint32(aJ)))
-	*(*int32)(unsafe.Add(a, uint32(aI))) = aK - 8
-	aL = m.G2
-	W = *(*int32)(unsafe.Add(a, uint32(aL)))
-	aM = *(*int32)(unsafe.Add(a, uint32(W)))
-	aN = *(*int32)(unsafe.Add(a, uint32(W)+4))
-	f = aM
-	X = aN
-	goto h
-a:
-	cr = m.G2
-	cs = *(*int32)(unsafe.Add(a, uint32(cr)))
-	*(*int32)(unsafe.Add(a, uint32(cs))) = U
-	ct = m.G2
-	cu = m.G2
-	cv = *(*int32)(unsafe.Add(a, uint32(cu)))
-	*(*int32)(unsafe.Add(a, uint32(ct))) = cv + 4
-	cw = m.G2
-	aG = *(*int32)(unsafe.Add(a, uint32(cw)))
-	*(*int32)(unsafe.Add(a, uint32(aG))) = S
-	*(*int32)(unsafe.Add(a, uint32(aG)+4)) = T
-	cx = m.G2
-	cy = m.G2
-	cz = *(*int32)(unsafe.Add(a, uint32(cy)))
-	*(*int32)(unsafe.Add(a, uint32(cx))) = cz + 8
-	m.StepsLeft = b
-	return 0
-i:
-	aP = m.G2
-	aQ = m.G2
-	aR = *(*int32)(unsafe.Add(a, uint32(aQ)))
-	*(*int32)(unsafe.Add(a, uint32(aP))) = aR - 4
-	aS = m.G2
-	aT = *(*int32)(unsafe.Add(a, uint32(aS)))
-	aU = *(*int32)(unsafe.Add(a, uint32(aT)))
-	j = aU
-	goto j
-k:
-	aW = int32(*(*uint8)(unsafe.Add(a, uint32(f)+2)))
-	k = base.B2i32(aW&2 == 0)
-	goto l
-m:
-	if k != 0 {
-		E = k
-		goto c
-	}
-	l = *(*int32)(unsafe.Add(a, uint32(f+12)))
-	if l == 0 {
-		E = l
-		goto c
-	}
-	Y = l + 16
-	Z = int32(*(*uint8)(unsafe.Add(a, uint32(l)+1)))
-	aa = base.B2i32(Z&32 == 0)
-	if Z&32 == 0 {
-		goto z
-	}
-	aY = *(*int32)(unsafe.Add(a, uint32(Y)))
-	ab = aY
-A:
-	if ab != 0 {
-		o = f
-		ae = aa
-		goto r
-	}
-	E = aa
-c:
-	aZ = *(*int32)(unsafe.Add(a, _consts[49]))
-	n = aZ
-	F = E
-	goto n
-z:
-	ab = Y
-	goto A
-o:
-	ad = 0
-	m.StepsLeft = b - 1
-	Fn5051(m, n, 25221526, ad)
-	a = m.M
-	b = m.StepsLeft
-	a1 = m.G1
-	if a1 == 1 {
-		S = n
-		T = F
-		U = ad
-		goto a
-	}
-	goto p
-q:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-s:
-	af = *(*int32)(unsafe.Add(a, uint32(o+88)))
-	if af == 0 {
-		goto B
-	}
-	a4 = *(*int32)(unsafe.Add(a, uint32(af+12)))
-	ag = a4
-C:
-	p = o + 20
-	q = ag
-	goto t
-B:
-	ag = 0
-	goto C
-u:
-	r = 0
-	a6 = m.G1
-	if a6 == 2 {
-		goto D
-	}
-	c = q
-	ah = r
-	G = r
-	g = r
-E:
-	bf = m.G1
-	if bf == 2 {
-		goto F
-	}
-	t = r
-G:
-	bm = m.G1
-	if bm != 0 {
-		goto H
-	}
-	u = base.B2i32(c < 0)
-I:
-	bn = m.G1
-	if bn == 0 {
-		goto J
-	}
-	v = u
-	w = G
-K:
-	bp = m.G1
-	aj = 0
-	if base.B2i32(bp == aj)|base.B2i32(t == aj) != 0 {
-		goto L
-	}
-	d = v
-M:
-	bs = m.G1
-	if bs == 0 {
-		goto N
-	}
-	x = w
-O:
-	bt = m.G1
-	if bt == 0 {
-		goto P
-	}
-	y = x
-	z = g
-Q:
-	bv = m.G1
-	if base.B2i32(bv == 0)|base.B2i32(t == 1) != 0 {
-		goto R
-	}
-	am = c
-S:
-	by = m.G1
-	if by == 0 {
-		goto T
-	}
-	ao = am
-U:
-	ap = ao
-	aq = y
-	ar = z
-V:
-	bA = m.G1
-	if bA == 0 {
-		goto W
-	}
-	as = ap
-	at = d
-	au = aq
-	av = ar
-X:
-	bB = m.G1
-	if bB == 0 {
-		goto Y
-	}
-	H = as
-Z:
-	bD = m.G1
-	if base.B2i32(bD == 0)|base.B2i32(t == 2) != 0 {
-		goto aa
-	}
-ab:
-	bF = m.G1
-	if bF == 0 {
-		goto ac
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-d:
-	ax = 1
-	bP = m.G1
-	if bP == ax {
-		S = p
-		T = q
-		U = ax
-		goto a
-	}
-	B = aw
-	goto v
-D:
-	a7 = m.G2
-	a8 = m.G2
-	a9 = *(*int32)(unsafe.Add(a, uint32(a8)))
-	*(*int32)(unsafe.Add(a, uint32(a7))) = a9 - 16
-	ba = m.G2
-	s = *(*int32)(unsafe.Add(a, uint32(ba)))
-	bb = *(*int32)(unsafe.Add(a, uint32(s)))
-	bc = *(*int32)(unsafe.Add(a, uint32(s)+8))
-	bd = *(*int32)(unsafe.Add(a, uint32(s)+12))
-	be = *(*int32)(unsafe.Add(a, uint32(s)+4))
-	c = bb
-	ah = be
-	G = bc
-	g = bd
-	goto E
-b:
-	bG = m.G2
-	bH = *(*int32)(unsafe.Add(a, uint32(bG)))
-	*(*int32)(unsafe.Add(a, uint32(bH))) = N
-	bI = m.G2
-	bJ = m.G2
-	bK = *(*int32)(unsafe.Add(a, uint32(bJ)))
-	*(*int32)(unsafe.Add(a, uint32(bI))) = bK + 4
-	bL = m.G2
-	A = *(*int32)(unsafe.Add(a, uint32(bL)))
-	*(*int32)(unsafe.Add(a, uint32(A))) = I
-	*(*int32)(unsafe.Add(a, uint32(A)+4)) = J
-	*(*int32)(unsafe.Add(a, uint32(A)+8)) = K
-	*(*int32)(unsafe.Add(a, uint32(A)+12)) = L
-	bM = m.G2
-	bN = m.G2
-	bO = *(*int32)(unsafe.Add(a, uint32(bN)))
-	*(*int32)(unsafe.Add(a, uint32(bM))) = bO + 16
-	aw = 0
-	goto d
-F:
-	bg = m.G2
-	bh = m.G2
-	bi = *(*int32)(unsafe.Add(a, uint32(bh)))
-	*(*int32)(unsafe.Add(a, uint32(bg))) = bi - 4
-	bj = m.G2
-	bk = *(*int32)(unsafe.Add(a, uint32(bj)))
-	bl = *(*int32)(unsafe.Add(a, uint32(bk)))
-	t = bl
-	goto G
-H:
-	u = ah
-	goto I
-J:
-	if u != 0 {
-		as = c
-		at = u
-		au = G
-		av = g
-		goto X
-	}
-	bo = *(*int32)(unsafe.Add(a, _consts[66]))
-	if 4 < uint32(c) {
-		goto e
-	}
-	if uint32(c) <= 2 {
-		goto e
-	}
-	ai = c<<3 + 20
-ad:
-	v = bo
-	w = ai
-	goto K
-e:
-	ai = 40
-	goto ad
-L:
-	m.StepsLeft = b - 1
-	bq = Fn5617(m, v, 8, w)
-	a = m.M
-	b = m.StepsLeft
-	br = m.G1
-	if br == 1 {
-		I = c
-		J = v
-		K = w
-		L = g
-		N = 0
-		goto b
-	}
-	d = bq
-	goto M
-N:
-	*(*int64)(unsafe.Add(a, uint32(d+12))) = 2
-	x = base.B2i32(uint32(c) < 5)
-	goto O
-P:
-	if x != 0 {
-		ap = c
-		aq = x
-		ar = g
-		goto V
-	}
-	bu = *(*int32)(unsafe.Add(a, uint32(d)))
-	if bu&16777216 != 0 {
-		goto ae
-	}
-	ak = 27750032
-af:
-	y = d + 16
-	z = ak
-	goto Q
-ae:
-	ak = 27749920
-	goto af
-R:
-	m.StepsLeft = b - 1
-	bw = Fn9383(m, y, z, c)
-	a = m.M
-	b = m.StepsLeft
-	al = 1
-	bx = m.G1
-	if bx == al {
-		I = c
-		J = d
-		K = y
-		L = z
-		N = al
-		goto b
-	}
-	am = bw
-	goto S
-T:
-	bz = *(*int32)(unsafe.Add(a, uint32(d)))
-	an = bz | 32768
-	*(*int32)(unsafe.Add(a, uint32(d))) = an
-	ao = an
-	goto U
-W:
-	aw = d
-	goto d
-Y:
-	bC = *(*int32)(unsafe.Add(a, _consts[12]))
-	H = bC
-	goto Z
-aa:
-	m.StepsLeft = b - 1
-	Fn5051(m, H, 25356897, 0)
-	a = m.M
-	b = m.StepsLeft
-	bE = m.G1
-	if bE == 1 {
-		I = H
-		J = at
-		K = au
-		L = av
-		N = 2
-		goto b
-	}
-	goto ab
-ac:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-w:
-	h = 0
-	bR = m.G1
-	if bR == 2 {
-		goto ag
-	}
-	i = p
-	ay = h
-	az = h
-	aA = h
-ah:
-	b0 = m.G1
-	if b0 == 2 {
-		goto ai
-	}
-	aB = h
-aj:
-	b7 = m.G1
-	if b7 == 0 {
-		goto ak
-	}
-	e = ay
-	Q = az
-	aD = aA
-	aE = h
-al:
-	b9 = m.G1
-	if b9 == 0 {
-		goto am
-	}
-	R = i
-an:
-	cb = m.G1
-	aF = 0
-	if base.B2i32(cb == aF)|base.B2i32(aB == aF) != 0 {
-		goto ao
-	}
-ap:
-	ce = m.G1
-	if ce != 0 {
-	}
-aq:
-	cf = m.G1
-	if cf == 0 {
-		goto ar
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-f:
-	cp = m.G1
-	if cp == 1 {
-		S = p
-		T = B
-		U = 2
-		goto a
-	}
-	goto x
-ag:
-	bS = m.G2
-	bT = m.G2
-	bU = *(*int32)(unsafe.Add(a, uint32(bT)))
-	*(*int32)(unsafe.Add(a, uint32(bS))) = bU - 16
-	bV = m.G2
-	C = *(*int32)(unsafe.Add(a, uint32(bV)))
-	bW = *(*int32)(unsafe.Add(a, uint32(C)))
-	bX = *(*int32)(unsafe.Add(a, uint32(C)+4))
-	bY = *(*int32)(unsafe.Add(a, uint32(C)+8))
-	bZ = *(*int32)(unsafe.Add(a, uint32(C)+12))
-	i = bW
-	ay = bX
-	az = bZ
-	aA = bY
-	goto ah
-as:
-	cg = m.G2
-	ch = *(*int32)(unsafe.Add(a, uint32(cg)))
-	*(*int32)(unsafe.Add(a, uint32(ch))) = 0
-	ci = m.G2
-	cj = m.G2
-	ck = *(*int32)(unsafe.Add(a, uint32(cj)))
-	*(*int32)(unsafe.Add(a, uint32(ci))) = ck + 4
-	cl = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(cl)))
-	*(*int32)(unsafe.Add(a, uint32(D))) = R
-	*(*int32)(unsafe.Add(a, uint32(D)+4)) = e
-	*(*int32)(unsafe.Add(a, uint32(D)+8)) = aD
-	*(*int32)(unsafe.Add(a, uint32(D)+12)) = Q
-	cm = m.G2
-	cn = m.G2
-	co = *(*int32)(unsafe.Add(a, uint32(cn)))
-	*(*int32)(unsafe.Add(a, uint32(cm))) = co + 16
-	goto f
-ai:
-	b1 = m.G2
-	b2 = m.G2
-	b3 = *(*int32)(unsafe.Add(a, uint32(b2)))
-	*(*int32)(unsafe.Add(a, uint32(b1))) = b3 - 4
-	b4 = m.G2
-	b5 = *(*int32)(unsafe.Add(a, uint32(b4)))
-	b6 = *(*int32)(unsafe.Add(a, uint32(b5)))
-	aB = b6
-	goto aj
-ak:
-	b8 = m.G0
-	O = b8 - 32
-	m.G0 = O
-	P = 0
-	*(*int32)(unsafe.Add(a, uint32(O)+24)) = P
-	aC = *(*int32)(unsafe.Add(a, uint32(i+68)))
-	e = O
-	Q = aC
-	aD = P
-	aE = base.B2i32(aC == P)
-	goto al
-am:
-	if aE != 0 {
-		goto aq
-	}
-	*(*int32)(unsafe.Add(a, uint32(e)+20)) = B
-	*(*int32)(unsafe.Add(a, uint32(e)+12)) = 4275
-	*(*int32)(unsafe.Add(a, uint32(e)+16)) = i
-	ca = *(*int32)(unsafe.Add(a, uint32(i+60)))
-	*(*int32)(unsafe.Add(a, uint32(e)+28)) = ca
-	R = e + 12
-	goto an
-ao:
-	m.StepsLeft = b - 1
-	cc = Fn9420(m, Q, 4281, R)
-	a = m.M
-	b = m.StepsLeft
-	cd = m.G1
-	if cd == 1 {
-		goto as
-	}
-	goto ap
-ar:
-	m.G0 = e + 32
-	goto f
-y:
-	m.StepsLeft = b
-	return B
-}
-func Fn9107(m *base.Module, l0 int32) {
+func Fn9122(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -40653,7 +36595,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27862252 {
+	if n == 27865964 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -40664,7 +36606,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27862252)
+	Fn5106(m, h, 27865964)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -40699,7 +36641,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25217229)
+	Fn5107(m, c, 25217296)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -40716,7 +36658,7 @@ t:
 	for {
 	}
 }
-func Fn9119(m *base.Module, l0 int32) int32 {
+func Fn9134(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -40866,7 +36808,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27862252 {
+	if n == 27865964 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -40877,7 +36819,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27862252)
+	Fn5106(m, h, 27865964)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -40917,7 +36859,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25217229)
+	Fn5107(m, c, 25217296)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -40934,601 +36876,7 @@ t:
 	for {
 	}
 }
-func Fn9190(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int32, l4 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var E, ab, ac, ad, ae, af, d, ag, ah, ai, aj, ak, o, p, i, h int32
-	var F, al, am, an, ao, ap, aq, ar, q, as, at, G, c, au, H, av int32
-	var aw, ax, ay, az, r, aA, aB, aC, j, s, t, aD, aE, aF, aG, aH int32
-	var aI, aJ, u, aK, I, aL, aM, k, aN, aO, J, aP, K, aQ, L, N int32
-	var aR, aS, aT, aU, aV, aW, v, aX, aY, aZ, O, a0, l, a1, P, a2 int32
-	var w, a3, a4, a5, a6, a7, e, a8, a9, ba, bb, bc, bd, x, y, z int32
-	var n, Q, R, be, bf, bg, bh, bi, bj, bk, S, bl, bm, A, T, B int32
-	var C, bn, U, bo, bp, V, bq, br, bs, bt, bu, bv, bw, f, bx, by int32
-	var bz, W, X, bA, Y, bB, Z, aa, bC, bD, bE, bF, bG, bH, g, bI int32
-	var bJ, bK int32
-	var bL, D int64
-	E = 0
-	ab = m.G1
-	if ab == 2 {
-		goto e
-	}
-	o = l0
-	p = l1
-	D = l2
-	i = l3
-	h = l4
-	F = E
-f:
-	al = m.G1
-	if al == 2 {
-		goto g
-	}
-	q = E
-h:
-	as = m.G1
-	if as == 0 {
-		goto i
-	}
-	c = F
-j:
-	au = m.G1
-	H = 0
-	if base.B2i32(au == H)|base.B2i32(q == H) != 0 {
-		goto k
-	}
-	l = i
-l:
-	a1 = m.G1
-	if a1 == 0 {
-		goto m
-	}
-n:
-	a2 = m.G1
-	if base.B2i32(a2 == 0)|base.B2i32(q == 1) != 0 {
-		goto o
-	}
-	Y = h
-p:
-	bB = m.G1
-	if bB == 0 {
-		goto q
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-e:
-	ac = m.G2
-	ad = m.G2
-	ae = *(*int32)(unsafe.Add(a, uint32(ad)))
-	*(*int32)(unsafe.Add(a, uint32(ac))) = ae - 28
-	af = m.G2
-	d = *(*int32)(unsafe.Add(a, uint32(af)))
-	ag = *(*int32)(unsafe.Add(a, uint32(d)))
-	bL = *(*int64)(unsafe.Add(a, uint32(d)+8))
-	ah = *(*int32)(unsafe.Add(a, uint32(d)+16))
-	ai = *(*int32)(unsafe.Add(a, uint32(d)+20))
-	aj = *(*int32)(unsafe.Add(a, uint32(d)+24))
-	ak = *(*int32)(unsafe.Add(a, uint32(d)+4))
-	o = ag
-	p = ak
-	D = bL
-	i = ah
-	h = ai
-	F = aj
-	goto f
-a:
-	bC = m.G2
-	bD = *(*int32)(unsafe.Add(a, uint32(bC)))
-	*(*int32)(unsafe.Add(a, uint32(bD))) = aa
-	bE = m.G2
-	bF = m.G2
-	bG = *(*int32)(unsafe.Add(a, uint32(bF)))
-	*(*int32)(unsafe.Add(a, uint32(bE))) = bG + 4
-	bH = m.G2
-	g = *(*int32)(unsafe.Add(a, uint32(bH)))
-	*(*int32)(unsafe.Add(a, uint32(g))) = o
-	*(*int32)(unsafe.Add(a, uint32(g)+4)) = p
-	*(*int64)(unsafe.Add(a, uint32(g)+8)) = D
-	*(*int32)(unsafe.Add(a, uint32(g)+16)) = Z
-	*(*int32)(unsafe.Add(a, uint32(g)+20)) = h
-	*(*int32)(unsafe.Add(a, uint32(g)+24)) = c
-	bI = m.G2
-	bJ = m.G2
-	bK = *(*int32)(unsafe.Add(a, uint32(bJ)))
-	*(*int32)(unsafe.Add(a, uint32(bI))) = bK + 28
-	m.StepsLeft = b
-	return 0
-g:
-	am = m.G2
-	an = m.G2
-	ao = *(*int32)(unsafe.Add(a, uint32(an)))
-	*(*int32)(unsafe.Add(a, uint32(am))) = ao - 4
-	ap = m.G2
-	aq = *(*int32)(unsafe.Add(a, uint32(ap)))
-	ar = *(*int32)(unsafe.Add(a, uint32(aq)))
-	q = ar
-	goto h
-i:
-	at = m.G0
-	G = at - 32
-	m.G0 = G
-	c = G
-	goto j
-k:
-	av = m.G1
-	if av == 2 {
-		goto r
-	}
-	j = i
-	s = h
-	t = 128
-s:
-	aD = m.G1
-	if aD == 2 {
-		goto t
-	}
-	u = 0
-u:
-	aK = m.G1
-	I = 0
-	if base.B2i32(aK == I)|base.B2i32(u == I) != 0 {
-		goto v
-	}
-	k = j
-w:
-	aN = m.G1
-	if base.B2i32(aN == 0)|base.B2i32(u == 1) != 0 {
-		goto x
-	}
-	K = k
-y:
-	aQ = m.G1
-	if aQ == 0 {
-		goto z
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-b:
-	a0 = m.G1
-	if a0 == 1 {
-		Z = i
-		aa = 0
-		goto a
-	}
-	l = O
-	goto l
-r:
-	aw = m.G2
-	ax = m.G2
-	ay = *(*int32)(unsafe.Add(a, uint32(ax)))
-	*(*int32)(unsafe.Add(a, uint32(aw))) = ay - 12
-	az = m.G2
-	r = *(*int32)(unsafe.Add(a, uint32(az)))
-	aA = *(*int32)(unsafe.Add(a, uint32(r)))
-	aB = *(*int32)(unsafe.Add(a, uint32(r)+4))
-	aC = *(*int32)(unsafe.Add(a, uint32(r)+8))
-	j = aA
-	s = aB
-	t = aC
-	goto s
-c:
-	aR = m.G2
-	aS = *(*int32)(unsafe.Add(a, uint32(aR)))
-	*(*int32)(unsafe.Add(a, uint32(aS))) = N
-	aT = m.G2
-	aU = m.G2
-	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
-	*(*int32)(unsafe.Add(a, uint32(aT))) = aV + 4
-	aW = m.G2
-	v = *(*int32)(unsafe.Add(a, uint32(aW)))
-	*(*int32)(unsafe.Add(a, uint32(v))) = L
-	*(*int32)(unsafe.Add(a, uint32(v)+4)) = s
-	*(*int32)(unsafe.Add(a, uint32(v)+8)) = t
-	aX = m.G2
-	aY = m.G2
-	aZ = *(*int32)(unsafe.Add(a, uint32(aY)))
-	*(*int32)(unsafe.Add(a, uint32(aX))) = aZ + 12
-	O = 0
-	goto b
-t:
-	aE = m.G2
-	aF = m.G2
-	aG = *(*int32)(unsafe.Add(a, uint32(aF)))
-	*(*int32)(unsafe.Add(a, uint32(aE))) = aG - 4
-	aH = m.G2
-	aI = *(*int32)(unsafe.Add(a, uint32(aH)))
-	aJ = *(*int32)(unsafe.Add(a, uint32(aI)))
-	u = aJ
-	goto u
-v:
-	m.StepsLeft = b - 1
-	aL = Fn6606(m, j, s, t)
-	a = m.M
-	b = m.StepsLeft
-	aM = m.G1
-	if aM == 1 {
-		L = j
-		N = 0
-		goto c
-	}
-	k = aL
-	goto w
-x:
-	m.StepsLeft = b - 1
-	aO = Fn6596(m, k)
-	a = m.M
-	b = m.StepsLeft
-	J = 1
-	aP = m.G1
-	if aP == J {
-		L = k
-		N = J
-		goto c
-	}
-	K = aO
-	goto y
-z:
-	O = K
-	goto b
-m:
-	*(*int32)(unsafe.Add(a, uint32(c)+28)) = h
-	P = 0
-	*(*int32)(unsafe.Add(a, uint32(c)+24)) = P
-	*(*int64)(unsafe.Add(a, uint32(c)+16)) = D
-	*(*int32)(unsafe.Add(a, uint32(c)+12)) = P
-	*(*int32)(unsafe.Add(a, uint32(c)+8)) = l
-	*(*int32)(unsafe.Add(a, uint32(c)+4)) = p
-	*(*int32)(unsafe.Add(a, uint32(c))) = o
-	goto n
-o:
-	w = 0
-	a3 = m.G1
-	if a3 == 2 {
-		goto A
-	}
-	x = 4331
-	y = c
-	z = 4328
-	n = l
-	Q = w
-	R = w
-B:
-	be = m.G1
-	if be == 2 {
-		goto C
-	}
-	S = w
-D:
-	bl = m.G1
-	if bl == 0 {
-		goto E
-	}
-	B = Q
-	C = R
-F:
-	bn = m.G1
-	U = 0
-	if base.B2i32(bn == U)|base.B2i32(S == U) != 0 {
-		goto G
-	}
-	V = n
-H:
-	bq = m.G1
-	if bq == 0 {
-		goto I
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-d:
-	X = 1
-	bA = m.G1
-	if bA == X {
-		Z = l
-		aa = X
-		goto a
-	}
-	Y = W
-	goto p
-A:
-	a4 = m.G2
-	a5 = m.G2
-	a6 = *(*int32)(unsafe.Add(a, uint32(a5)))
-	*(*int32)(unsafe.Add(a, uint32(a4))) = a6 - 24
-	a7 = m.G2
-	e = *(*int32)(unsafe.Add(a, uint32(a7)))
-	a8 = *(*int32)(unsafe.Add(a, uint32(e)))
-	a9 = *(*int32)(unsafe.Add(a, uint32(e)+4))
-	ba = *(*int32)(unsafe.Add(a, uint32(e)+8))
-	bb = *(*int32)(unsafe.Add(a, uint32(e)+12))
-	bc = *(*int32)(unsafe.Add(a, uint32(e)+16))
-	bd = *(*int32)(unsafe.Add(a, uint32(e)+20))
-	x = a8
-	y = a9
-	z = ba
-	n = bb
-	Q = bd
-	R = bc
-	goto B
-J:
-	br = m.G2
-	bs = *(*int32)(unsafe.Add(a, uint32(br)))
-	*(*int32)(unsafe.Add(a, uint32(bs))) = 0
-	bt = m.G2
-	bu = m.G2
-	bv = *(*int32)(unsafe.Add(a, uint32(bu)))
-	*(*int32)(unsafe.Add(a, uint32(bt))) = bv + 4
-	bw = m.G2
-	f = *(*int32)(unsafe.Add(a, uint32(bw)))
-	*(*int32)(unsafe.Add(a, uint32(f))) = x
-	*(*int32)(unsafe.Add(a, uint32(f)+4)) = y
-	*(*int32)(unsafe.Add(a, uint32(f)+8)) = z
-	*(*int32)(unsafe.Add(a, uint32(f)+12)) = n
-	*(*int32)(unsafe.Add(a, uint32(f)+16)) = C
-	*(*int32)(unsafe.Add(a, uint32(f)+20)) = B
-	bx = m.G2
-	by = m.G2
-	bz = *(*int32)(unsafe.Add(a, uint32(by)))
-	*(*int32)(unsafe.Add(a, uint32(bx))) = bz + 24
-	W = 0
-	goto d
-C:
-	bf = m.G2
-	bg = m.G2
-	bh = *(*int32)(unsafe.Add(a, uint32(bg)))
-	*(*int32)(unsafe.Add(a, uint32(bf))) = bh - 4
-	bi = m.G2
-	bj = *(*int32)(unsafe.Add(a, uint32(bi)))
-	bk = *(*int32)(unsafe.Add(a, uint32(bj)))
-	S = bk
-	goto D
-E:
-	bm = m.G0
-	A = bm - 16
-	m.G0 = A
-	m.StepsLeft = b - 1
-	T = Fn11109(m)
-	a = m.M
-	b = m.StepsLeft
-	*(*int32)(unsafe.Add(a, uint32(A)+12)) = T
-	B = T
-	C = A
-	goto F
-G:
-	m.StepsLeft = b - 1
-	bo = Fn5268(m, B, x, y, z, n)
-	a = m.M
-	b = m.StepsLeft
-	bp = m.G1
-	if bp == 1 {
-		goto J
-	}
-	V = bo
-	goto H
-I:
-	m.G0 = C + 16
-	W = V
-	goto d
-q:
-	m.G0 = c + 32
-	m.StepsLeft = b
-	return Y
-}
-func Fn9220(m *base.Module, l0 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var f, B, C, D, E, F, k, G, H, I, c, e, p, J, K, L int32
-	var N, O, P, Q, l, R, d, S, T, q, r, s, g, h, U, n int32
-	var t, V, u, W, X, Y, v, Z, w, aa, i, j, ab, x, ac, ad int32
-	var y, z, A, ae, af, ag, ah, ai, aj, o, ak, al, am int32
-	f = 0
-	B = m.G1
-	if B == 2 {
-		goto c
-	}
-	c = l0
-	e = f
-	p = f
-d:
-	J = m.G1
-	if J == 2 {
-		goto e
-	}
-	l = f
-f:
-	R = m.G1
-	if R != 0 {
-		goto g
-	}
-	d = base.B2i32(c == 0)
-h:
-	S = m.G1
-	if S == 0 {
-		goto i
-	}
-	s = f
-	g = e
-	h = d
-j:
-	U = m.G1
-	if U == 0 {
-		goto k
-	}
-l:
-	V = m.G1
-	u = 0
-	if base.B2i32(V == u)|base.B2i32(l == u) != 0 {
-		goto m
-	}
-n:
-	X = m.G1
-	if X == 0 {
-		goto o
-	}
-p:
-	Y = m.G1
-	if Y == 0 {
-		goto q
-	}
-	i = g
-	j = h
-a:
-	ab = m.G1
-	if base.B2i32(ab == 0)|base.B2i32(l == 1) != 0 {
-		goto r
-	}
-s:
-	ad = m.G1
-	if ad == 0 {
-		goto t
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-c:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 12
-	F = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(k)))
-	H = *(*int32)(unsafe.Add(a, uint32(k)+4))
-	I = *(*int32)(unsafe.Add(a, uint32(k)+8))
-	c = G
-	e = I
-	p = H
-	goto d
-b:
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(af))) = A
-	ag = m.G2
-	ah = m.G2
-	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
-	aj = m.G2
-	o = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(o))) = c
-	*(*int32)(unsafe.Add(a, uint32(o)+4)) = z
-	*(*int32)(unsafe.Add(a, uint32(o)+8)) = y
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 12
-	m.StepsLeft = b
-	return 0
-e:
-	K = m.G2
-	L = m.G2
-	N = *(*int32)(unsafe.Add(a, uint32(L)))
-	*(*int32)(unsafe.Add(a, uint32(K))) = N - 4
-	O = m.G2
-	P = *(*int32)(unsafe.Add(a, uint32(O)))
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	l = Q
-	goto f
-g:
-	d = p
-	goto h
-i:
-	if d != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	if c&3 != 0 {
-		i = e
-		j = d
-		goto a
-	}
-	T = *(*int32)(unsafe.Add(a, uint32(c)))
-	if T&31 != 12 {
-		i = e
-		j = d
-		goto a
-	}
-	q = *(*int32)(unsafe.Add(a, uint32(c+16)))
-	r = q & -2
-	s = r
-	g = q
-	h = r
-	goto j
-k:
-	n = s
-u:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	if n == 27862508 {
-		goto p
-	}
-	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
-	if t != 0 {
-		n = t
-		goto u
-	}
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Fn5091(m, h, 27862508)
-	a = m.M
-	b = m.StepsLeft
-	W = m.G1
-	if W == 1 {
-		y = g
-		z = h
-		A = 0
-		goto b
-	}
-	goto n
-o:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-q:
-	v = c + 20
-	if g&1 != 0 {
-		goto v
-	}
-	Z = *(*int32)(unsafe.Add(a, uint32(v)))
-	w = Z
-w:
-	aa = *(*int32)(unsafe.Add(a, uint32(w+12)))
-	m.StepsLeft = b
-	return aa
-v:
-	w = v
-	goto w
-r:
-	m.StepsLeft = b - 1
-	Fn5092(m, c, 25185224)
-	a = m.M
-	b = m.StepsLeft
-	x = 1
-	ac = m.G1
-	if ac == x {
-		y = i
-		z = j
-		A = x
-		goto b
-	}
-	goto s
-t:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn9242(m *base.Module, l0 int32) int32 {
+func Fn9257(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -41678,7 +37026,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27862508 {
+	if n == 27866220 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -41689,7 +37037,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27862508)
+	Fn5106(m, h, 27866220)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -41728,7 +37076,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25185224)
+	Fn5107(m, c, 25185291)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -41745,7 +37093,504 @@ t:
 	for {
 	}
 }
-func Fn9505(m *base.Module, l0 int32) int32 {
+func Fn9317(m *base.Module, l0 int32, l1 int32) int32 {
+	d := m.StepsLeft
+	if d < 0 {
+		d = base.StepsOut(m, d)
+	}
+	a := m.M
+	var o, ab, ac, ad, ae, af, p, ag, ah, ai, c, j, C, aj, ak, al int32
+	var am, an, ao, ap, k, aq, ar, D, as, g, E, q, at, F, h, l int32
+	var au, G, r, av, H, I, aw, ax, ay, J, K, az, aA, aB, aC, aD int32
+	var aE, aF, b, aG, aH, aI, aJ, aK, aL, aM, s, aN, L, n, aO, aP int32
+	var N, O, t, i, P, aQ, Q, u, R, aR, S, aS, aT, aU, T, aV int32
+	var aW, v, aX, f, aY, aZ, U, a0, V, a1, W, X, a2, a3, a4, a5 int32
+	var a6, Y, a7, a8, a9, ba, bb, w, bc, Z, e, bd, be, aa, bf, x int32
+	var bg, bh, bi, bj, y, z, A, bk, bl, bm, bn, bo, bp, B, bq, br int32
+	var bs int32
+	o = 0
+	ab = m.G1
+	if ab == 2 {
+		goto l
+	}
+	c = l0
+	j = l1
+	C = o
+m:
+	aj = m.G1
+	if aj == 2 {
+		goto n
+	}
+	k = o
+o:
+	aq = m.G1
+	if aq == 0 {
+		goto p
+	}
+	g = j
+	E = o
+	q = C
+q:
+	at = m.G1
+	if at == 0 {
+		goto r
+	}
+s:
+	ay = m.G1
+	J = 0
+	if base.B2i32(ay == J)|base.B2i32(k == J) != 0 {
+		goto t
+	}
+	Z = c
+u:
+	e = Z
+a:
+	bd = m.G1
+	if base.B2i32(bd == 0)|base.B2i32(k == 1) != 0 {
+		goto v
+	}
+	x = g
+w:
+	bg = m.G1
+	if bg == 0 {
+		goto x
+	}
+y:
+	bh = m.G1
+	if base.B2i32(bh == 0)|base.B2i32(k == 2) != 0 {
+		goto z
+	}
+b:
+	bj = m.G1
+	if bj == 0 {
+		goto A
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+l:
+	ac = m.G2
+	ad = m.G2
+	ae = *(*int32)(unsafe.Add(a, uint32(ad)))
+	*(*int32)(unsafe.Add(a, uint32(ac))) = ae - 12
+	af = m.G2
+	p = *(*int32)(unsafe.Add(a, uint32(af)))
+	ag = *(*int32)(unsafe.Add(a, uint32(p)))
+	ah = *(*int32)(unsafe.Add(a, uint32(p)+4))
+	ai = *(*int32)(unsafe.Add(a, uint32(p)+8))
+	c = ag
+	j = ah
+	C = ai
+	goto m
+f:
+	bk = m.G2
+	bl = *(*int32)(unsafe.Add(a, uint32(bk)))
+	*(*int32)(unsafe.Add(a, uint32(bl))) = A
+	bm = m.G2
+	bn = m.G2
+	bo = *(*int32)(unsafe.Add(a, uint32(bn)))
+	*(*int32)(unsafe.Add(a, uint32(bm))) = bo + 4
+	bp = m.G2
+	B = *(*int32)(unsafe.Add(a, uint32(bp)))
+	*(*int32)(unsafe.Add(a, uint32(B))) = y
+	*(*int32)(unsafe.Add(a, uint32(B)+4)) = z
+	*(*int32)(unsafe.Add(a, uint32(B)+8)) = q
+	bq = m.G2
+	br = m.G2
+	bs = *(*int32)(unsafe.Add(a, uint32(br)))
+	*(*int32)(unsafe.Add(a, uint32(bq))) = bs + 12
+	m.StepsLeft = d
+	return 0
+n:
+	ak = m.G2
+	al = m.G2
+	am = *(*int32)(unsafe.Add(a, uint32(al)))
+	*(*int32)(unsafe.Add(a, uint32(ak))) = am - 4
+	an = m.G2
+	ao = *(*int32)(unsafe.Add(a, uint32(an)))
+	ap = *(*int32)(unsafe.Add(a, uint32(ao)))
+	k = ap
+	goto o
+p:
+	ar = *(*int32)(unsafe.Add(a, uint32(j)))
+	D = *(*int32)(unsafe.Add(a, uint32(j+4)))
+	as = *(*int32)(unsafe.Add(a, uint32(D+8)))
+	g = D
+	E = base.B2i32(as == 27866284)
+	q = ar
+	goto q
+r:
+	if E != 0 {
+		e = c
+		goto a
+	}
+	if c == 0 {
+		goto j
+	}
+	if c&3 != 0 {
+		goto j
+	}
+	h = c + 4
+c:
+	l = *(*int32)(unsafe.Add(a, uint32(h)))
+	if l == 0 {
+		goto B
+	}
+	au = int32(*(*uint16)(unsafe.Add(a, uint32(l))))
+	if au&8220 != 0 {
+		goto C
+	}
+	H = l
+D:
+	I = H
+E:
+	aw = *(*int32)(unsafe.Add(a, _consts[13]))
+	if I != aw {
+		e = c
+		goto a
+	}
+	if c == 0 {
+		e = c
+		goto a
+	}
+	if c&3 != 0 {
+		e = c
+		goto a
+	}
+	ax = int32(*(*uint8)(unsafe.Add(a, uint32(c)+1)))
+	if ax&8 != 0 {
+		e = c
+		goto a
+	}
+	goto s
+j:
+	switch c {
+	case 0:
+		h = 28510228
+		goto c
+	default:
+	case 2:
+		goto F
+	case 6:
+		goto G
+	}
+	if c&1 != 0 {
+		goto H
+	}
+	F = 28511708
+I:
+	h = F
+	goto c
+G:
+	h = 28510224
+	goto c
+F:
+	h = 28510220
+	goto c
+H:
+	F = 28510156
+	goto I
+B:
+	I = 0
+	goto E
+C:
+	G = l
+J:
+	d--
+	if d < 0 {
+		d = base.StepsOut(m, d)
+	}
+	r = *(*int32)(unsafe.Add(a, uint32(G+20)))
+	av = int32(*(*uint16)(unsafe.Add(a, uint32(r))))
+	if av&8220 != 0 {
+		G = r
+		goto J
+	}
+	H = r
+	goto D
+t:
+	K = 0
+	az = m.G1
+	if az == 2 {
+		goto K
+	}
+	b = c
+L:
+	aG = m.G1
+	if aG == 2 {
+		goto M
+	}
+	s = K
+N:
+	aN = m.G1
+	if aN == 0 {
+		goto O
+	}
+	n = K
+P:
+	aO = m.G1
+	if aO == 0 {
+		goto Q
+	}
+R:
+	aU = m.G1
+	T = 0
+	if base.B2i32(aU == T)|base.B2i32(s == T) != 0 {
+		goto S
+	}
+	v = b
+T:
+	aX = m.G1
+	if aX == 0 {
+		goto U
+	}
+	f = v
+d:
+	aY = m.G1
+	if base.B2i32(aY == 0)|base.B2i32(s == 1) != 0 {
+		goto V
+	}
+	V = f
+W:
+	a1 = m.G1
+	if a1 == 0 {
+		goto X
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+g:
+	bc = m.G1
+	if bc == 1 {
+		y = c
+		z = g
+		A = 0
+		goto f
+	}
+	Z = w
+	goto u
+K:
+	aA = m.G2
+	aB = m.G2
+	aC = *(*int32)(unsafe.Add(a, uint32(aB)))
+	*(*int32)(unsafe.Add(a, uint32(aA))) = aC - 4
+	aD = m.G2
+	aE = *(*int32)(unsafe.Add(a, uint32(aD)))
+	aF = *(*int32)(unsafe.Add(a, uint32(aE)))
+	b = aF
+	goto L
+k:
+	a2 = m.G2
+	a3 = *(*int32)(unsafe.Add(a, uint32(a2)))
+	*(*int32)(unsafe.Add(a, uint32(a3))) = X
+	a4 = m.G2
+	a5 = m.G2
+	a6 = *(*int32)(unsafe.Add(a, uint32(a5)))
+	Y = 4
+	*(*int32)(unsafe.Add(a, uint32(a4))) = a6 + Y
+	a7 = m.G2
+	a8 = *(*int32)(unsafe.Add(a, uint32(a7)))
+	*(*int32)(unsafe.Add(a, uint32(a8))) = W
+	a9 = m.G2
+	ba = m.G2
+	bb = *(*int32)(unsafe.Add(a, uint32(ba)))
+	*(*int32)(unsafe.Add(a, uint32(a9))) = bb + Y
+	w = 0
+	goto g
+M:
+	aH = m.G2
+	aI = m.G2
+	aJ = *(*int32)(unsafe.Add(a, uint32(aI)))
+	*(*int32)(unsafe.Add(a, uint32(aH))) = aJ - 4
+	aK = m.G2
+	aL = *(*int32)(unsafe.Add(a, uint32(aK)))
+	aM = *(*int32)(unsafe.Add(a, uint32(aL)))
+	s = aM
+	goto N
+O:
+	L = 0
+	n = base.B2i32(b == L) | base.B2i32(b&3 != L)
+	goto P
+Q:
+	if n == 0 {
+		goto Y
+	}
+	N = base.I32_rotl(b, int32(31))
+	if int32(1)<<(uint(N)%32)&43 != 0 {
+		goto Z
+	}
+	O = 0
+aa:
+	if O != 0 {
+		goto e
+	}
+	t = b&1 | 20
+ab:
+	if uint32(t) < 4 {
+		goto h
+	}
+	if t == 26 {
+		goto ac
+	}
+	if n != 0 {
+		goto e
+	}
+	u = *(*int32)(unsafe.Add(a, uint32(b)))
+	if u&31 != 26 {
+		goto e
+	}
+	if u&127002 == 53274 {
+		goto e
+	}
+	if u&131072 != 0 {
+		goto ad
+	}
+	R = 1610612736
+ae:
+	S = R
+af:
+	if S&67633151 != 0 {
+		f = b
+		goto d
+	}
+h:
+	aS = *(*int32)(unsafe.Add(a, uint32(b+4)))
+	aT = *(*int32)(unsafe.Add(a, _consts[13]))
+	if aS != aT {
+		f = b
+		goto d
+	}
+	goto R
+ag:
+	if i&131072 != 0 {
+		f = b
+		goto d
+	}
+	goto h
+e:
+	aR = *(*int32)(unsafe.Add(a, uint32(b+8)))
+	S = aR
+	goto af
+Y:
+	aP = *(*int32)(unsafe.Add(a, uint32(b)))
+	t = aP & 31
+	goto ab
+Z:
+	O = base.B2i32(uint32(N) <= 5)
+	goto aa
+ac:
+	if n != 0 {
+		goto i
+	}
+	i = *(*int32)(unsafe.Add(a, uint32(b)))
+	if i&127007 == 53274 {
+		goto ag
+	}
+	if i&31 != 26 {
+		goto i
+	}
+	if i&127002 == 53274 {
+		goto i
+	}
+	if i&131072 != 0 {
+		goto ah
+	}
+	P = 1610612736
+ai:
+	Q = P
+aj:
+	if Q&67633151 == 0 {
+		goto h
+	}
+	f = b
+	goto d
+i:
+	aQ = *(*int32)(unsafe.Add(a, uint32(b+8)))
+	Q = aQ
+	goto aj
+ah:
+	P = 1879048193
+	goto ai
+ad:
+	R = 1879048193
+	goto ae
+S:
+	m.StepsLeft = d - 1
+	aV = Fn9503(m, b)
+	a = m.M
+	d = m.StepsLeft
+	aW = m.G1
+	if aW == 1 {
+		W = b
+		X = 0
+		goto k
+	}
+	v = aV
+	goto T
+U:
+	w = v
+	goto g
+V:
+	m.StepsLeft = d - 1
+	aZ = Fn9558(m, f)
+	a = m.M
+	d = m.StepsLeft
+	U = 1
+	a0 = m.G1
+	if a0 == U {
+		W = f
+		X = U
+		goto k
+	}
+	V = aZ
+	goto W
+X:
+	w = V
+	goto g
+v:
+	m.StepsLeft = d - 1
+	be = Fn9463(m, g, e)
+	a = m.M
+	d = m.StepsLeft
+	aa = 1
+	bf = m.G1
+	if bf == aa {
+		y = e
+		z = g
+		A = aa
+		goto f
+	}
+	x = be
+	goto w
+x:
+	if x != 0 {
+		goto b
+	}
+	if e == 0 {
+		goto b
+	}
+	if e&3 != 0 {
+		goto b
+	}
+	goto y
+z:
+	m.StepsLeft = d - 1
+	Fn5636(m, q, e)
+	a = m.M
+	d = m.StepsLeft
+	bi = m.G1
+	if bi == 1 {
+		y = e
+		z = x
+		A = 2
+		goto f
+	}
+	goto b
+A:
+	m.StepsLeft = d
+	return 0
+}
+func Fn9520(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -41953,7 +37798,7 @@ q:
 	goto t
 j:
 	m.StepsLeft = b - 1
-	aq = Fn9493(m, l)
+	aq = Fn9508(m, l)
 	a = m.M
 	b = m.StepsLeft
 	ar = m.G1
@@ -41972,7 +37817,7 @@ l:
 	goto m
 n:
 	m.StepsLeft = b - 1
-	au = Fn9467(m, 28507952, n, w)
+	au = Fn9482(m, 28511664, n, w)
 	a = m.M
 	b = m.StepsLeft
 	L = 1
@@ -41990,191 +37835,7 @@ p:
 	m.StepsLeft = b
 	return N
 }
-func Fn9597(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var j, B, C, D, E, F, c, G, H, I, J, K, L, h, k, d int32
-	var l, r, s, N, O, P, Q, R, S, T, t, U, u, n, g, V int32
-	var o, e, v, W, i, w, X, x, y, p, Y, z, Z, aa, A, ab int32
-	var q, ac, ad, ae, af, ag, ah, ai, aj, f, ak, al, am int32
-	j = 0
-	B = m.G1
-	if B == 2 {
-		goto b
-	}
-	h = l0
-	k = l1
-	d = l2
-	l = l3
-	r = j
-	s = j
-c:
-	N = m.G1
-	if N == 2 {
-		goto d
-	}
-	t = j
-e:
-	U = m.G1
-	if U == 0 {
-		goto f
-	}
-	n = k
-	g = s
-g:
-	V = m.G1
-	if V == 0 {
-		goto h
-	}
-	o = r
-i:
-	e = h
-	v = n
-j:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	W = m.G1
-	if W == 0 {
-		goto k
-	}
-	p = v
-l:
-	Y = m.G1
-	z = 0
-	if base.B2i32(Y == z)|base.B2i32(t == z) != 0 {
-		goto m
-	}
-	A = p
-n:
-	ab = m.G1
-	if ab == 0 {
-		goto o
-	}
-a:
-	ad = m.G1
-	if ad == 0 {
-		goto p
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-b:
-	C = m.G2
-	D = m.G2
-	E = *(*int32)(unsafe.Add(a, uint32(D)))
-	*(*int32)(unsafe.Add(a, uint32(C))) = E - 24
-	F = m.G2
-	c = *(*int32)(unsafe.Add(a, uint32(F)))
-	G = *(*int32)(unsafe.Add(a, uint32(c)))
-	H = *(*int32)(unsafe.Add(a, uint32(c)+4))
-	I = *(*int32)(unsafe.Add(a, uint32(c)+8))
-	J = *(*int32)(unsafe.Add(a, uint32(c)+12))
-	K = *(*int32)(unsafe.Add(a, uint32(c)+16))
-	L = *(*int32)(unsafe.Add(a, uint32(c)+20))
-	h = G
-	k = H
-	d = I
-	l = J
-	r = L
-	s = K
-	goto c
-q:
-	ae = m.G2
-	af = *(*int32)(unsafe.Add(a, uint32(ae)))
-	*(*int32)(unsafe.Add(a, uint32(af))) = 0
-	ag = m.G2
-	ah = m.G2
-	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
-	*(*int32)(unsafe.Add(a, uint32(ag))) = ai + 4
-	aj = m.G2
-	f = *(*int32)(unsafe.Add(a, uint32(aj)))
-	*(*int32)(unsafe.Add(a, uint32(f))) = e
-	*(*int32)(unsafe.Add(a, uint32(f)+4)) = p
-	*(*int32)(unsafe.Add(a, uint32(f)+8)) = d
-	*(*int32)(unsafe.Add(a, uint32(f)+12)) = l
-	*(*int32)(unsafe.Add(a, uint32(f)+16)) = g
-	*(*int32)(unsafe.Add(a, uint32(f)+20)) = o
-	ak = m.G2
-	al = m.G2
-	am = *(*int32)(unsafe.Add(a, uint32(al)))
-	*(*int32)(unsafe.Add(a, uint32(ak))) = am + 24
-	m.StepsLeft = b
-	return 0
-d:
-	O = m.G2
-	P = m.G2
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	*(*int32)(unsafe.Add(a, uint32(O))) = Q - 4
-	R = m.G2
-	S = *(*int32)(unsafe.Add(a, uint32(R)))
-	T = *(*int32)(unsafe.Add(a, uint32(S)))
-	t = T
-	goto e
-f:
-	u = h + k
-	n = base.B2i32(uint32(u) < uint32(h+d))
-	g = u
-	goto g
-h:
-	if n != 0 {
-		goto a
-	}
-	o = d + 1
-	goto i
-k:
-	i = e
-	w = o
-r:
-	b--
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	X = int32(*(*uint8)(unsafe.Add(a, uint32(i))))
-	if X != 0 {
-		goto s
-	}
-	x = 1
-	y = w - x
-	if 2 <= y {
-		i = i + x
-		w = y
-		goto r
-	}
-	m.StepsLeft = b
-	return e
-s:
-	p = i
-	goto l
-m:
-	m.StepsLeft = b - 1
-	Z = Fn4619(m, e, g, l)
-	a = m.M
-	b = m.StepsLeft
-	aa = m.G1
-	if aa == 1 {
-		goto q
-	}
-	A = Z
-	goto n
-o:
-	q = e + A
-	ac = base.B2i32(uint32(d+q) <= uint32(g))
-	if uint32(d+q) <= uint32(g) {
-		e = q
-		v = ac
-		goto j
-	}
-	goto a
-p:
-	m.StepsLeft = b
-	return 0
-}
-func Fn9610(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9625(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	a := m.StepsLeft
 	b := m.M
 	var c, t, u, k, v, w, x, R, y, z, l, A, B, d, S, f int32
@@ -42322,7 +37983,7 @@ k:
 	O = i - 1
 	goto l
 }
-func Fn9613(m *base.Module, l0 int32) int32 {
+func Fn9628(m *base.Module, l0 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -42486,7 +38147,7 @@ B:
 	goto n
 y:
 	m.StepsLeft = c - 1
-	Fn9533(m, b)
+	Fn9548(m, b)
 	a = m.M
 	c = m.StepsLeft
 	R = m.G1
@@ -42510,7 +38171,7 @@ o:
 	return b
 p:
 	m.StepsLeft = c - 1
-	Fn5195(m, b)
+	Fn5210(m, b)
 	a = m.M
 	c = m.StepsLeft
 	v = 1
@@ -42532,7 +38193,7 @@ t:
 	goto u
 v:
 	m.StepsLeft = c - 1
-	Fn5051(m, k, 25250428, 0)
+	Fn5066(m, k, 25250529, 0)
 	a = m.M
 	c = m.StepsLeft
 	ab = m.G1
@@ -42548,7 +38209,233 @@ x:
 	for {
 	}
 }
-func Fn9631(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn9629(m *base.Module, l0 int32) int32 {
+	c := m.StepsLeft
+	if c < 0 {
+		c = base.StepsOut(m, c)
+	}
+	a := m.M
+	var j, y, z, A, B, C, p, D, E, b, q, F, G, H, I, J int32
+	var K, L, g, N, d, O, P, h, i, r, s, Q, t, R, S, T int32
+	var u, e, U, f, V, v, W, X, w, Y, Z, k, aa, ab, ac, l int32
+	var n, o, ad, ae, af, ag, ah, ai, x, aj, ak, al int32
+	j = 0
+	y = m.G1
+	if y == 2 {
+		goto c
+	}
+	b = l0
+	q = j
+d:
+	F = m.G1
+	if F == 2 {
+		goto e
+	}
+	g = j
+f:
+	N = m.G1
+	if N != 0 {
+		goto g
+	}
+	d = base.B2i32(b == 0)
+h:
+	O = m.G1
+	P = m.G1
+	if P != 0 {
+		goto i
+	}
+	if d != 0 {
+		f = d
+		goto a
+	}
+	if b&3 != 0 {
+		f = d
+		goto a
+	}
+	h = *(*int32)(unsafe.Add(a, uint32(b)))
+	if h&2048 != 0 {
+		f = h
+		goto a
+	}
+	i = h
+	r = base.B2i32(h&16415 != 16389)
+j:
+	if r != 0 {
+		goto k
+	}
+	s = 1
+l:
+	if s != 0 {
+		goto m
+	}
+	e = i
+n:
+	U = m.G1
+	if U == 0 {
+		goto o
+	}
+	f = e
+a:
+	V = m.G1
+	if base.B2i32(V == 0)|base.B2i32(g == 1) != 0 {
+		goto p
+	}
+q:
+	X = m.G1
+	if X == 0 {
+		goto r
+	}
+	w = f
+s:
+	Y = m.G1
+	if Y == 0 {
+		goto t
+	}
+	k = b
+u:
+	aa = m.G1
+	if base.B2i32(aa == 0)|base.B2i32(g == 2) != 0 {
+		goto v
+	}
+w:
+	ac = m.G1
+	if ac == 0 {
+		goto x
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	z = m.G2
+	A = m.G2
+	B = *(*int32)(unsafe.Add(a, uint32(A)))
+	*(*int32)(unsafe.Add(a, uint32(z))) = B - 8
+	C = m.G2
+	p = *(*int32)(unsafe.Add(a, uint32(C)))
+	D = *(*int32)(unsafe.Add(a, uint32(p)))
+	E = *(*int32)(unsafe.Add(a, uint32(p)+4))
+	b = D
+	q = E
+	goto d
+b:
+	ad = m.G2
+	ae = *(*int32)(unsafe.Add(a, uint32(ad)))
+	*(*int32)(unsafe.Add(a, uint32(ae))) = o
+	af = m.G2
+	ag = m.G2
+	ah = *(*int32)(unsafe.Add(a, uint32(ag)))
+	*(*int32)(unsafe.Add(a, uint32(af))) = ah + 4
+	ai = m.G2
+	x = *(*int32)(unsafe.Add(a, uint32(ai)))
+	*(*int32)(unsafe.Add(a, uint32(x))) = l
+	*(*int32)(unsafe.Add(a, uint32(x)+4)) = n
+	aj = m.G2
+	ak = m.G2
+	al = *(*int32)(unsafe.Add(a, uint32(ak)))
+	*(*int32)(unsafe.Add(a, uint32(aj))) = al + 8
+	m.StepsLeft = c
+	return 0
+e:
+	G = m.G2
+	H = m.G2
+	I = *(*int32)(unsafe.Add(a, uint32(H)))
+	*(*int32)(unsafe.Add(a, uint32(G))) = I - 4
+	J = m.G2
+	K = *(*int32)(unsafe.Add(a, uint32(J)))
+	L = *(*int32)(unsafe.Add(a, uint32(K)))
+	g = L
+	goto f
+g:
+	d = q
+	goto h
+i:
+	i = d
+	r = j
+	goto j
+k:
+	s = O
+	goto l
+m:
+	Q = m.G1
+	t = 0
+	if base.B2i32(Q == t)|base.B2i32(g == t) != 0 {
+		goto y
+	}
+z:
+	S = m.G1
+	if S != 0 {
+		goto A
+	}
+	T = *(*int32)(unsafe.Add(a, uint32(b)))
+	u = T
+B:
+	e = u
+	goto n
+y:
+	m.StepsLeft = c - 1
+	Fn9548(m, b)
+	a = m.M
+	c = m.StepsLeft
+	R = m.G1
+	if R == 1 {
+		l = b
+		n = i
+		o = 0
+		goto b
+	}
+	goto z
+A:
+	u = i
+	goto B
+o:
+	if e&524288 == 0 {
+		w = e
+		goto s
+	}
+	*(*int32)(unsafe.Add(a, uint32(b))) = e & -524289
+	m.StepsLeft = c
+	return b
+p:
+	m.StepsLeft = c - 1
+	Fn5210(m, b)
+	a = m.M
+	c = m.StepsLeft
+	v = 1
+	W = m.G1
+	if W == v {
+		l = b
+		n = f
+		o = v
+		goto b
+	}
+	goto q
+r:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+t:
+	Z = *(*int32)(unsafe.Add(a, _consts[3]))
+	k = Z
+	goto u
+v:
+	m.StepsLeft = c - 1
+	Fn5066(m, k, 25250486, 0)
+	a = m.M
+	c = m.StepsLeft
+	ab = m.G1
+	if ab == 1 {
+		l = k
+		n = w
+		o = 2
+		goto b
+	}
+	goto w
+x:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn9646(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -42699,7 +38586,7 @@ i:
 	goto j
 l:
 	m.StepsLeft = b - 1
-	aj = Fn9632(m, c, f)
+	aj = Fn9647(m, c, f)
 	a = m.M
 	b = m.StepsLeft
 	ak = m.G1
@@ -42750,7 +38637,7 @@ p:
 	m.StepsLeft = b
 	return p
 }
-func Fn9665(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn9680(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -42902,12 +38789,12 @@ z:
 		v = h
 		goto c
 	}
-	ar = *(*int32)(unsafe.Add(a, _consts[50]))
+	ar = *(*int32)(unsafe.Add(a, _consts[49]))
 	if uint32(ar) <= uint32(f) {
 		v = h
 		goto c
 	}
-	s = *(*int32)(unsafe.Add(a, _consts[51]))
+	s = *(*int32)(unsafe.Add(a, _consts[50]))
 	*(*int32)(unsafe.Add(a, uint32(r)+12)) = s
 	G = s + 20
 	as = int32(*(*uint8)(unsafe.Add(a, uint32(s+16))))
@@ -42970,7 +38857,7 @@ E:
 o:
 	N = 0
 	m.StepsLeft = c - 1
-	Fn5072(m, 25370939, N, j)
+	Fn5087(m, 25371073, N, j)
 	a = m.M
 	c = m.StepsLeft
 	aA = m.G1
@@ -42985,7 +38872,7 @@ r:
 	m.StepsLeft = c
 	return
 s:
-	aD = *(*int32)(unsafe.Add(a, _consts[49]))
+	aD = *(*int32)(unsafe.Add(a, _consts[48]))
 	l = 0
 	aE = m.G0
 	w = aE - 16
@@ -42998,12 +38885,12 @@ H:
 		A = l
 		goto e
 	}
-	aF = *(*int32)(unsafe.Add(a, _consts[50]))
+	aF = *(*int32)(unsafe.Add(a, _consts[49]))
 	if uint32(aF) <= uint32(g) {
 		A = l
 		goto e
 	}
-	x = *(*int32)(unsafe.Add(a, _consts[51]))
+	x = *(*int32)(unsafe.Add(a, _consts[50]))
 	*(*int32)(unsafe.Add(a, uint32(w)+12)) = x
 	P = x + 20
 	aG = int32(*(*uint8)(unsafe.Add(a, uint32(x+16))))
@@ -43061,7 +38948,7 @@ M:
 	goto N
 u:
 	m.StepsLeft = c - 1
-	Fn5051(m, B, 25250502, e)
+	Fn5066(m, B, 25250603, e)
 	a = m.M
 	c = m.StepsLeft
 	U = 1
@@ -43077,7 +38964,7 @@ w:
 	for {
 	}
 }
-func Fn9770(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9785(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -43222,7 +39109,7 @@ p:
 	goto q
 r:
 	m.StepsLeft = b - 1
-	Fn5197(m, c)
+	Fn5212(m, c)
 	a = m.M
 	b = m.StepsLeft
 	af = m.G1
@@ -43322,7 +39209,7 @@ C:
 E:
 	y = 0
 	m.StepsLeft = b - 1
-	Fn5051(m, o, 25291474, y)
+	Fn5066(m, o, 25291591, y)
 	a = m.M
 	b = m.StepsLeft
 	az = m.G1
@@ -43459,7 +39346,7 @@ S:
 	goto T
 U:
 	m.StepsLeft = b - 1
-	Fn9533(m, d)
+	Fn9548(m, d)
 	a = m.M
 	b = m.StepsLeft
 	a5 = m.G1
@@ -43470,7 +39357,7 @@ U:
 	goto V
 W:
 	m.StepsLeft = b - 1
-	Fn5195(m, d)
+	Fn5210(m, d)
 	a = m.M
 	b = m.StepsLeft
 	G = 1
@@ -43487,7 +39374,7 @@ Y:
 v:
 	J = 1
 	m.StepsLeft = b - 1
-	bm = Fn9844(m, g, k, c, J)
+	bm = Fn9859(m, g, k, c, J)
 	a = m.M
 	b = m.StepsLeft
 	bn = m.G1
@@ -43501,7 +39388,7 @@ x:
 	m.StepsLeft = b
 	return K
 }
-func Fn9783(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn9798(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -43663,7 +39550,7 @@ y:
 	goto n
 x:
 	m.StepsLeft = b - 1
-	ai = Fn9854(m, h, c)
+	ai = Fn9869(m, h, c)
 	a = m.M
 	b = m.StepsLeft
 	aj = m.G1
@@ -43684,7 +39571,7 @@ o:
 	goto p
 q:
 	m.StepsLeft = b - 1
-	ao = Fn9855(m, h, c, k, 0)
+	ao = Fn9870(m, h, c, k, 0)
 	a = m.M
 	b = m.StepsLeft
 	F = 1
@@ -43785,7 +39672,7 @@ C:
 	goto D
 E:
 	m.StepsLeft = b - 1
-	aI = Fn10816(m, l, s, t)
+	aI = Fn10831(m, l, s, t)
 	a = m.M
 	b = m.StepsLeft
 	aJ = m.G1
@@ -43798,7 +39685,7 @@ E:
 	goto F
 G:
 	m.StepsLeft = b - 1
-	Fn5225(m, v)
+	Fn5240(m, v)
 	a = m.M
 	b = m.StepsLeft
 	J = 1
@@ -43818,7 +39705,7 @@ w:
 	for {
 	}
 }
-func Fn9975(m *base.Module) int32 {
+func Fn9990(m *base.Module) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -43949,7 +39836,7 @@ m:
 	aK = m.G0
 	J = aK - 16
 	m.G0 = J
-	aL = *(*int32)(unsafe.Add(a, _consts[21]))
+	aL = *(*int32)(unsafe.Add(a, _consts[34]))
 	i = aL
 	d = J
 	goto n
@@ -44061,13 +39948,13 @@ G:
 	v = a5 - 16
 	m.G0 = v
 	Q = *(*int32)(unsafe.Add(a, _consts[4]))
-	R = *(*int32)(unsafe.Add(a, _consts[21]))
+	R = *(*int32)(unsafe.Add(a, _consts[34]))
 	if R != 0 {
 		n = R
 		goto d
 	}
 	m.StepsLeft = b - 1
-	S = Fn11109(m)
+	S = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(v)+8)) = S
@@ -44090,13 +39977,13 @@ I:
 	if V == 0 {
 		goto N
 	}
-	Z = *(*int32)(unsafe.Add(a, _consts[21]))
+	Z = *(*int32)(unsafe.Add(a, _consts[34]))
 	if Z != 0 {
 		w = Z
 		goto e
 	}
 	m.StepsLeft = b - 1
-	aa = Fn11109(m)
+	aa = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(o)+12)) = aa
@@ -44121,7 +40008,7 @@ N:
 K:
 	y = 0
 	m.StepsLeft = b - 1
-	Fn11453(m, x, p, y, y, l)
+	Fn11468(m, x, p, y, y, l)
 	a = m.M
 	b = m.StepsLeft
 	bc = m.G1
@@ -44133,7 +40020,7 @@ L:
 	m.G0 = o + 16
 	goto c
 t:
-	bp = *(*int32)(unsafe.Add(a, _consts[21]))
+	bp = *(*int32)(unsafe.Add(a, _consts[34]))
 	if bp != 0 {
 		goto f
 	}
@@ -44144,11 +40031,11 @@ t:
 		goto f
 	}
 	m.StepsLeft = b - 1
-	Fn10066(m, z, af)
+	Fn10081(m, z, af)
 	a = m.M
 	b = m.StepsLeft
 f:
-	ag = *(*int32)(unsafe.Add(a, _consts[71]))
+	ag = *(*int32)(unsafe.Add(a, _consts[76]))
 	ah = ag + 20
 	br = int32(*(*uint8)(unsafe.Add(a, uint32(ag+16))))
 	if br&1 == 0 {
@@ -44250,12 +40137,12 @@ S:
 	am = bI
 	goto T
 U:
-	bK = *(*int32)(unsafe.Add(a, _consts[24]))
+	bK = *(*int32)(unsafe.Add(a, _consts[23]))
 	A = bK
 	goto V
 W:
 	m.StepsLeft = b - 1
-	bM = Fn3979(m, A, s)
+	bM = Fn3994(m, A, s)
 	a = m.M
 	b = m.StepsLeft
 	bN = m.G1
@@ -44268,12 +40155,12 @@ Y:
 	aq = ao
 	goto g
 x:
-	b0 = *(*int32)(unsafe.Add(a, _consts[71]))
+	b0 = *(*int32)(unsafe.Add(a, _consts[76]))
 	B = b0
 	goto y
 z:
 	m.StepsLeft = b - 1
-	Fn9470(m, B, 4665, t)
+	Fn9485(m, B, 4676, t)
 	a = m.M
 	b = m.StepsLeft
 	b2 = m.G1
@@ -44285,7 +40172,7 @@ z:
 	}
 	goto A
 B:
-	b4 = *(*int32)(unsafe.Add(a, _consts[21]))
+	b4 = *(*int32)(unsafe.Add(a, _consts[34]))
 	if b4 == 0 {
 		goto aa
 	}
@@ -44306,7 +40193,7 @@ aa:
 		goto h
 	}
 	m.StepsLeft = b - 1
-	Fn10068(m, c, as)
+	Fn10083(m, c, as)
 	a = m.M
 	b = m.StepsLeft
 h:
@@ -44324,12 +40211,12 @@ ad:
 ac:
 	*(*int32)(unsafe.Add(a, uint32(c+44))) = 0
 	m.StepsLeft = b - 1
-	Fn10050(m, c+40)
+	Fn10065(m, c+40)
 	a = m.M
 	b = m.StepsLeft
 	goto ad
 }
-func Fn9994(m *base.Module, l0 int32) int32 {
+func Fn10009(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -44588,7 +40475,7 @@ c:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	aT = Fn7637(m, c, 5, 25250524, 3377)
+	aT = Fn7652(m, c, 5, 25250625, 3377)
 	a = m.M
 	b = m.StepsLeft
 	aU = m.G1
@@ -44712,7 +40599,7 @@ P:
 	goto Q
 R:
 	m.StepsLeft = b - 1
-	bs = Fn4576(m, q)
+	bs = Fn4591(m, q)
 	a = m.M
 	b = m.StepsLeft
 	bt = m.G1
@@ -44739,7 +40626,7 @@ e:
 	goto d
 r:
 	m.StepsLeft = b - 1
-	bI = Fn9955(m, n, p, r, 0)
+	bI = Fn9970(m, n, p, r, 0)
 	a = m.M
 	b = m.StepsLeft
 	bJ = m.G1
@@ -44758,7 +40645,7 @@ t:
 	m.StepsLeft = b
 	return base.B2i32(ah == 10)
 }
-func Fn9995(m *base.Module, l0 int32) int32 {
+func Fn10010(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -45017,7 +40904,7 @@ c:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	aU = Fn7637(m, c, 5, 25250524, 3377)
+	aU = Fn7652(m, c, 5, 25250625, 3377)
 	a = m.M
 	b = m.StepsLeft
 	aV = m.G1
@@ -45141,7 +41028,7 @@ P:
 	goto Q
 R:
 	m.StepsLeft = b - 1
-	bt = Fn4576(m, q)
+	bt = Fn4591(m, q)
 	a = m.M
 	b = m.StepsLeft
 	bu = m.G1
@@ -45168,7 +41055,7 @@ e:
 	goto d
 r:
 	m.StepsLeft = b - 1
-	bJ = Fn9955(m, n, p, r, 0)
+	bJ = Fn9970(m, n, p, r, 0)
 	a = m.M
 	b = m.StepsLeft
 	bK = m.G1
@@ -45188,7 +41075,7 @@ t:
 	m.StepsLeft = b
 	return base.B2i32(ah == ai)
 }
-func Fn9996(m *base.Module, l0 int32) int32 {
+func Fn10011(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -45447,7 +41334,7 @@ c:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	aT = Fn7637(m, c, 5, 25250524, 3377)
+	aT = Fn7652(m, c, 5, 25250625, 3377)
 	a = m.M
 	b = m.StepsLeft
 	aU = m.G1
@@ -45571,7 +41458,7 @@ P:
 	goto Q
 R:
 	m.StepsLeft = b - 1
-	bs = Fn4576(m, q)
+	bs = Fn4591(m, q)
 	a = m.M
 	b = m.StepsLeft
 	bt = m.G1
@@ -45598,7 +41485,7 @@ e:
 	goto d
 r:
 	m.StepsLeft = b - 1
-	bI = Fn9955(m, n, p, r, 0)
+	bI = Fn9970(m, n, p, r, 0)
 	a = m.M
 	b = m.StepsLeft
 	bJ = m.G1
@@ -45617,7 +41504,7 @@ t:
 	m.StepsLeft = b
 	return base.B2i32(ah == 2)
 }
-func Fn9997(m *base.Module, l0 int32) int32 {
+func Fn10012(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -45876,7 +41763,7 @@ c:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	aT = Fn7637(m, c, 5, 25250524, 3377)
+	aT = Fn7652(m, c, 5, 25250625, 3377)
 	a = m.M
 	b = m.StepsLeft
 	aU = m.G1
@@ -46000,7 +41887,7 @@ P:
 	goto Q
 R:
 	m.StepsLeft = b - 1
-	bs = Fn4576(m, q)
+	bs = Fn4591(m, q)
 	a = m.M
 	b = m.StepsLeft
 	bt = m.G1
@@ -46027,7 +41914,7 @@ e:
 	goto d
 r:
 	m.StepsLeft = b - 1
-	bI = Fn9955(m, n, p, r, 0)
+	bI = Fn9970(m, n, p, r, 0)
 	a = m.M
 	b = m.StepsLeft
 	bJ = m.G1
@@ -46046,7 +41933,356 @@ t:
 	m.StepsLeft = b
 	return base.B2i32(ah == 0)
 }
-func Fn10077(m *base.Module, l0 int32) int32 {
+func Fn10014(m *base.Module, l0 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var f, F, G, H, I, J, g, K, L, N, c, h, i, O, P, Q int32
+	var R, S, T, U, j, V, p, W, X, d, Y, k, Z, l, q, r int32
+	var s, t, u, v, w, x, e, y, aa, n, ab, ac, z, ad, ae, A int32
+	var B, C, D, af, ag, ah, ai, aj, ak, o, al, am, an int32
+	var E int64
+	f = 0
+	F = m.G1
+	if F == 2 {
+		goto c
+	}
+	c = l0
+	h = f
+	i = f
+d:
+	O = m.G1
+	if O == 2 {
+		goto e
+	}
+	j = f
+f:
+	V = m.G1
+	p = 0
+	if base.B2i32(V == p)|base.B2i32(j == p) != 0 {
+		goto g
+	}
+	d = i
+h:
+	Y = m.G1
+	if Y == 0 {
+		goto i
+	}
+	k = h
+j:
+	Z = m.G1
+	if Z == 0 {
+		goto k
+	}
+	e = c
+	y = k
+l:
+	aa = m.G1
+	if base.B2i32(aa == 0)|base.B2i32(j == 1) != 0 {
+		goto m
+	}
+	z = e
+n:
+	ad = m.G1
+	if ad == 0 {
+		goto o
+	}
+a:
+	ae = m.G1
+	if ae == 0 {
+		goto p
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+c:
+	G = m.G2
+	H = m.G2
+	I = *(*int32)(unsafe.Add(a, uint32(H)))
+	*(*int32)(unsafe.Add(a, uint32(G))) = I - 12
+	J = m.G2
+	g = *(*int32)(unsafe.Add(a, uint32(J)))
+	K = *(*int32)(unsafe.Add(a, uint32(g)))
+	L = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	N = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	c = K
+	h = N
+	i = L
+	goto d
+b:
+	af = m.G2
+	ag = *(*int32)(unsafe.Add(a, uint32(af)))
+	*(*int32)(unsafe.Add(a, uint32(ag))) = D
+	ah = m.G2
+	ai = m.G2
+	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
+	*(*int32)(unsafe.Add(a, uint32(ah))) = aj + 4
+	ak = m.G2
+	o = *(*int32)(unsafe.Add(a, uint32(ak)))
+	*(*int32)(unsafe.Add(a, uint32(o))) = A
+	*(*int32)(unsafe.Add(a, uint32(o)+4)) = B
+	*(*int32)(unsafe.Add(a, uint32(o)+8)) = C
+	al = m.G2
+	am = m.G2
+	an = *(*int32)(unsafe.Add(a, uint32(am)))
+	*(*int32)(unsafe.Add(a, uint32(al))) = an + 12
+	m.StepsLeft = b
+	return 0
+e:
+	P = m.G2
+	Q = m.G2
+	R = *(*int32)(unsafe.Add(a, uint32(Q)))
+	*(*int32)(unsafe.Add(a, uint32(P))) = R - 4
+	S = m.G2
+	T = *(*int32)(unsafe.Add(a, uint32(S)))
+	U = *(*int32)(unsafe.Add(a, uint32(T)))
+	j = U
+	goto f
+g:
+	m.StepsLeft = b - 1
+	W = Fn5805(m, 16)
+	a = m.M
+	b = m.StepsLeft
+	X = m.G1
+	if X == 1 {
+		A = c
+		B = h
+		C = i
+		D = 0
+		goto b
+	}
+	d = W
+	goto h
+i:
+	E = 0
+	*(*int64)(unsafe.Add(a, uint32(d)+8)) = E
+	*(*int64)(unsafe.Add(a, uint32(d))) = E
+	k = base.B2i32(c <= 0)
+	goto j
+k:
+	if k != 0 {
+		goto a
+	}
+	l = 2
+	q = 3
+	r = int32(uint32(c) >> (uint(q) % 32))
+	s = r | int32(uint32(int32(uint32(c)>>(uint(l)%32))|c|r)>>(uint(l)%32))
+	t = 4
+	u = s | int32(uint32(s)>>(uint(t)%32))
+	v = u | int32(uint32(u)>>8)
+	w = int32(uint32(v) >> 16)
+	x = (v|w)<<(uint(l)%32) + t
+	*(*int32)(unsafe.Add(a, uint32(d))) = x
+	e = x << (uint(q) % 32)
+	y = w
+	goto l
+m:
+	n = 1
+	m.StepsLeft = b - 1
+	ab = Fn5644(m, n, e)
+	a = m.M
+	b = m.StepsLeft
+	ac = m.G1
+	if ac == n {
+		A = e
+		B = y
+		C = d
+		D = n
+		goto b
+	}
+	z = ab
+	goto n
+o:
+	*(*int32)(unsafe.Add(a, uint32(d)+12)) = z
+	goto a
+p:
+	m.StepsLeft = b
+	return d
+}
+func Fn10040(m *base.Module, l0 int32) {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var c, F, G, H, I, J, d, K, L, N, O, P, Q, e, q, r int32
+	var s, t, u, R, S, T, U, V, W, X, v, Y, w, x, k, y int32
+	var z, A, g, i, h, B, Z, j, aa, ab, l, C, D, ac, n, o int32
+	var ad, E, ae, p, af, ag, ah, ai, aj, ak, al, am, f, an, ao, ap int32
+	c = 0
+	F = m.G1
+	if F == 2 {
+		goto c
+	}
+	e = l0
+	q = c
+	r = c
+	s = c
+	t = c
+	u = c
+d:
+	R = m.G1
+	if R == 2 {
+		goto e
+	}
+	v = c
+f:
+	Y = m.G1
+	if Y == 0 {
+		goto g
+	}
+	k = q
+	y = r
+	z = s
+	A = t
+h:
+	g = y
+	i = z
+	h = A
+	B = u
+i:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	Z = m.G1
+	if Z != 0 {
+		goto j
+	}
+	j = base.B2i32(g == 0)
+k:
+	aa = m.G1
+	if aa == 0 {
+		goto l
+	}
+	n = g
+	o = j
+m:
+	ad = m.G1
+	E = 0
+	if base.B2i32(ad == E)|base.B2i32(v == E) != 0 {
+		goto n
+	}
+o:
+	p = o
+b:
+	af = m.G1
+	if af == 0 {
+		goto p
+	}
+a:
+	m.StepsLeft = b
+	return
+c:
+	G = m.G2
+	H = m.G2
+	I = *(*int32)(unsafe.Add(a, uint32(H)))
+	*(*int32)(unsafe.Add(a, uint32(G))) = I - 24
+	J = m.G2
+	d = *(*int32)(unsafe.Add(a, uint32(J)))
+	K = *(*int32)(unsafe.Add(a, uint32(d)))
+	L = *(*int32)(unsafe.Add(a, uint32(d)+4))
+	N = *(*int32)(unsafe.Add(a, uint32(d)+8))
+	O = *(*int32)(unsafe.Add(a, uint32(d)+12))
+	P = *(*int32)(unsafe.Add(a, uint32(d)+16))
+	Q = *(*int32)(unsafe.Add(a, uint32(d)+20))
+	e = K
+	q = Q
+	r = L
+	s = N
+	t = O
+	u = P
+	goto d
+q:
+	ah = m.G2
+	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
+	*(*int32)(unsafe.Add(a, uint32(ai))) = 0
+	aj = m.G2
+	ak = m.G2
+	al = *(*int32)(unsafe.Add(a, uint32(ak)))
+	*(*int32)(unsafe.Add(a, uint32(aj))) = al + 4
+	am = m.G2
+	f = *(*int32)(unsafe.Add(a, uint32(am)))
+	*(*int32)(unsafe.Add(a, uint32(f))) = e
+	*(*int32)(unsafe.Add(a, uint32(f)+4)) = n
+	*(*int32)(unsafe.Add(a, uint32(f)+8)) = i
+	*(*int32)(unsafe.Add(a, uint32(f)+12)) = h
+	*(*int32)(unsafe.Add(a, uint32(f)+16)) = o
+	*(*int32)(unsafe.Add(a, uint32(f)+20)) = k
+	an = m.G2
+	ao = m.G2
+	ap = *(*int32)(unsafe.Add(a, uint32(ao)))
+	*(*int32)(unsafe.Add(a, uint32(an))) = ap + 24
+	m.StepsLeft = b
+	return
+e:
+	S = m.G2
+	T = m.G2
+	U = *(*int32)(unsafe.Add(a, uint32(T)))
+	*(*int32)(unsafe.Add(a, uint32(S))) = U - 4
+	V = m.G2
+	W = *(*int32)(unsafe.Add(a, uint32(V)))
+	X = *(*int32)(unsafe.Add(a, uint32(W)))
+	v = X
+	goto f
+g:
+	w = *(*int32)(unsafe.Add(a, uint32(e+12)))
+	if w == 0 {
+		goto a
+	}
+	x = *(*int32)(unsafe.Add(a, uint32(e)))
+	if x <= 0 {
+		goto a
+	}
+	k = e + 12
+	y = w
+	z = x - 1
+	A = 0
+	goto h
+j:
+	j = B
+	goto k
+l:
+	if j != 0 {
+		p = j
+		goto b
+	}
+	ab = *(*int32)(unsafe.Add(a, uint32(e)))
+	l = 2
+	C = *(*int32)(unsafe.Add(a, uint32(g+(h+ab<<(uint(l)%32)))))
+	D = base.B2i32(uint32(C) < uint32(l))
+	if uint32(C) < uint32(l) {
+		p = D
+		goto b
+	}
+	ac = *(*int32)(unsafe.Add(a, uint32(g+h)))
+	n = ac
+	o = D
+	goto m
+n:
+	m.StepsLeft = b - 1
+	Fn5695(m, n)
+	a = m.M
+	b = m.StepsLeft
+	ae = m.G1
+	if ae == 1 {
+		goto q
+	}
+	goto o
+p:
+	if i == 0 {
+		goto a
+	}
+	ag = *(*int32)(unsafe.Add(a, uint32(k)))
+	g = ag
+	i = i - 1
+	h = h + 4
+	B = p
+	goto i
+}
+func Fn10092(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -46197,7 +42433,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27865840 {
+	if n == 27869552 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -46208,7 +42444,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27865840)
+	Fn5106(m, h, 27869552)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -46247,7 +42483,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25171224)
+	Fn5107(m, c, 25171224)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -46264,7 +42500,7 @@ t:
 	for {
 	}
 }
-func Fn10125(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn10140(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -46415,7 +42651,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if o == 27865840 {
+	if o == 27869552 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(o+52)))
@@ -46426,7 +42662,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, f, 27865840)
+	Fn5106(m, f, 27869552)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -46465,7 +42701,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25171224)
+	Fn5107(m, c, 25171224)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -46482,7 +42718,7 @@ t:
 	for {
 	}
 }
-func Fn10252(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn10267(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -46647,7 +42883,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	aK = Fn9985(m, k)
+	aK = Fn10000(m, k)
 	a = m.M
 	b = m.StepsLeft
 	aL = m.G1
@@ -46665,7 +42901,7 @@ o:
 		goto A
 	}
 	d = i
-	e = 27870656
+	e = 27874368
 	h = l
 	O = l
 B:
@@ -46830,7 +43066,7 @@ U:
 	goto J
 K:
 	m.StepsLeft = b - 1
-	Fn5091(m, p, e)
+	Fn5106(m, p, e)
 	a = m.M
 	b = m.StepsLeft
 	a9 = m.G1
@@ -46865,7 +43101,7 @@ P:
 	goto Q
 R:
 	m.StepsLeft = b - 1
-	Fn5092(m, d, A)
+	Fn5107(m, d, A)
 	a = m.M
 	b = m.StepsLeft
 	W = 1
@@ -46925,7 +43161,7 @@ z:
 	m.StepsLeft = b
 	return u
 }
-func Fn10277(m *base.Module, l0 int32) int32 {
+func Fn10292(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -47075,7 +43311,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27866800 {
+	if n == 27870512 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -47086,7 +43322,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27866800)
+	Fn5106(m, h, 27870512)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -47117,7 +43353,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25221591)
+	Fn5107(m, c, 25221658)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -47134,7 +43370,7 @@ t:
 	for {
 	}
 }
-func Fn10278(m *base.Module, l0 int32) int32 {
+func Fn10293(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -47284,7 +43520,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27866800 {
+	if n == 27870512 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -47295,7 +43531,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27866800)
+	Fn5106(m, h, 27870512)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -47334,7 +43570,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25221591)
+	Fn5107(m, c, 25221658)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -47351,7 +43587,7 @@ t:
 	for {
 	}
 }
-func Fn10373(m *base.Module, l0 int32) int32 {
+func Fn10388(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -47487,7 +43723,7 @@ w:
 c:
 	switch c {
 	case 0:
-		e = 28506500
+		e = 28510228
 		goto a
 	default:
 	case 2:
@@ -47498,18 +43734,18 @@ c:
 	if c&1 != 0 {
 		goto z
 	}
-	G = 28507996
+	G = 28511708
 A:
 	e = G
 	goto a
 y:
-	e = 28506496
+	e = 28510224
 	goto a
 x:
-	e = 28506492
+	e = 28510220
 	goto a
 z:
-	G = 28506428
+	G = 28510156
 	goto A
 t:
 	J = 0
@@ -47537,7 +43773,7 @@ k:
 	}
 	t = j
 	u = 32
-	k = 27867104
+	k = 27870816
 	L = s
 	N = s
 D:
@@ -47633,7 +43869,7 @@ G:
 	v = aH - 16
 	m.G0 = v
 	m.StepsLeft = b - 1
-	P = Fn11109(m)
+	P = Fn11124(m)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(v)+12)) = P
@@ -47645,7 +43881,7 @@ G:
 	goto H
 I:
 	m.StepsLeft = b - 1
-	aM = Fn5628(m, w, t, u, k)
+	aM = Fn5643(m, w, t, u, k)
 	a = m.M
 	b = m.StepsLeft
 	aN = m.G1
@@ -47680,7 +43916,7 @@ M:
 	goto N
 o:
 	m.StepsLeft = b - 1
-	a5 = Fn10370(m, d, c)
+	a5 = Fn10385(m, d, c)
 	a = m.M
 	b = m.StepsLeft
 	U = 1
@@ -47696,7 +43932,7 @@ o:
 	goto p
 q:
 	m.StepsLeft = b - 1
-	a8 = Fn10338(m, n)
+	a8 = Fn10353(m, n)
 	a = m.M
 	b = m.StepsLeft
 	a9 = m.G1
@@ -47713,7 +43949,7 @@ s:
 	m.StepsLeft = b
 	return V
 }
-func Fn10474(m *base.Module, l0 int32) {
+func Fn10489(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -47864,33 +44100,139 @@ s:
 	}
 u:
 	m.StepsLeft = b - 1
-	Fn5815(m, c, 72)
+	Fn5830(m, c, 72)
 	a = m.M
 	b = m.StepsLeft
 	goto l
 p:
 	W = *(*int32)(unsafe.Add(a, uint32(c - -64)))
 	m.StepsLeft = b - 1
-	Fn5815(m, W, u)
+	Fn5830(m, W, u)
 	a = m.M
 	b = m.StepsLeft
 	goto q
 r:
 	X = *(*int32)(unsafe.Add(a, uint32(c+36)))
 	m.StepsLeft = b - 1
-	Fn5815(m, X, v)
+	Fn5830(m, X, v)
 	a = m.M
 	b = m.StepsLeft
 	goto s
 t:
 	Y = *(*int32)(unsafe.Add(a, uint32(c+52)))
 	m.StepsLeft = b - 1
-	Fn5815(m, Y, w)
+	Fn5830(m, Y, w)
 	a = m.M
 	b = m.StepsLeft
 	goto u
 }
-func Fn10599(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn10575(m *base.Module, l0 int32, l1 int32) float64 {
+	f := m.M
+	var u, v, g, C, j, h, a, D, k, c, E, l, d, F, n, e int32
+	var G, o, p, w, b, x, H, y, z, I, i, q, r, A, J, B int32
+	var s, t int32
+	_, _, _, _ = D, E, F, G
+	u = 0
+	v = 16
+	g = l0 + 20
+	C = *(*int32)(unsafe.Add(f, uint32(l0+v)))
+	j = g + C<<2
+	h = j - 4
+	a = *(*int32)(unsafe.Add(f, uint32(h)))
+	D = base.B2i32(uint32(a) < 65536)
+	if uint32(a) < 65536 {
+		k = v
+	} else {
+		k = u
+	}
+	if uint32(a) < 65536 {
+		c = a << 16
+	} else {
+		c = a
+	}
+	E = base.B2i32(uint32(c) < 16777216)
+	if uint32(c) < 16777216 {
+		l = k | 8
+	} else {
+		l = k
+	}
+	if uint32(c) < 16777216 {
+		d = c << 8
+	} else {
+		d = c
+	}
+	F = base.B2i32(uint32(d) < 268435456)
+	if uint32(d) < 268435456 {
+		n = l | 4
+	} else {
+		n = l
+	}
+	if uint32(d) < 268435456 {
+		e = d << 4
+	} else {
+		e = d
+	}
+	G = base.B2i32(uint32(e) < 1073741824)
+	if uint32(e) < 1073741824 {
+		o = n | 2
+	} else {
+		o = n
+	}
+	if uint32(e) < 1073741824 {
+		p = e << 2
+	} else {
+		p = e
+	}
+	if uint32(p) < 1073741824 {
+		w = 32
+	} else {
+		w = o + 1
+	}
+	if p < 0 {
+		b = o
+	} else {
+		b = w
+	}
+	*(*int32)(unsafe.Add(f, uint32(l1))) = 32 - b
+	if uint32(b) <= 10 {
+		x = 11 - b
+		if uint32(g) < uint32(h) {
+			H = *(*int32)(unsafe.Add(f, uint32(j-8)))
+			y = H
+		} else {
+			y = 0
+		}
+		s = int32(int64(a<<(uint(b+21)%32)) | int64(int32(uint32(y)>>(uint(x)%32))))
+		t = int32(uint32(a) >> (uint(x) % 32))
+	} else {
+		if uint32(g) < uint32(h) {
+			z = j - 8
+			I = *(*int32)(unsafe.Add(f, uint32(z)))
+			i = I
+			q = z
+		} else {
+			i = u
+			q = h
+		}
+		r = b - 11
+		if r == 0 {
+			s = i
+			t = a
+		} else {
+			A = 43 - b
+			if uint32(g) < uint32(q) {
+				J = *(*int32)(unsafe.Add(f, uint32(q-4)))
+				B = J
+			} else {
+				B = 0
+			}
+			s = int32(int64(i<<(uint(r)%32)) | int64(int32(uint32(B)>>(uint(A)%32))))
+			t = int32(int64(a<<(uint(r)%32)) | int64(int32(uint32(i)>>(uint(A)%32))))
+		}
+	}
+	return base.F64_reinterpret_i64(base.I64_extend_i32_u(s) | base.I64_extend_i32_u(t|1072693248)<<32)
+}
+func Fn10614(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -48017,7 +44359,7 @@ f:
 h:
 	w = 1
 	m.StepsLeft = b - 1
-	ae = Fn10600(m, f, w, h)
+	ae = Fn10615(m, f, w, h)
 	a = m.M
 	b = m.StepsLeft
 	af = m.G1
@@ -48129,9 +44471,9 @@ y:
 	az = m.G0
 	q = az - 16
 	m.G0 = q
-	aA = *(*int32)(unsafe.Add(a, _consts[72]))
+	aA = *(*int32)(unsafe.Add(a, _consts[77]))
 	m.StepsLeft = b - 1
-	aB = Fn9972(m, f)
+	aB = Fn9987(m, f)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(q))) = aB
@@ -48140,7 +44482,7 @@ y:
 	goto z
 A:
 	m.StepsLeft = b - 1
-	Fn5051(m, r, 25210623, s)
+	Fn5066(m, r, 25210690, s)
 	a = m.M
 	b = m.StepsLeft
 	aD = m.G1
@@ -48158,16 +44500,16 @@ t:
 	}
 p:
 	d = *(*int32)(unsafe.Add(a, uint32(o)))
-	*(*int32)(unsafe.Add(a, uint32(d+24))) = 4935
-	*(*int32)(unsafe.Add(a, uint32(d+20))) = 4936
+	*(*int32)(unsafe.Add(a, uint32(d+24))) = 4946
+	*(*int32)(unsafe.Add(a, uint32(d+20))) = 4947
 	G = 16
-	*(*int32)(unsafe.Add(a, uint32(d+G))) = 4937
-	*(*int32)(unsafe.Add(a, uint32(d+12))) = 4938
+	*(*int32)(unsafe.Add(a, uint32(d+G))) = 4948
+	*(*int32)(unsafe.Add(a, uint32(d+12))) = 4949
 	*(*int32)(unsafe.Add(a, uint32(d+8))) = j
 	m.G0 = g + G
 	goto q
 }
-func Fn10632(m *base.Module, l0 int32) {
+func Fn10647(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -48284,17 +44626,17 @@ f:
 	m.G0 = f
 	r = 0
 	*(*int32)(unsafe.Add(a, uint32(f)+12)) = r
-	T = *(*int32)(unsafe.Add(a, _consts[21]))
+	T = *(*int32)(unsafe.Add(a, _consts[34]))
 	if T != r {
 	}
-	U = *(*int32)(unsafe.Add(a, _consts[73]))
+	U = *(*int32)(unsafe.Add(a, _consts[78]))
 	g = U
 	h = f
 	k = f + 12
 	goto g
 h:
 	m.StepsLeft = b - 1
-	W = Fn9399(m, g, e, k)
+	W = Fn9414(m, g, e, k)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -48307,7 +44649,7 @@ h:
 	t = W
 	goto i
 j:
-	Z = *(*int32)(unsafe.Add(a, _consts[21]))
+	Z = *(*int32)(unsafe.Add(a, _consts[34]))
 	if Z != 0 {
 	}
 	u = *(*int32)(unsafe.Add(a, uint32(h)+12))
@@ -48326,7 +44668,7 @@ s:
 	goto o
 r:
 	m.StepsLeft = b - 1
-	Fn5680(m, l)
+	Fn5695(m, l)
 	a = m.M
 	b = m.StepsLeft
 	w = 1
@@ -48342,7 +44684,7 @@ p:
 	m.G0 = h + 16
 	goto q
 }
-func Fn10783(m *base.Module, l0 int32) {
+func Fn10798(m *base.Module, l0 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -48480,7 +44822,7 @@ g:
 	goto h
 i:
 	m.StepsLeft = b - 1
-	Fn5691(m, h)
+	Fn5706(m, h)
 	a = m.M
 	b = m.StepsLeft
 	K = m.G1
@@ -48496,7 +44838,7 @@ k:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5691(m, i)
+	Fn5706(m, i)
 	a = m.M
 	b = m.StepsLeft
 	s = 1
@@ -48513,7 +44855,7 @@ o:
 	goto p
 q:
 	m.StepsLeft = b - 1
-	Fn5691(m, j)
+	Fn5706(m, j)
 	a = m.M
 	b = m.StepsLeft
 	R = m.G1
@@ -48529,7 +44871,7 @@ s:
 	goto t
 u:
 	m.StepsLeft = b - 1
-	Fn5691(m, k)
+	Fn5706(m, k)
 	a = m.M
 	b = m.StepsLeft
 	U = m.G1
@@ -48545,7 +44887,7 @@ w:
 	goto x
 y:
 	m.StepsLeft = b - 1
-	Fn5691(m, l)
+	Fn5706(m, l)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -48561,7 +44903,7 @@ A:
 	goto B
 C:
 	m.StepsLeft = b - 1
-	Fn5691(m, n)
+	Fn5706(m, n)
 	a = m.M
 	b = m.StepsLeft
 	aa = m.G1
@@ -48574,7 +44916,7 @@ C:
 	goto b
 	goto b
 }
-func Fn10812(m *base.Module, l0 int32, l1 int32) {
+func Fn10827(m *base.Module, l0 int32, l1 int32) {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -48784,14 +45126,14 @@ u:
 	av = m.G0
 	D = av - 16
 	m.G0 = D
-	E = *(*int32)(unsafe.Add(a, _consts[37]))
+	E = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(D)+12)) = E
 	n = E
 	goto v
 w:
 	G = 1
 	m.StepsLeft = c - 1
-	Fn10808(m, n, G)
+	Fn10823(m, n, G)
 	a = m.M
 	c = m.StepsLeft
 	ax = m.G1
@@ -48824,7 +45166,7 @@ k:
 	*(*int32)(unsafe.Add(a, uint32(b-16))) = aM
 	goto l
 }
-func Fn11034(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn11049(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -48962,7 +45304,7 @@ m:
 	t = 0
 	u = 1
 	m.StepsLeft = b - 1
-	Z = Fn10864(m, h, e, t, u)
+	Z = Fn10879(m, h, e, t, u)
 	a = m.M
 	b = m.StepsLeft
 	aa = m.G1
@@ -49068,7 +45410,7 @@ w:
 	goto x
 y:
 	m.StepsLeft = b - 1
-	Fn5249(m, q, 6, 10)
+	Fn5264(m, q, 6, 10)
 	a = m.M
 	b = m.StepsLeft
 	aw = m.G1
@@ -49088,7 +45430,7 @@ t:
 	m.StepsLeft = b
 	return 10
 }
-func Fn11238(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn11253(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -49215,7 +45557,7 @@ f:
 	goto g
 h:
 	m.StepsLeft = b - 1
-	W = Fn10853(m, h)
+	W = Fn10868(m, h)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -49228,13 +45570,13 @@ h:
 	goto i
 j:
 	*(*int64)(unsafe.Add(a, uint32(c)+24)) = 0
-	*(*int32)(unsafe.Add(a, uint32(c)+20)) = 4983
+	*(*int32)(unsafe.Add(a, uint32(c)+20)) = 4994
 	*(*int32)(unsafe.Add(a, uint32(c)+16)) = o
 	*(*int32)(unsafe.Add(a, uint32(n))) = c + 8
 	goto k
 l:
 	m.StepsLeft = b - 1
-	aa = Fn11222(m, i, j, f)
+	aa = Fn11237(m, i, j, f)
 	a = m.M
 	b = m.StepsLeft
 	u = 1
@@ -49251,7 +45593,7 @@ n:
 	m.StepsLeft = b
 	return v
 }
-func Fn11264(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn11279(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	b := m.StepsLeft
 	a := m.M
 	var g, d, p, C, D, E, h, i, j, q, r, c, s, t, k, u int32
@@ -49364,7 +45706,7 @@ i:
 	y = F
 	goto j
 }
-func Fn11282(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn11297(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -49538,14 +45880,14 @@ m:
 	al = m.G0
 	z = al - 16
 	m.G0 = z
-	A = *(*int32)(unsafe.Add(a, _consts[37]))
+	A = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(z)+12)) = A
 	j = A
 	goto n
 o:
 	C = 1
 	m.StepsLeft = c - 1
-	Fn10808(m, j, C)
+	Fn10823(m, j, C)
 	a = m.M
 	c = m.StepsLeft
 	an = m.G1
@@ -49562,7 +45904,7 @@ g:
 	for {
 	}
 }
-func Fn11283(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn11298(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -49738,14 +46080,14 @@ m:
 	am = m.G0
 	A = am - 16
 	m.G0 = A
-	B = *(*int32)(unsafe.Add(a, _consts[37]))
+	B = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(A)+12)) = B
 	j = B
 	goto n
 o:
 	D = 1
 	m.StepsLeft = c - 1
-	Fn10808(m, j, D)
+	Fn10823(m, j, D)
 	a = m.M
 	c = m.StepsLeft
 	ao = m.G1
@@ -49762,7 +46104,7 @@ g:
 	for {
 	}
 }
-func Fn11289(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn11304(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -49938,14 +46280,14 @@ m:
 	am = m.G0
 	A = am - 16
 	m.G0 = A
-	B = *(*int32)(unsafe.Add(a, _consts[37]))
+	B = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(A)+12)) = B
 	j = B
 	goto n
 o:
 	D = 1
 	m.StepsLeft = c - 1
-	Fn10808(m, j, D)
+	Fn10823(m, j, D)
 	a = m.M
 	c = m.StepsLeft
 	ao = m.G1
@@ -49962,7 +46304,208 @@ g:
 	for {
 	}
 }
-func Fn11296(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn11305(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	c := m.StepsLeft
+	if c < 0 {
+		c = base.StepsOut(m, c)
+	}
+	a := m.M
+	var G, H, I, J, K, L, N, j, O, e, P, f, k, l, Q, n int32
+	var o, p, R, S, q, b, r, d, g, T, U, s, h, V, W, t int32
+	var u, v, w, X, x, y, Y, Z, aa, ab, ac, ad, ae, z, af, ag int32
+	var ah, ai, aj, ak, al, A, am, an, B, C, i, ao, D, E, ap, aq int32
+	var ar, as, at, au, av, F, aw, ax, ay, az, aA, aB, aC, aD, aE, aF int32
+	var aG, aH int32
+	G = m.G1
+	if G == 2 {
+		goto a
+	}
+	j = 0
+b:
+	O = m.G1
+	if O == 0 {
+		goto c
+	}
+d:
+	X = m.G1
+	x = 0
+	if base.B2i32(X == x)|base.B2i32(j == x) != 0 {
+		goto e
+	}
+f:
+	aC = m.G1
+	if aC == 0 {
+		goto g
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+h:
+	aD = m.G2
+	aE = *(*int32)(unsafe.Add(a, uint32(aD)))
+	*(*int32)(unsafe.Add(a, uint32(aE))) = 0
+	aF = m.G2
+	aG = m.G2
+	aH = *(*int32)(unsafe.Add(a, uint32(aG)))
+	*(*int32)(unsafe.Add(a, uint32(aF))) = aH + 4
+	m.StepsLeft = c
+	return 0
+a:
+	H = m.G2
+	I = m.G2
+	J = *(*int32)(unsafe.Add(a, uint32(I)))
+	*(*int32)(unsafe.Add(a, uint32(H))) = J - 4
+	K = m.G2
+	L = *(*int32)(unsafe.Add(a, uint32(K)))
+	N = *(*int32)(unsafe.Add(a, uint32(L)))
+	j = N
+	goto b
+c:
+	e = 4
+	P = *(*int32)(unsafe.Add(a, uint32(l2+e)))
+	f = 8
+	k = *(*int32)(unsafe.Add(a, uint32(P+f)))
+	l = *(*int32)(unsafe.Add(a, uint32(k+f)))
+	Q = *(*int32)(unsafe.Add(a, uint32(l+f)))
+	n = 16
+	o = *(*int32)(unsafe.Add(a, uint32(l+n)))
+	p = l1 + e
+	R = *(*int32)(unsafe.Add(a, uint32(p)))
+	S = *(*int32)(unsafe.Add(a, uint32(l2+n)))
+	q = 2
+	b = R - S<<(uint(q)%32)
+	*(*int32)(unsafe.Add(a, uint32(p))) = b - e
+	r = l0 + f
+	d = *(*int32)(unsafe.Add(a, uint32(r)))
+	g = d - 28
+	T = *(*int32)(unsafe.Add(a, uint32(o+e)))
+	if !(uint32(T<<(uint(q)%32)+b+40) < uint32(g)) {
+		goto d
+	}
+	U = *(*int32)(unsafe.Add(a, uint32(o)))
+	s = 8
+	*(*int64)(unsafe.Add(a, uint32(d-s))) = 0
+	h = 12
+	V = *(*int32)(unsafe.Add(a, uint32(l2+h)))
+	W = *(*int32)(unsafe.Add(a, uint32(l2+s)))
+	t = 20
+	u = b + t
+	*(*int32)(unsafe.Add(a, uint32(u))) = 286326787
+	v = 16
+	*(*int32)(unsafe.Add(a, uint32(b+v))) = W
+	*(*int32)(unsafe.Add(a, uint32(b+h))) = k
+	*(*int64)(unsafe.Add(a, uint32(b+4))) = 8589934594
+	*(*int32)(unsafe.Add(a, uint32(g))) = U
+	*(*int32)(unsafe.Add(a, uint32(d-h))) = u
+	*(*int32)(unsafe.Add(a, uint32(d-t))) = Q
+	w = 24
+	*(*int32)(unsafe.Add(a, uint32(d-w))) = b + w
+	*(*int32)(unsafe.Add(a, uint32(r))) = g
+	*(*int32)(unsafe.Add(a, uint32(d-v))) = V
+	m.StepsLeft = c
+	return 10
+e:
+	y = 0
+	Y = m.G1
+	if Y == 2 {
+		goto i
+	}
+	z = y
+j:
+	af = m.G1
+	if af == 2 {
+		goto k
+	}
+	A = y
+l:
+	am = m.G1
+	if am == 0 {
+		goto m
+	}
+	i = z
+n:
+	ao = m.G1
+	D = 0
+	if base.B2i32(ao == D)|base.B2i32(A == D) != 0 {
+		goto o
+	}
+p:
+	aq = m.G1
+	if aq == 0 {
+		goto q
+	}
+r:
+	aB = m.G1
+	if aB == 1 {
+		goto h
+	}
+	goto f
+i:
+	Z = m.G2
+	aa = m.G2
+	ab = *(*int32)(unsafe.Add(a, uint32(aa)))
+	*(*int32)(unsafe.Add(a, uint32(Z))) = ab - 4
+	ac = m.G2
+	ad = *(*int32)(unsafe.Add(a, uint32(ac)))
+	ae = *(*int32)(unsafe.Add(a, uint32(ad)))
+	z = ae
+	goto j
+s:
+	ar = m.G2
+	as = *(*int32)(unsafe.Add(a, uint32(ar)))
+	*(*int32)(unsafe.Add(a, uint32(as))) = 0
+	at = m.G2
+	au = m.G2
+	av = *(*int32)(unsafe.Add(a, uint32(au)))
+	F = 4
+	*(*int32)(unsafe.Add(a, uint32(at))) = av + F
+	aw = m.G2
+	ax = *(*int32)(unsafe.Add(a, uint32(aw)))
+	*(*int32)(unsafe.Add(a, uint32(ax))) = i
+	ay = m.G2
+	az = m.G2
+	aA = *(*int32)(unsafe.Add(a, uint32(az)))
+	*(*int32)(unsafe.Add(a, uint32(ay))) = aA + F
+	goto r
+k:
+	ag = m.G2
+	ah = m.G2
+	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
+	*(*int32)(unsafe.Add(a, uint32(ag))) = ai - 4
+	aj = m.G2
+	ak = *(*int32)(unsafe.Add(a, uint32(aj)))
+	al = *(*int32)(unsafe.Add(a, uint32(ak)))
+	A = al
+	goto l
+m:
+	an = m.G0
+	B = an - 16
+	m.G0 = B
+	C = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(B)+12)) = C
+	i = C
+	goto n
+o:
+	E = 1
+	m.StepsLeft = c - 1
+	Fn10823(m, i, E)
+	a = m.M
+	c = m.StepsLeft
+	ap = m.G1
+	if ap == E {
+		goto s
+	}
+	goto p
+q:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+g:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn11311(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -50139,14 +46682,14 @@ m:
 	an = m.G0
 	B = an - 16
 	m.G0 = B
-	C = *(*int32)(unsafe.Add(a, _consts[37]))
+	C = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(B)+12)) = C
 	j = C
 	goto n
 o:
 	E = 1
 	m.StepsLeft = c - 1
-	Fn10808(m, j, E)
+	Fn10823(m, j, E)
 	a = m.M
 	c = m.StepsLeft
 	ap = m.G1
@@ -50163,7 +46706,208 @@ g:
 	for {
 	}
 }
-func Fn11303(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+func Fn11312(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	c := m.StepsLeft
+	if c < 0 {
+		c = base.StepsOut(m, c)
+	}
+	a := m.M
+	var G, H, I, J, K, L, N, j, O, e, P, f, k, l, Q, n int32
+	var o, p, R, S, q, b, r, d, g, T, U, h, s, V, W, t int32
+	var u, v, w, X, x, y, Y, Z, aa, ab, ac, ad, ae, z, af, ag int32
+	var ah, ai, aj, ak, al, A, am, an, B, C, i, ao, D, E, ap, aq int32
+	var ar, as, at, au, av, F, aw, ax, ay, az, aA, aB, aC, aD, aE, aF int32
+	var aG, aH int32
+	G = m.G1
+	if G == 2 {
+		goto a
+	}
+	j = 0
+b:
+	O = m.G1
+	if O == 0 {
+		goto c
+	}
+d:
+	X = m.G1
+	x = 0
+	if base.B2i32(X == x)|base.B2i32(j == x) != 0 {
+		goto e
+	}
+f:
+	aC = m.G1
+	if aC == 0 {
+		goto g
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+h:
+	aD = m.G2
+	aE = *(*int32)(unsafe.Add(a, uint32(aD)))
+	*(*int32)(unsafe.Add(a, uint32(aE))) = 0
+	aF = m.G2
+	aG = m.G2
+	aH = *(*int32)(unsafe.Add(a, uint32(aG)))
+	*(*int32)(unsafe.Add(a, uint32(aF))) = aH + 4
+	m.StepsLeft = c
+	return 0
+a:
+	H = m.G2
+	I = m.G2
+	J = *(*int32)(unsafe.Add(a, uint32(I)))
+	*(*int32)(unsafe.Add(a, uint32(H))) = J - 4
+	K = m.G2
+	L = *(*int32)(unsafe.Add(a, uint32(K)))
+	N = *(*int32)(unsafe.Add(a, uint32(L)))
+	j = N
+	goto b
+c:
+	e = 4
+	P = *(*int32)(unsafe.Add(a, uint32(l2+e)))
+	f = 8
+	k = *(*int32)(unsafe.Add(a, uint32(P+f)))
+	l = *(*int32)(unsafe.Add(a, uint32(k+f)))
+	Q = *(*int32)(unsafe.Add(a, uint32(l+f)))
+	n = 16
+	o = *(*int32)(unsafe.Add(a, uint32(l+n)))
+	p = l1 + e
+	R = *(*int32)(unsafe.Add(a, uint32(p)))
+	S = *(*int32)(unsafe.Add(a, uint32(l2+n)))
+	q = 2
+	b = R - S<<(uint(q)%32)
+	*(*int32)(unsafe.Add(a, uint32(p))) = b - e
+	r = l0 + f
+	d = *(*int32)(unsafe.Add(a, uint32(r)))
+	g = d - 28
+	T = *(*int32)(unsafe.Add(a, uint32(o+e)))
+	if !(uint32(T<<(uint(q)%32)+b+44) < uint32(g)) {
+		goto d
+	}
+	U = *(*int32)(unsafe.Add(a, uint32(o)))
+	h = 8
+	*(*int64)(unsafe.Add(a, uint32(d-h))) = 0
+	s = 12
+	V = *(*int32)(unsafe.Add(a, uint32(l2+s)))
+	W = *(*int32)(unsafe.Add(a, uint32(l2+h)))
+	t = 24
+	u = b + t
+	*(*int32)(unsafe.Add(a, uint32(u))) = 286326787
+	v = 20
+	*(*int32)(unsafe.Add(a, uint32(b+v))) = W
+	w = 16
+	*(*int32)(unsafe.Add(a, uint32(b+w))) = k
+	*(*int64)(unsafe.Add(a, uint32(b+h))) = 8589934594
+	*(*int32)(unsafe.Add(a, uint32(g))) = U
+	*(*int32)(unsafe.Add(a, uint32(d-s))) = u
+	*(*int32)(unsafe.Add(a, uint32(d-v))) = Q
+	*(*int32)(unsafe.Add(a, uint32(d-t))) = b + 28
+	*(*int32)(unsafe.Add(a, uint32(r))) = g
+	*(*int32)(unsafe.Add(a, uint32(d-w))) = V
+	m.StepsLeft = c
+	return 10
+e:
+	y = 0
+	Y = m.G1
+	if Y == 2 {
+		goto i
+	}
+	z = y
+j:
+	af = m.G1
+	if af == 2 {
+		goto k
+	}
+	A = y
+l:
+	am = m.G1
+	if am == 0 {
+		goto m
+	}
+	i = z
+n:
+	ao = m.G1
+	D = 0
+	if base.B2i32(ao == D)|base.B2i32(A == D) != 0 {
+		goto o
+	}
+p:
+	aq = m.G1
+	if aq == 0 {
+		goto q
+	}
+r:
+	aB = m.G1
+	if aB == 1 {
+		goto h
+	}
+	goto f
+i:
+	Z = m.G2
+	aa = m.G2
+	ab = *(*int32)(unsafe.Add(a, uint32(aa)))
+	*(*int32)(unsafe.Add(a, uint32(Z))) = ab - 4
+	ac = m.G2
+	ad = *(*int32)(unsafe.Add(a, uint32(ac)))
+	ae = *(*int32)(unsafe.Add(a, uint32(ad)))
+	z = ae
+	goto j
+s:
+	ar = m.G2
+	as = *(*int32)(unsafe.Add(a, uint32(ar)))
+	*(*int32)(unsafe.Add(a, uint32(as))) = 0
+	at = m.G2
+	au = m.G2
+	av = *(*int32)(unsafe.Add(a, uint32(au)))
+	F = 4
+	*(*int32)(unsafe.Add(a, uint32(at))) = av + F
+	aw = m.G2
+	ax = *(*int32)(unsafe.Add(a, uint32(aw)))
+	*(*int32)(unsafe.Add(a, uint32(ax))) = i
+	ay = m.G2
+	az = m.G2
+	aA = *(*int32)(unsafe.Add(a, uint32(az)))
+	*(*int32)(unsafe.Add(a, uint32(ay))) = aA + F
+	goto r
+k:
+	ag = m.G2
+	ah = m.G2
+	ai = *(*int32)(unsafe.Add(a, uint32(ah)))
+	*(*int32)(unsafe.Add(a, uint32(ag))) = ai - 4
+	aj = m.G2
+	ak = *(*int32)(unsafe.Add(a, uint32(aj)))
+	al = *(*int32)(unsafe.Add(a, uint32(ak)))
+	A = al
+	goto l
+m:
+	an = m.G0
+	B = an - 16
+	m.G0 = B
+	C = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(B)+12)) = C
+	i = C
+	goto n
+o:
+	E = 1
+	m.StepsLeft = c - 1
+	Fn10823(m, i, E)
+	a = m.M
+	c = m.StepsLeft
+	ap = m.G1
+	if ap == E {
+		goto s
+	}
+	goto p
+q:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+g:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn11318(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -50340,14 +47084,14 @@ m:
 	an = m.G0
 	B = an - 16
 	m.G0 = B
-	C = *(*int32)(unsafe.Add(a, _consts[37]))
+	C = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, uint32(B)+12)) = C
 	i = C
 	goto n
 o:
 	E = 1
 	m.StepsLeft = c - 1
-	Fn10808(m, i, E)
+	Fn10823(m, i, E)
 	a = m.M
 	c = m.StepsLeft
 	ap = m.G1
@@ -50364,7 +47108,207 @@ g:
 	for {
 	}
 }
-func Fn11327(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
+func Fn11319(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
+	c := m.StepsLeft
+	if c < 0 {
+		c = base.StepsOut(m, c)
+	}
+	a := m.M
+	var F, G, H, I, J, K, L, j, N, e, O, f, k, l, P, n int32
+	var o, p, Q, R, q, b, r, d, g, S, T, s, h, U, V, t int32
+	var u, v, W, w, x, X, Y, Z, aa, ab, ac, ad, y, ae, af, ag int32
+	var ah, ai, aj, ak, z, al, am, A, B, i, an, C, D, ao, ap, aq int32
+	var ar, as, at, au, E, av, aw, ax, ay, az, aA, aB, aC, aD, aE, aF int32
+	var aG int32
+	F = m.G1
+	if F == 2 {
+		goto a
+	}
+	j = 0
+b:
+	N = m.G1
+	if N == 0 {
+		goto c
+	}
+d:
+	W = m.G1
+	w = 0
+	if base.B2i32(W == w)|base.B2i32(j == w) != 0 {
+		goto e
+	}
+f:
+	aB = m.G1
+	if aB == 0 {
+		goto g
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+h:
+	aC = m.G2
+	aD = *(*int32)(unsafe.Add(a, uint32(aC)))
+	*(*int32)(unsafe.Add(a, uint32(aD))) = 0
+	aE = m.G2
+	aF = m.G2
+	aG = *(*int32)(unsafe.Add(a, uint32(aF)))
+	*(*int32)(unsafe.Add(a, uint32(aE))) = aG + 4
+	m.StepsLeft = c
+	return 0
+a:
+	G = m.G2
+	H = m.G2
+	I = *(*int32)(unsafe.Add(a, uint32(H)))
+	*(*int32)(unsafe.Add(a, uint32(G))) = I - 4
+	J = m.G2
+	K = *(*int32)(unsafe.Add(a, uint32(J)))
+	L = *(*int32)(unsafe.Add(a, uint32(K)))
+	j = L
+	goto b
+c:
+	e = 4
+	O = *(*int32)(unsafe.Add(a, uint32(l2+e)))
+	f = 8
+	k = *(*int32)(unsafe.Add(a, uint32(O+f)))
+	l = *(*int32)(unsafe.Add(a, uint32(k+f)))
+	P = *(*int32)(unsafe.Add(a, uint32(l+f)))
+	n = 16
+	o = *(*int32)(unsafe.Add(a, uint32(l+n)))
+	p = l1 + e
+	Q = *(*int32)(unsafe.Add(a, uint32(p)))
+	R = *(*int32)(unsafe.Add(a, uint32(l2+n)))
+	q = 2
+	b = Q - R<<(uint(q)%32)
+	*(*int32)(unsafe.Add(a, uint32(p))) = b - e
+	r = l0 + f
+	d = *(*int32)(unsafe.Add(a, uint32(r)))
+	g = d - 28
+	S = *(*int32)(unsafe.Add(a, uint32(o+e)))
+	if !(uint32(S<<(uint(q)%32)+b+48) < uint32(g)) {
+		goto d
+	}
+	T = *(*int32)(unsafe.Add(a, uint32(o)))
+	s = 8
+	*(*int64)(unsafe.Add(a, uint32(d-s))) = 0
+	h = 12
+	U = *(*int32)(unsafe.Add(a, uint32(l2+h)))
+	V = *(*int32)(unsafe.Add(a, uint32(l2+s)))
+	t = b + 28
+	*(*int32)(unsafe.Add(a, uint32(t))) = 286326787
+	u = 24
+	*(*int32)(unsafe.Add(a, uint32(b+u))) = V
+	v = 20
+	*(*int32)(unsafe.Add(a, uint32(b+v))) = k
+	*(*int64)(unsafe.Add(a, uint32(b+h))) = 8589934594
+	*(*int32)(unsafe.Add(a, uint32(g))) = T
+	*(*int32)(unsafe.Add(a, uint32(d-h))) = t
+	*(*int32)(unsafe.Add(a, uint32(d-v))) = P
+	*(*int32)(unsafe.Add(a, uint32(d-u))) = b + 32
+	*(*int32)(unsafe.Add(a, uint32(r))) = g
+	*(*int32)(unsafe.Add(a, uint32(d-16))) = U
+	m.StepsLeft = c
+	return 10
+e:
+	x = 0
+	X = m.G1
+	if X == 2 {
+		goto i
+	}
+	y = x
+j:
+	ae = m.G1
+	if ae == 2 {
+		goto k
+	}
+	z = x
+l:
+	al = m.G1
+	if al == 0 {
+		goto m
+	}
+	i = y
+n:
+	an = m.G1
+	C = 0
+	if base.B2i32(an == C)|base.B2i32(z == C) != 0 {
+		goto o
+	}
+p:
+	ap = m.G1
+	if ap == 0 {
+		goto q
+	}
+r:
+	aA = m.G1
+	if aA == 1 {
+		goto h
+	}
+	goto f
+i:
+	Y = m.G2
+	Z = m.G2
+	aa = *(*int32)(unsafe.Add(a, uint32(Z)))
+	*(*int32)(unsafe.Add(a, uint32(Y))) = aa - 4
+	ab = m.G2
+	ac = *(*int32)(unsafe.Add(a, uint32(ab)))
+	ad = *(*int32)(unsafe.Add(a, uint32(ac)))
+	y = ad
+	goto j
+s:
+	aq = m.G2
+	ar = *(*int32)(unsafe.Add(a, uint32(aq)))
+	*(*int32)(unsafe.Add(a, uint32(ar))) = 0
+	as = m.G2
+	at = m.G2
+	au = *(*int32)(unsafe.Add(a, uint32(at)))
+	E = 4
+	*(*int32)(unsafe.Add(a, uint32(as))) = au + E
+	av = m.G2
+	aw = *(*int32)(unsafe.Add(a, uint32(av)))
+	*(*int32)(unsafe.Add(a, uint32(aw))) = i
+	ax = m.G2
+	ay = m.G2
+	az = *(*int32)(unsafe.Add(a, uint32(ay)))
+	*(*int32)(unsafe.Add(a, uint32(ax))) = az + E
+	goto r
+k:
+	af = m.G2
+	ag = m.G2
+	ah = *(*int32)(unsafe.Add(a, uint32(ag)))
+	*(*int32)(unsafe.Add(a, uint32(af))) = ah - 4
+	ai = m.G2
+	aj = *(*int32)(unsafe.Add(a, uint32(ai)))
+	ak = *(*int32)(unsafe.Add(a, uint32(aj)))
+	z = ak
+	goto l
+m:
+	am = m.G0
+	A = am - 16
+	m.G0 = A
+	B = *(*int32)(unsafe.Add(a, _consts[36]))
+	*(*int32)(unsafe.Add(a, uint32(A)+12)) = B
+	i = B
+	goto n
+o:
+	D = 1
+	m.StepsLeft = c - 1
+	Fn10823(m, i, D)
+	a = m.M
+	c = m.StepsLeft
+	ao = m.G1
+	if ao == D {
+		goto s
+	}
+	goto p
+q:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+g:
+	base.Wasm_trap_unreachable()
+	for {
+	}
+}
+func Fn11342(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 {
 	e := m.StepsLeft
 	if e < 0 {
 		e = base.StepsOut(m, e)
@@ -50510,7 +47454,7 @@ i:
 	m.StepsLeft = e
 	return x
 }
-func Fn11396(m *base.Module, l0 int32) int32 {
+func Fn11411(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -50660,7 +47604,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if n == 27872296 {
+	if n == 27876008 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(n+52)))
@@ -50671,7 +47615,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, h, 27872296)
+	Fn5106(m, h, 27876008)
 	a = m.M
 	b = m.StepsLeft
 	W = m.G1
@@ -50703,7 +47647,7 @@ v:
 	goto w
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25226676)
+	Fn5107(m, c, 25226777)
 	a = m.M
 	b = m.StepsLeft
 	x = 1
@@ -50720,7 +47664,7 @@ t:
 	for {
 	}
 }
-func Fn11507(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn11522(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -50870,7 +47814,7 @@ u:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if o == 27872800 {
+	if o == 27876512 {
 		goto p
 	}
 	t = *(*int32)(unsafe.Add(a, uint32(o+52)))
@@ -50881,7 +47825,7 @@ u:
 	goto l
 m:
 	m.StepsLeft = b - 1
-	Fn5091(m, f, 27872800)
+	Fn5106(m, f, 27876512)
 	a = m.M
 	b = m.StepsLeft
 	X = m.G1
@@ -50920,7 +47864,7 @@ x:
 	goto y
 r:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25177805)
+	Fn5107(m, c, 25177811)
 	a = m.M
 	b = m.StepsLeft
 	y = 1
@@ -50937,591 +47881,7 @@ t:
 	for {
 	}
 }
-func Fn11517(m *base.Module, l0 int32, l1 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var n, F, G, H, I, J, K, L, o, N, O, P, Q, R, S, T int32
-	var d, U, V, h, p, q, c, r, s, W, X, i, Y, e, Z, t int32
-	var u, aa, ab, v, ac, ad, f, ae, w, af, ag, x, ah, y, ai, aj int32
-	var ak, al, am, z, an, ao, j, g, ap, aq, ar, as, at, au, av, A int32
-	var aw, ax, B, ay, C, az, aA, aB, aC, aD, aE, aF, aG, D, aH, aI int32
-	var aJ, aK, aL, k, l, aM, aN, aO, aP, aQ, E, aR, aS, aT, aU, aV int32
-	n = 0
-	F = m.G1
-	if F == 2 {
-		goto b
-	}
-	o = l0
-c:
-	N = m.G1
-	if N == 2 {
-		goto d
-	}
-	d = n
-e:
-	U = m.G1
-	if U == 0 {
-		goto f
-	}
-	c = o
-	r = l1
-	s = n
-g:
-	W = m.G1
-	if W == 0 {
-		goto h
-	}
-	e = c
-i:
-	Z = m.G1
-	t = 0
-	if base.B2i32(Z == t)|base.B2i32(d == t) != 0 {
-		goto j
-	}
-k:
-	ab = m.G1
-	if ab == 0 {
-		goto l
-	}
-	v = e
-m:
-	ac = m.G1
-	if ac == 0 {
-		goto n
-	}
-	f = v
-o:
-	ae = m.G1
-	if base.B2i32(ae == 0)|base.B2i32(d == 1) != 0 {
-		goto p
-	}
-q:
-	ag = m.G1
-	if ag == 0 {
-		goto r
-	}
-	x = f
-s:
-	ah = m.G1
-	if base.B2i32(ah == 0)|base.B2i32(d == 2) != 0 {
-		goto t
-	}
-u:
-	aL = m.G1
-	if aL == 0 {
-		goto v
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-b:
-	G = m.G2
-	H = m.G2
-	I = *(*int32)(unsafe.Add(a, uint32(H)))
-	*(*int32)(unsafe.Add(a, uint32(G))) = I - 4
-	J = m.G2
-	K = *(*int32)(unsafe.Add(a, uint32(J)))
-	L = *(*int32)(unsafe.Add(a, uint32(K)))
-	o = L
-	goto c
-a:
-	aM = m.G2
-	aN = *(*int32)(unsafe.Add(a, uint32(aM)))
-	*(*int32)(unsafe.Add(a, uint32(aN))) = l
-	aO = m.G2
-	aP = m.G2
-	aQ = *(*int32)(unsafe.Add(a, uint32(aP)))
-	E = 4
-	*(*int32)(unsafe.Add(a, uint32(aO))) = aQ + E
-	aR = m.G2
-	aS = *(*int32)(unsafe.Add(a, uint32(aR)))
-	*(*int32)(unsafe.Add(a, uint32(aS))) = k
-	aT = m.G2
-	aU = m.G2
-	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
-	*(*int32)(unsafe.Add(a, uint32(aT))) = aV + E
-	m.StepsLeft = b
-	return 0
-d:
-	O = m.G2
-	P = m.G2
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	*(*int32)(unsafe.Add(a, uint32(O))) = Q - 4
-	R = m.G2
-	S = *(*int32)(unsafe.Add(a, uint32(R)))
-	T = *(*int32)(unsafe.Add(a, uint32(S)))
-	d = T
-	goto e
-f:
-	V = m.G0
-	h = V - 16
-	m.G0 = h
-	p = *(*int32)(unsafe.Add(a, _consts[37]))
-	*(*int32)(unsafe.Add(a, uint32(h)+12)) = p
-	q = *(*int32)(unsafe.Add(a, uint32(p+72)))
-	c = q
-	r = h
-	s = base.B2i32(q == 0)
-	goto g
-h:
-	if s != 0 {
-		Y = *(*int32)(unsafe.Add(a, _consts[3]))
-		e = Y
-		goto i
-	}
-	X = int32(*(*uint16)(unsafe.Add(a, uint32(c))))
-	if X&592 == 0 {
-		v = c
-		goto m
-	}
-	i = *(*int32)(unsafe.Add(a, uint32(c+28)))
-	if i == 10 {
-		x = i
-		goto s
-	}
-	m.G0 = r + 16
-	m.StepsLeft = b
-	return i
-j:
-	u = 0
-	m.StepsLeft = b - 1
-	Fn5051(m, e, 25278596, u)
-	a = m.M
-	b = m.StepsLeft
-	aa = m.G1
-	if aa == 1 {
-		k = e
-		l = u
-		goto a
-	}
-	goto k
-l:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-n:
-	ad = *(*int32)(unsafe.Add(a, _consts[3]))
-	f = ad
-	goto o
-p:
-	m.StepsLeft = b - 1
-	Fn5051(m, f, 25178329, 0)
-	a = m.M
-	b = m.StepsLeft
-	w = 1
-	af = m.G1
-	if af == w {
-		k = f
-		l = w
-		goto a
-	}
-	goto q
-r:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-t:
-	y = 0
-	ai = m.G1
-	if ai == 2 {
-		goto w
-	}
-	j = 25272481
-	g = y
-x:
-	ap = m.G1
-	if ap == 2 {
-		goto y
-	}
-	A = y
-z:
-	aw = m.G1
-	if aw == 0 {
-		goto A
-	}
-B:
-	ay = m.G1
-	C = 0
-	if base.B2i32(ay == C)|base.B2i32(A == C) != 0 {
-		goto C
-	}
-D:
-	aA = m.G1
-	if aA == 0 {
-		goto E
-	}
-F:
-	aK = m.G1
-	if aK == 1 {
-		k = x
-		l = 2
-		goto a
-	}
-	goto u
-w:
-	aj = m.G2
-	ak = m.G2
-	al = *(*int32)(unsafe.Add(a, uint32(ak)))
-	*(*int32)(unsafe.Add(a, uint32(aj))) = al - 8
-	am = m.G2
-	z = *(*int32)(unsafe.Add(a, uint32(am)))
-	an = *(*int32)(unsafe.Add(a, uint32(z)))
-	ao = *(*int32)(unsafe.Add(a, uint32(z)+4))
-	j = an
-	g = ao
-	goto x
-G:
-	aB = m.G2
-	aC = *(*int32)(unsafe.Add(a, uint32(aB)))
-	*(*int32)(unsafe.Add(a, uint32(aC))) = 0
-	aD = m.G2
-	aE = m.G2
-	aF = *(*int32)(unsafe.Add(a, uint32(aE)))
-	*(*int32)(unsafe.Add(a, uint32(aD))) = aF + 4
-	aG = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(aG)))
-	*(*int32)(unsafe.Add(a, uint32(D))) = j
-	*(*int32)(unsafe.Add(a, uint32(D)+4)) = g
-	aH = m.G2
-	aI = m.G2
-	aJ = *(*int32)(unsafe.Add(a, uint32(aI)))
-	*(*int32)(unsafe.Add(a, uint32(aH))) = aJ + 8
-	goto F
-y:
-	aq = m.G2
-	ar = m.G2
-	as = *(*int32)(unsafe.Add(a, uint32(ar)))
-	*(*int32)(unsafe.Add(a, uint32(aq))) = as - 4
-	at = m.G2
-	au = *(*int32)(unsafe.Add(a, uint32(at)))
-	av = *(*int32)(unsafe.Add(a, uint32(au)))
-	A = av
-	goto z
-A:
-	ax = m.G0
-	B = ax - 16
-	m.G0 = B
-	*(*int32)(unsafe.Add(a, uint32(B)+12)) = g
-	goto B
-C:
-	m.StepsLeft = b - 1
-	Fn5079(m, j, g)
-	a = m.M
-	b = m.StepsLeft
-	az = m.G1
-	if az == 1 {
-		goto G
-	}
-	goto D
-E:
-	m.StepsLeft = b - 1
-	Fn5082(m)
-	a = m.M
-	b = m.StepsLeft
-	base.Wasm_trap_unreachable()
-	for {
-	}
-v:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn11518(m *base.Module, l0 int32, l1 int32) int32 {
-	b := m.StepsLeft
-	if b < 0 {
-		b = base.StepsOut(m, b)
-	}
-	a := m.M
-	var n, F, G, H, I, J, K, L, o, N, O, P, Q, R, S, T int32
-	var d, U, V, h, p, q, c, r, s, W, X, i, Y, e, Z, t int32
-	var u, aa, ab, v, ac, ad, f, ae, w, af, ag, x, ah, y, ai, aj int32
-	var ak, al, am, z, an, ao, j, g, ap, aq, ar, as, at, au, av, A int32
-	var aw, ax, B, ay, C, az, aA, aB, aC, aD, aE, aF, aG, D, aH, aI int32
-	var aJ, aK, aL, k, l, aM, aN, aO, aP, aQ, E, aR, aS, aT, aU, aV int32
-	n = 0
-	F = m.G1
-	if F == 2 {
-		goto b
-	}
-	o = l0
-c:
-	N = m.G1
-	if N == 2 {
-		goto d
-	}
-	d = n
-e:
-	U = m.G1
-	if U == 0 {
-		goto f
-	}
-	c = o
-	r = l1
-	s = n
-g:
-	W = m.G1
-	if W == 0 {
-		goto h
-	}
-	e = c
-i:
-	Z = m.G1
-	t = 0
-	if base.B2i32(Z == t)|base.B2i32(d == t) != 0 {
-		goto j
-	}
-k:
-	ab = m.G1
-	if ab == 0 {
-		goto l
-	}
-	v = e
-m:
-	ac = m.G1
-	if ac == 0 {
-		goto n
-	}
-	f = v
-o:
-	ae = m.G1
-	if base.B2i32(ae == 0)|base.B2i32(d == 1) != 0 {
-		goto p
-	}
-q:
-	ag = m.G1
-	if ag == 0 {
-		goto r
-	}
-	x = f
-s:
-	ah = m.G1
-	if base.B2i32(ah == 0)|base.B2i32(d == 2) != 0 {
-		goto t
-	}
-u:
-	aL = m.G1
-	if aL == 0 {
-		goto v
-	}
-	base.Wasm_trap_unreachable()
-	for {
-	}
-b:
-	G = m.G2
-	H = m.G2
-	I = *(*int32)(unsafe.Add(a, uint32(H)))
-	*(*int32)(unsafe.Add(a, uint32(G))) = I - 4
-	J = m.G2
-	K = *(*int32)(unsafe.Add(a, uint32(J)))
-	L = *(*int32)(unsafe.Add(a, uint32(K)))
-	o = L
-	goto c
-a:
-	aM = m.G2
-	aN = *(*int32)(unsafe.Add(a, uint32(aM)))
-	*(*int32)(unsafe.Add(a, uint32(aN))) = l
-	aO = m.G2
-	aP = m.G2
-	aQ = *(*int32)(unsafe.Add(a, uint32(aP)))
-	E = 4
-	*(*int32)(unsafe.Add(a, uint32(aO))) = aQ + E
-	aR = m.G2
-	aS = *(*int32)(unsafe.Add(a, uint32(aR)))
-	*(*int32)(unsafe.Add(a, uint32(aS))) = k
-	aT = m.G2
-	aU = m.G2
-	aV = *(*int32)(unsafe.Add(a, uint32(aU)))
-	*(*int32)(unsafe.Add(a, uint32(aT))) = aV + E
-	m.StepsLeft = b
-	return 0
-d:
-	O = m.G2
-	P = m.G2
-	Q = *(*int32)(unsafe.Add(a, uint32(P)))
-	*(*int32)(unsafe.Add(a, uint32(O))) = Q - 4
-	R = m.G2
-	S = *(*int32)(unsafe.Add(a, uint32(R)))
-	T = *(*int32)(unsafe.Add(a, uint32(S)))
-	d = T
-	goto e
-f:
-	V = m.G0
-	h = V - 16
-	m.G0 = h
-	p = *(*int32)(unsafe.Add(a, _consts[37]))
-	*(*int32)(unsafe.Add(a, uint32(h)+12)) = p
-	q = *(*int32)(unsafe.Add(a, uint32(p+72)))
-	c = q
-	r = h
-	s = base.B2i32(q == 0)
-	goto g
-h:
-	if s != 0 {
-		Y = *(*int32)(unsafe.Add(a, _consts[3]))
-		e = Y
-		goto i
-	}
-	X = int32(*(*uint16)(unsafe.Add(a, uint32(c)+1)))
-	if X&320 == 0 {
-		v = c
-		goto m
-	}
-	i = *(*int32)(unsafe.Add(a, uint32(c+28)))
-	if i == 10 {
-		x = i
-		goto s
-	}
-	m.G0 = r + 16
-	m.StepsLeft = b
-	return i
-j:
-	u = 0
-	m.StepsLeft = b - 1
-	Fn5051(m, e, 25278596, u)
-	a = m.M
-	b = m.StepsLeft
-	aa = m.G1
-	if aa == 1 {
-		k = e
-		l = u
-		goto a
-	}
-	goto k
-l:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-n:
-	ad = *(*int32)(unsafe.Add(a, _consts[3]))
-	f = ad
-	goto o
-p:
-	m.StepsLeft = b - 1
-	Fn5051(m, f, 25178329, 0)
-	a = m.M
-	b = m.StepsLeft
-	w = 1
-	af = m.G1
-	if af == w {
-		k = f
-		l = w
-		goto a
-	}
-	goto q
-r:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-t:
-	y = 0
-	ai = m.G1
-	if ai == 2 {
-		goto w
-	}
-	j = 25272355
-	g = y
-x:
-	ap = m.G1
-	if ap == 2 {
-		goto y
-	}
-	A = y
-z:
-	aw = m.G1
-	if aw == 0 {
-		goto A
-	}
-B:
-	ay = m.G1
-	C = 0
-	if base.B2i32(ay == C)|base.B2i32(A == C) != 0 {
-		goto C
-	}
-D:
-	aA = m.G1
-	if aA == 0 {
-		goto E
-	}
-F:
-	aK = m.G1
-	if aK == 1 {
-		k = x
-		l = 2
-		goto a
-	}
-	goto u
-w:
-	aj = m.G2
-	ak = m.G2
-	al = *(*int32)(unsafe.Add(a, uint32(ak)))
-	*(*int32)(unsafe.Add(a, uint32(aj))) = al - 8
-	am = m.G2
-	z = *(*int32)(unsafe.Add(a, uint32(am)))
-	an = *(*int32)(unsafe.Add(a, uint32(z)))
-	ao = *(*int32)(unsafe.Add(a, uint32(z)+4))
-	j = an
-	g = ao
-	goto x
-G:
-	aB = m.G2
-	aC = *(*int32)(unsafe.Add(a, uint32(aB)))
-	*(*int32)(unsafe.Add(a, uint32(aC))) = 0
-	aD = m.G2
-	aE = m.G2
-	aF = *(*int32)(unsafe.Add(a, uint32(aE)))
-	*(*int32)(unsafe.Add(a, uint32(aD))) = aF + 4
-	aG = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(aG)))
-	*(*int32)(unsafe.Add(a, uint32(D))) = j
-	*(*int32)(unsafe.Add(a, uint32(D)+4)) = g
-	aH = m.G2
-	aI = m.G2
-	aJ = *(*int32)(unsafe.Add(a, uint32(aI)))
-	*(*int32)(unsafe.Add(a, uint32(aH))) = aJ + 8
-	goto F
-y:
-	aq = m.G2
-	ar = m.G2
-	as = *(*int32)(unsafe.Add(a, uint32(ar)))
-	*(*int32)(unsafe.Add(a, uint32(aq))) = as - 4
-	at = m.G2
-	au = *(*int32)(unsafe.Add(a, uint32(at)))
-	av = *(*int32)(unsafe.Add(a, uint32(au)))
-	A = av
-	goto z
-A:
-	ax = m.G0
-	B = ax - 16
-	m.G0 = B
-	*(*int32)(unsafe.Add(a, uint32(B)+12)) = g
-	goto B
-C:
-	m.StepsLeft = b - 1
-	Fn5079(m, j, g)
-	a = m.M
-	b = m.StepsLeft
-	az = m.G1
-	if az == 1 {
-		goto G
-	}
-	goto D
-E:
-	m.StepsLeft = b - 1
-	Fn5082(m)
-	a = m.M
-	b = m.StepsLeft
-	base.Wasm_trap_unreachable()
-	for {
-	}
-v:
-	base.Wasm_trap_unreachable()
-	for {
-	}
-}
-func Fn11554(m *base.Module, l0 int32) int32 {
+func Fn11569(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -51672,7 +48032,7 @@ v:
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	if o == 27873004 {
+	if o == 27876716 {
 		goto q
 	}
 	v = *(*int32)(unsafe.Add(a, uint32(o+52)))
@@ -51683,7 +48043,7 @@ v:
 	goto m
 n:
 	m.StepsLeft = b - 1
-	Fn5091(m, i, 27873004)
+	Fn5106(m, i, 27876716)
 	a = m.M
 	b = m.StepsLeft
 	ab = m.G1
@@ -51718,7 +48078,7 @@ x:
 	if z == 0 {
 		goto b
 	}
-	ag = *(*int32)(unsafe.Add(a, uint32(p<<3)+uint32(_consts[74])))
+	ag = *(*int32)(unsafe.Add(a, uint32(p<<3)+uint32(_consts[79])))
 	A = ag << 2
 	if A == 0 {
 		goto b
@@ -51736,7 +48096,7 @@ w:
 	goto x
 s:
 	m.StepsLeft = b - 1
-	Fn5092(m, c, 25223276)
+	Fn5107(m, c, 25223343)
 	a = m.M
 	b = m.StepsLeft
 	C = 1
@@ -51753,7 +48113,128 @@ u:
 	for {
 	}
 }
-func Fn11966(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn11679(m *base.Module, l0 int32, l1 int32) int32 {
+	a := m.M
+	var b, f, g, h, i, j, c, k, l, n, o, d, p, q, r, s int32
+	var e int32
+	if l1 <= 0 {
+		goto a
+	}
+	b = int32(*(*int8)(unsafe.Add(a, uint32(l0))))
+	if 0 <= b {
+		e = 1
+		goto d
+	}
+	if l1 == 1 {
+		goto b
+	}
+	if 29 < uint32((b+62)&255) {
+		goto b
+	}
+	f = int32(*(*int8)(unsafe.Add(a, uint32(l0+1))))
+	if -64 <= f {
+		goto b
+	}
+	return 2
+d:
+	return e
+a:
+	e = 0
+	goto d
+b:
+	if uint32(l1) < 3 {
+		goto a
+	}
+	if b == -32 {
+		goto g
+	}
+	if uint32((b+31)&255) <= 11 {
+		goto h
+	}
+	if b != -19 {
+		goto c
+	}
+	c = int32(*(*int8)(unsafe.Add(a, uint32(l0+1))))
+	if -97 < c {
+		goto e
+	}
+	k = int32(*(*int8)(unsafe.Add(a, uint32(l0+2))))
+	if -64 <= k {
+		goto e
+	}
+	return 3
+g:
+	g = int32(*(*uint8)(unsafe.Add(a, uint32(l0+1))))
+	if g&224 != 160 {
+		goto a
+	}
+	h = int32(*(*int8)(unsafe.Add(a, uint32(l0+2))))
+	if -64 <= h {
+		goto a
+	}
+	return 3
+f:
+	if d&240 != 160 {
+		goto a
+	}
+	p = int32(*(*int8)(unsafe.Add(a, uint32(l0+2))))
+	if -65 < p {
+		goto a
+	}
+	q = int32(*(*uint8)(unsafe.Add(a, uint32(l0+3))))
+	if q != 237 {
+		goto a
+	}
+	r = int32(*(*uint8)(unsafe.Add(a, uint32(l0+4))))
+	if r&240 != 176 {
+		goto a
+	}
+	s = int32(*(*int8)(unsafe.Add(a, uint32(l0+5))))
+	if -64 <= s {
+		goto a
+	}
+	return 6
+e:
+	if uint32(l1) < 6 {
+		goto a
+	}
+	d = c
+	goto f
+c:
+	if b&-2 == -18 {
+		goto i
+	}
+	if uint32(l1) < 6 {
+		goto a
+	}
+	if b != -19 {
+		goto a
+	}
+	o = int32(*(*uint8)(unsafe.Add(a, uint32(l0+1))))
+	d = o
+	goto f
+h:
+	i = int32(*(*int8)(unsafe.Add(a, uint32(l0+1))))
+	if -65 < i {
+		goto c
+	}
+	j = int32(*(*int8)(unsafe.Add(a, uint32(l0+2))))
+	if -64 <= j {
+		goto c
+	}
+	return 3
+i:
+	l = int32(*(*int8)(unsafe.Add(a, uint32(l0+1))))
+	if -65 < l {
+		goto a
+	}
+	n = int32(*(*int8)(unsafe.Add(a, uint32(l0+2))))
+	if -64 <= n {
+		goto a
+	}
+	return 3
+}
+func Fn11981(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -51939,7 +48420,7 @@ t:
 	goto u
 g:
 	m.StepsLeft = b - 1
-	Fn11653(m, s, r, u, t, n, l)
+	Fn11668(m, s, r, u, t, n, l)
 	a = m.M
 	b = m.StepsLeft
 	ah = m.G1
@@ -51951,7 +48432,7 @@ i:
 	m.G0 = l + 16
 	goto j
 }
-func Fn12088(m *base.Module, l0 int32, l1 int32, l2 int32) {
+func Fn12103(m *base.Module, l0 int32, l1 int32, l2 int32) {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -52091,7 +48572,7 @@ s:
 	goto k
 r:
 	m.StepsLeft = c - 1
-	Fn11952(m, b)
+	Fn11967(m, b)
 	a = m.M
 	c = m.StepsLeft
 	Z = m.G1
@@ -52117,7 +48598,7 @@ l:
 	goto m
 n:
 	m.StepsLeft = c - 1
-	Fn11647(m, q, r, p, 0, i)
+	Fn11662(m, q, r, p, 0, i)
 	a = m.M
 	c = m.StepsLeft
 	x = 1
@@ -52136,7 +48617,7 @@ p:
 	*(*int32)(unsafe.Add(a, uint32(b+188))) = o
 	goto q
 }
-func Fn12134(m *base.Module, l0 int32) int32 {
+func Fn12149(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -52288,7 +48769,7 @@ i:
 	goto j
 k:
 	m.StepsLeft = b - 1
-	X = Fn12022(m, c, h)
+	X = Fn12037(m, c, h)
 	a = m.M
 	b = m.StepsLeft
 	Y = m.G1
@@ -52312,7 +48793,7 @@ o:
 	goto p
 q:
 	m.StepsLeft = b - 1
-	ac = Fn12023(m, c, k)
+	ac = Fn12038(m, c, k)
 	a = m.M
 	b = m.StepsLeft
 	v = 1
@@ -52335,7 +48816,7 @@ v:
 	m.StepsLeft = b
 	return x
 }
-func Fn12136(m *base.Module, l0 int32, l1 int32) {
+func Fn12151(m *base.Module, l0 int32, l1 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -52526,7 +49007,7 @@ t:
 	goto u
 j:
 	m.StepsLeft = b - 1
-	Fn11653(m, p, o, q, 2, 213, c)
+	Fn11668(m, p, o, q, 2, 213, c)
 	a = m.M
 	b = m.StepsLeft
 	af = m.G1
@@ -52538,7 +49019,7 @@ k:
 	m.G0 = c + 16
 	goto l
 }
-func Fn12306(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) {
+func Fn12321(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -52734,7 +49215,7 @@ v:
 x:
 	H = 1
 	m.StepsLeft = b - 1
-	aG = Fn5629(m, H, 12)
+	aG = Fn5644(m, H, 12)
 	a = m.M
 	b = m.StepsLeft
 	aH = m.G1
@@ -52845,7 +49326,7 @@ D:
 	goto E
 F:
 	m.StepsLeft = b - 1
-	bd = Fn5790(m, 576)
+	bd = Fn5805(m, 576)
 	a = m.M
 	b = m.StepsLeft
 	be = m.G1
@@ -52858,7 +49339,7 @@ F:
 	goto G
 H:
 	m.StepsLeft = b - 1
-	Fn11943(m, x, n, y, z, A)
+	Fn11958(m, x, n, y, z, A)
 	a = m.M
 	b = m.StepsLeft
 	O = 1
@@ -52874,7 +49355,7 @@ J:
 	goto c
 n:
 	m.StepsLeft = b - 1
-	bt = Fn11951(m, d)
+	bt = Fn11966(m, d)
 	a = m.M
 	b = m.StepsLeft
 	bu = m.G1
@@ -52887,7 +49368,7 @@ n:
 	goto o
 p:
 	m.StepsLeft = b - 1
-	Fn12298(m, g, d, l, u)
+	Fn12313(m, g, d, l, u)
 	a = m.M
 	b = m.StepsLeft
 	bw = m.G1
@@ -52905,19 +49386,19 @@ r:
 	}
 L:
 	m.StepsLeft = b - 1
-	Fn11610(m, d+424)
+	Fn11625(m, d+424)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	Fn11583(m, d+4)
+	Fn11598(m, d+4)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	Fn11583(m, d+16)
+	Fn11598(m, d+16)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	Fn5815(m, d, 576)
+	Fn5830(m, d, 576)
 	a = m.M
 	b = m.StepsLeft
 	T = *(*int32)(unsafe.Add(a, uint32(c)))
@@ -52933,7 +49414,7 @@ e:
 	*(*int32)(unsafe.Add(a, uint32(c)+8)) = 0
 	*(*int64)(unsafe.Add(a, uint32(c))) = 0
 	m.StepsLeft = b - 1
-	Fn5815(m, c, 12)
+	Fn5830(m, c, 12)
 	a = m.M
 	b = m.StepsLeft
 	goto s
@@ -52959,7 +49440,7 @@ R:
 	U = *(*int32)(unsafe.Add(a, uint32(o)))
 	bA = *(*int32)(unsafe.Add(a, uint32(o+4)))
 	m.StepsLeft = b - 1
-	Fn5815(m, o, bA+12)
+	Fn5830(m, o, bA+12)
 	a = m.M
 	b = m.StepsLeft
 	if U != 0 {
@@ -52977,7 +49458,7 @@ S:
 	W = *(*int32)(unsafe.Add(a, uint32(p)))
 	bB = *(*int32)(unsafe.Add(a, uint32(p+4)))
 	m.StepsLeft = b - 1
-	Fn5815(m, p, bB+12)
+	Fn5830(m, p, bB+12)
 	a = m.M
 	b = m.StepsLeft
 	if W != 0 {
@@ -52987,46 +49468,7 @@ S:
 	goto e
 	goto e
 }
-func Fn12342(m *base.Module, l0 int32, l1 int32, l2 int32) int32 {
-	a := m.StepsLeft
-	i := m.M
-	var b, c, e, j, k, f, d, g, h int32
-	if l2 != 0 {
-		goto b
-	}
-a:
-	h = 0
-c:
-	m.StepsLeft = a
-	return h
-b:
-	b = l0
-	c = l1
-	e = l2
-d:
-	a--
-	if a < 0 {
-		a = base.StepsOut(m, a)
-	}
-	j = int32(*(*uint8)(unsafe.Add(i, uint32(b))))
-	k = int32(*(*uint8)(unsafe.Add(i, uint32(c))))
-	f = j - k
-	if f != 0 {
-		h = f
-		goto c
-	}
-	d = 1
-	g = e - d
-	if g != 0 {
-		b = b + d
-		c = c + d
-		e = g
-		goto d
-	}
-	goto a
-	goto a
-}
-func Fn12427(m *base.Module, l0 int32) int32 {
+func Fn12442(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -53137,7 +49579,7 @@ c:
 	goto d
 e:
 	m.StepsLeft = b - 1
-	s = Fn12707(m, 40)
+	s = Fn12722(m, 40)
 	a = m.M
 	b = m.StepsLeft
 	t = 0
@@ -53151,7 +49593,7 @@ g:
 		goto m
 	}
 	m.StepsLeft = b - 1
-	l = Fn12707(m, 4096)
+	l = Fn12722(m, 4096)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(c)+16)) = l
@@ -53161,14 +49603,14 @@ g:
 		goto h
 	}
 	m.StepsLeft = b - 1
-	Fn12710(m, c)
+	Fn12725(m, c)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b
 	return 0
 i:
 	m.StepsLeft = b - 1
-	R = Fn12478(m, f, g, 4096, 0, n)
+	R = Fn12493(m, f, g, 4096, 0, n)
 	a = m.M
 	b = m.StepsLeft
 	S = m.G1
@@ -53188,11 +49630,11 @@ k:
 	}
 	U = *(*int32)(unsafe.Add(a, uint32(c)+16))
 	m.StepsLeft = b - 1
-	Fn12710(m, U)
+	Fn12725(m, U)
 	a = m.M
 	b = m.StepsLeft
 	m.StepsLeft = b - 1
-	Fn12710(m, c)
+	Fn12725(m, c)
 	a = m.M
 	b = m.StepsLeft
 	*(*int32)(unsafe.Add(a, _consts[6])) = h
@@ -53202,7 +49644,7 @@ n:
 	m.StepsLeft = b
 	return w
 }
-func Fn12553(m *base.Module, l0 int32) int32 {
+func Fn12568(m *base.Module, l0 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
@@ -53469,14 +49911,14 @@ E:
 	af = aV
 	goto F
 G:
-	aX = *(*int32)(unsafe.Add(a, _consts[75]))
+	aX = *(*int32)(unsafe.Add(a, _consts[80]))
 	if aX != -1 {
 		goto c
 	}
 	goto H
 I:
 	m.StepsLeft = b - 1
-	Fn12520(m)
+	Fn12535(m)
 	a = m.M
 	b = m.StepsLeft
 	aZ = m.G1
@@ -53486,7 +49928,7 @@ I:
 	goto c
 s:
 	E = 0
-	s = *(*int32)(unsafe.Add(a, _consts[75]))
+	s = *(*int32)(unsafe.Add(a, _consts[80]))
 	if s == E {
 		y = E
 		goto d
@@ -53564,7 +50006,7 @@ P:
 		goto i
 	}
 	aq = 0
-	v = *(*int32)(unsafe.Add(a, _consts[76]))
+	v = *(*int32)(unsafe.Add(a, _consts[81]))
 	if v != 0 {
 		goto Q
 	}
@@ -53573,17 +50015,17 @@ R:
 	if J == 0 {
 		goto f
 	}
-	ba = *(*int32)(unsafe.Add(a, _consts[77]))
+	ba = *(*int32)(unsafe.Add(a, _consts[82]))
 	au = v << 2
 	m.StepsLeft = b - 1
-	K = Fn12712(m, ba, au+4)
+	K = Fn12727(m, ba, au+4)
 	a = m.M
 	b = m.StepsLeft
 	if K == 0 {
 		goto f
 	}
-	*(*int32)(unsafe.Add(a, _consts[77])) = K
-	*(*int32)(unsafe.Add(a, _consts[76])) = v + 1
+	*(*int32)(unsafe.Add(a, _consts[82])) = K
+	*(*int32)(unsafe.Add(a, _consts[81])) = v + 1
 	*(*int32)(unsafe.Add(a, uint32(K+au))) = J
 f:
 	x = n
@@ -53621,7 +50063,7 @@ M:
 	ao = 0
 	goto O
 Q:
-	a9 = *(*int32)(unsafe.Add(a, _consts[77]))
+	a9 = *(*int32)(unsafe.Add(a, _consts[82]))
 	h = aq
 	p = a9
 	ar = v
@@ -53657,7 +50099,7 @@ j:
 W:
 	*(*int32)(unsafe.Add(a, uint32(p))) = h
 	m.StepsLeft = b - 1
-	Fn12709(m, f)
+	Fn12724(m, f)
 	a = m.M
 	b = m.StepsLeft
 	goto f
@@ -53665,109 +50107,109 @@ T:
 	*(*int32)(unsafe.Add(a, uint32(n))) = f
 	goto U
 }
-func Fn12644(m *base.Module, l0 int32, l1 int32) int32 {
+func Fn12659(m *base.Module, l0 int32, l1 int32) int32 {
 	b := m.StepsLeft
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
 	a := m.M
-	var E, aF, aG, aH, aI, aJ, n, aK, aL, aM, aN, o, c, Z, aa, aO int32
-	var aP, aQ, aR, aS, aT, aU, p, aV, aW, q, aX, aY, aZ, a0, a1, F int32
-	var G, r, ab, a2, ac, ad, ae, e, a3, af, a4, H, a5, I, J, ag int32
-	var f, s, a6, ah, t, a7, a8, a9, ba, bb, g, bc, bd, be, bf, bg int32
-	var h, K, ai, aj, u, bh, bi, bj, bk, bl, bm, bn, v, bo, bp, ak int32
-	var w, i, bq, j, br, al, am, bs, bt, L, bu, x, an, bv, bw, y int32
-	var z, bx, by, ao, bz, ap, A, aq, ar, bA, as, N, O, bB, bC, B int32
-	var bD, bE, bF, at, au, bG, P, Q, R, S, bH, bI, bJ, bK, bL, bM int32
-	var k, bN, bO, bP, av, bQ, d, bR, bS, aw, ax, bT, bU, ay, bV, l int32
-	var bW, az, bX, bY, bZ, b0, b1, b2, b3, b4, C, b5, b6, b7, b8, b9 int32
-	var ca, cb, T, cc, aA, cd, ce, cf, aB, cg, U, ch, aC, ci, cj, ck int32
-	var cl, cm, aD, cn, co, cp, cq, cr, cs, ct, aE, V, cu, W, X, Y int32
-	var cv, cw, cx, cy, cz, cA, D, cB, cC, cD int32
-	_ = a3
-	E = 0
+	var D, aF, aG, aH, aI, aJ, n, aK, aL, aM, aN, o, c, X, Y, aO int32
+	var aP, aQ, aR, aS, aT, aU, p, aV, aW, E, aX, aY, aZ, Z, aa, q int32
+	var ab, a0, ac, ad, ae, e, a1, af, a2, F, a3, G, H, ag, f, r int32
+	var a4, ah, s, a5, a6, a7, a8, a9, g, ba, bb, bc, bd, be, h, I int32
+	var ai, aj, t, bf, bg, bh, bi, bj, bk, bl, u, bm, bn, ak, v, i int32
+	var bo, j, bp, al, am, bq, br, J, bs, w, an, bt, bu, x, y, bv int32
+	var bw, ao, bx, ap, z, aq, ar, by, as, K, L, bz, bA, A, bB, bC int32
+	var bD, at, au, bE, N, O, P, Q, bF, bG, bH, bI, bJ, bK, k, bL int32
+	var bM, bN, av, bO, d, bP, bQ, aw, ax, bR, bS, ay, bT, l, bU, az int32
+	var bV, bW, bX, bY, bZ, b0, b1, b2, B, b3, b4, b5, b6, b7, b8, b9 int32
+	var R, ca, aA, cb, cc, cd, aB, ce, S, cf, aC, cg, ch, ci, cj, ck int32
+	var aD, cl, cm, cn, co, cp, cq, cr, aE, T, cs, U, V, W, ct, cu int32
+	var cv, cw, cx, cy, C, cz, cA, cB int32
+	_ = a1
+	D = 0
 	aF = m.G1
 	if aF == 2 {
-		goto h
+		goto g
 	}
 	o = l0
 	c = l1
-	Z = E
-	aa = E
-i:
+	X = D
+	Y = D
+h:
 	aO = m.G1
 	if aO == 2 {
-		goto j
+		goto i
 	}
-	p = E
-k:
+	p = D
+j:
 	aV = m.G1
 	if aV == 0 {
-		goto l
+		goto k
 	}
-	f = Z
-	s = aa
-m:
-	a6 = m.G1
+	f = X
+	r = Y
+l:
+	a4 = m.G1
 	ah = 0
-	if base.B2i32(a6 == ah)|base.B2i32(p == ah) != 0 {
-		goto n
+	if base.B2i32(a4 == ah)|base.B2i32(p == ah) != 0 {
+		goto m
 	}
 	d = o
-o:
-	bR = m.G1
-	bS = m.G1
-	if bS != 0 {
-		goto p
+n:
+	bP = m.G1
+	bQ = m.G1
+	if bQ != 0 {
+		goto o
 	}
 	aw = base.B2i32(d < 0)
-q:
+p:
 	if aw != 0 {
-		goto r
+		goto q
 	}
 	ax = 1
-s:
+r:
 	if ax == 0 {
-		V = f
+		T = f
 		goto d
 	}
-	bT = m.G1
-	if base.B2i32(bT == 0)|base.B2i32(p == 1) != 0 {
-		goto t
+	bR = m.G1
+	if base.B2i32(bR == 0)|base.B2i32(p == 1) != 0 {
+		goto s
 	}
 	l = f
-u:
-	bW = m.G1
+t:
+	bU = m.G1
 	if l != 0 {
-		goto v
+		goto u
 	}
 	az = 1
-w:
+v:
 	if az == 0 {
-		V = l
+		T = l
 		goto d
 	}
-	bX = m.G1
-	if base.B2i32(bX == 0)|base.B2i32(p == 2) != 0 {
-		goto x
+	bV = m.G1
+	if base.B2i32(bV == 0)|base.B2i32(p == 2) != 0 {
+		goto w
 	}
-y:
-	ct = m.G1
-	if ct != 0 {
-		goto z
+x:
+	cr = m.G1
+	if cr != 0 {
+		goto y
 	}
 	aE = 0
-A:
-	V = aE
+z:
+	T = aE
 d:
-	cu = m.G1
-	if cu == 0 {
-		goto B
+	cs = m.G1
+	if cs == 0 {
+		goto A
 	}
 	base.Wasm_trap_unreachable()
 	for {
 	}
-h:
+g:
 	aG = m.G2
 	aH = m.G2
 	aI = *(*int32)(unsafe.Add(a, uint32(aH)))
@@ -53780,30 +50222,30 @@ h:
 	aN = *(*int32)(unsafe.Add(a, uint32(n)+4))
 	o = aK
 	c = aN
-	Z = aL
-	aa = aM
-	goto i
+	X = aL
+	Y = aM
+	goto h
 a:
+	ct = m.G2
+	cu = *(*int32)(unsafe.Add(a, uint32(ct)))
+	*(*int32)(unsafe.Add(a, uint32(cu))) = W
 	cv = m.G2
-	cw = *(*int32)(unsafe.Add(a, uint32(cv)))
-	*(*int32)(unsafe.Add(a, uint32(cw))) = Y
-	cx = m.G2
+	cw = m.G2
+	cx = *(*int32)(unsafe.Add(a, uint32(cw)))
+	*(*int32)(unsafe.Add(a, uint32(cv))) = cx + 4
 	cy = m.G2
-	cz = *(*int32)(unsafe.Add(a, uint32(cy)))
-	*(*int32)(unsafe.Add(a, uint32(cx))) = cz + 4
+	C = *(*int32)(unsafe.Add(a, uint32(cy)))
+	*(*int32)(unsafe.Add(a, uint32(C))) = U
+	*(*int32)(unsafe.Add(a, uint32(C)+4)) = c
+	*(*int32)(unsafe.Add(a, uint32(C)+8)) = V
+	*(*int32)(unsafe.Add(a, uint32(C)+12)) = r
+	cz = m.G2
 	cA = m.G2
-	D = *(*int32)(unsafe.Add(a, uint32(cA)))
-	*(*int32)(unsafe.Add(a, uint32(D))) = W
-	*(*int32)(unsafe.Add(a, uint32(D)+4)) = c
-	*(*int32)(unsafe.Add(a, uint32(D)+8)) = X
-	*(*int32)(unsafe.Add(a, uint32(D)+12)) = s
-	cB = m.G2
-	cC = m.G2
-	cD = *(*int32)(unsafe.Add(a, uint32(cC)))
-	*(*int32)(unsafe.Add(a, uint32(cB))) = cD + 16
+	cB = *(*int32)(unsafe.Add(a, uint32(cA)))
+	*(*int32)(unsafe.Add(a, uint32(cz))) = cB + 16
 	m.StepsLeft = b
 	return 0
-j:
+i:
 	aP = m.G2
 	aQ = m.G2
 	aR = *(*int32)(unsafe.Add(a, uint32(aQ)))
@@ -53812,43 +50254,36 @@ j:
 	aT = *(*int32)(unsafe.Add(a, uint32(aS)))
 	aU = *(*int32)(unsafe.Add(a, uint32(aT)))
 	p = aU
-	goto k
-l:
-	aW = 25299962
-	q = int32(*(*int8)(unsafe.Add(a, uint32(c))))
-	aX = int32(*(*uint8)(unsafe.Add(a, _consts[78])))
-	if aX == q&255 {
-		goto C
+	goto j
+k:
+	aW = 25300079
+	E = int32(*(*int8)(unsafe.Add(a, uint32(c))))
+	aX = int32(*(*uint8)(unsafe.Add(a, _consts[83])))
+	if aX == E&255 {
+		goto B
 	}
-	aY = 25299963
-	aZ = int32(*(*uint8)(unsafe.Add(a, _consts[79])))
-	if aZ == q&255 {
-		F = aY
-		G = 3
-		goto e
+	aY = 25300080
+	aZ = int32(*(*uint8)(unsafe.Add(a, _consts[84])))
+	if aZ != E&255 {
 	}
-	a0 = 25299964
-	a1 = int32(*(*uint8)(unsafe.Add(a, _consts[80])))
-	if a1 != q&255 {
-	}
-	F = a0
-	G = 2
-e:
-	r = F
-	ab = G
+	Z = aY
+	aa = 3
+C:
+	q = Z
+	ab = aa
 D:
 	b--
 	if b < 0 {
 		b = base.StepsOut(m, b)
 	}
-	a2 = int32(*(*uint8)(unsafe.Add(a, uint32(r))))
-	if q&255 == a2 {
+	a0 = int32(*(*uint8)(unsafe.Add(a, uint32(q))))
+	if E&255 == a0 {
 		goto E
 	}
 	ac = 1
 	ad = ab - ac
 	if ad != 0 {
-		r = r + ac
+		q = q + ac
 		ab = ad
 		goto D
 	}
@@ -53858,49 +50293,49 @@ F:
 		goto G
 	}
 	e = int32(*(*uint8)(unsafe.Add(a, uint32(c))))
-	a3 = base.B2i32(e == 114)
+	a1 = base.B2i32(e == 114)
 	if e == 114 {
 		goto H
 	}
 	af = 268435456
 I:
 	m.StepsLeft = b - 1
-	a4 = Fn12684(m, c, 43)
+	a2 = Fn12699(m, c, 43)
 	a = m.M
 	b = m.StepsLeft
-	if a4 != 0 {
+	if a2 != 0 {
 		goto J
 	}
-	H = af
+	F = af
 K:
 	m.StepsLeft = b - 1
-	a5 = Fn12684(m, c, 120)
+	a3 = Fn12699(m, c, 120)
 	a = m.M
 	b = m.StepsLeft
-	if a5 != 0 {
+	if a3 != 0 {
 		goto L
 	}
-	I = H
+	G = F
 M:
 	if e == 114 {
 		goto N
 	}
-	J = I | 4096
+	H = G | 4096
 O:
 	if e == 119 {
 		goto P
 	}
-	ag = J
+	ag = H
 Q:
 	f = 0
-	s = ag | base.B2i32(e == 97)
-	goto m
-C:
-	F = aW
-	G = 4
-	goto e
+	r = ag | base.B2i32(e == 97)
+	goto l
+B:
+	Z = aW
+	aa = 4
+	goto C
 E:
-	ae = r
+	ae = q
 	goto F
 G:
 	*(*int32)(unsafe.Add(a, _consts[6])) = 28
@@ -53910,180 +50345,180 @@ H:
 	af = 67108864
 	goto I
 J:
-	H = 335544320
+	F = 335544320
 	goto K
 L:
-	I = H | 16384
+	G = F | 16384
 	goto M
 N:
-	J = I
+	H = G
 	goto O
 P:
-	ag = J | 32768
+	ag = H | 32768
 	goto Q
-n:
-	t = 0
-	a7 = m.G1
-	if a7 == 2 {
+m:
+	s = 0
+	a5 = m.G1
+	if a5 == 2 {
 		goto R
 	}
 	h = o
-	K = s
-	ai = t
-	aj = t
-	u = t
+	I = r
+	ai = s
+	aj = s
+	t = s
 S:
-	bh = m.G1
-	if bh == 2 {
+	bf = m.G1
+	if bf == 2 {
 		goto T
 	}
-	v = t
+	u = s
 U:
-	bo = m.G1
-	if bo == 0 {
+	bm = m.G1
+	if bm == 0 {
 		goto V
 	}
-	w = ai
+	v = ai
 	i = aj
 W:
-	bq = m.G1
-	if bq == 0 {
+	bo = m.G1
+	if bo == 0 {
 		goto X
 	}
-	j = w
+	j = v
 Y:
-	br = m.G1
+	bp = m.G1
 	al = 0
-	if base.B2i32(br == al)|base.B2i32(v == al) != 0 {
+	if base.B2i32(bp == al)|base.B2i32(u == al) != 0 {
 		goto Z
 	}
-	L = h
+	J = h
 aa:
-	bu = m.G1
-	if bu == 0 {
-		A = L
+	bs = m.G1
+	if bs == 0 {
+		z = J
 		aq = j
-		ar = u
+		ar = t
 		goto ab
 	}
-	x = L
+	w = J
 	an = j
 ac:
-	bv = m.G1
-	if bv == 0 {
+	bt = m.G1
+	if bt == 0 {
 		goto ad
 	}
-	y = an
-	z = u
+	x = an
+	y = t
 ae:
-	bx = m.G1
-	if base.B2i32(bx == 0)|base.B2i32(v == 1) != 0 {
+	bv = m.G1
+	if base.B2i32(bv == 0)|base.B2i32(u == 1) != 0 {
 		goto af
 	}
-	ap = x
+	ap = w
 ag:
-	A = ap
-	aq = y
-	ar = z
+	z = ap
+	aq = x
+	ar = y
 ab:
-	bA = m.G1
-	if bA == 0 {
+	by = m.G1
+	if by == 0 {
 		goto ah
 	}
-	N = aq
-	O = ar
+	K = aq
+	L = ar
 ai:
-	bB = m.G1
-	if bB == 0 {
+	bz = m.G1
+	if bz == 0 {
 		goto aj
 	}
-	B = N
+	A = K
 ak:
-	bD = m.G1
-	if base.B2i32(bD == 0)|base.B2i32(v == 2) != 0 {
+	bB = m.G1
+	if base.B2i32(bB == 0)|base.B2i32(u == 2) != 0 {
 		goto al
 	}
-	at = B
+	at = A
 am:
 	au = at
 an:
-	bG = m.G1
-	if bG == 0 {
+	bE = m.G1
+	if bE == 0 {
 		goto ao
 	}
 	base.Wasm_trap_unreachable()
 	for {
 	}
-f:
-	bQ = m.G1
-	if bQ == 1 {
-		W = o
-		X = f
-		Y = 0
+e:
+	bO = m.G1
+	if bO == 1 {
+		U = o
+		V = f
+		W = 0
 		goto a
 	}
 	d = av
-	goto o
+	goto n
 R:
-	a8 = m.G2
+	a6 = m.G2
+	a7 = m.G2
+	a8 = *(*int32)(unsafe.Add(a, uint32(a7)))
+	*(*int32)(unsafe.Add(a, uint32(a6))) = a8 - 20
 	a9 = m.G2
-	ba = *(*int32)(unsafe.Add(a, uint32(a9)))
-	*(*int32)(unsafe.Add(a, uint32(a8))) = ba - 20
-	bb = m.G2
-	g = *(*int32)(unsafe.Add(a, uint32(bb)))
-	bc = *(*int32)(unsafe.Add(a, uint32(g)))
-	bd = *(*int32)(unsafe.Add(a, uint32(g)+8))
-	be = *(*int32)(unsafe.Add(a, uint32(g)+12))
-	bf = *(*int32)(unsafe.Add(a, uint32(g)+16))
-	bg = *(*int32)(unsafe.Add(a, uint32(g)+4))
-	h = bc
-	K = bg
-	ai = bd
-	aj = be
-	u = bf
+	g = *(*int32)(unsafe.Add(a, uint32(a9)))
+	ba = *(*int32)(unsafe.Add(a, uint32(g)))
+	bb = *(*int32)(unsafe.Add(a, uint32(g)+8))
+	bc = *(*int32)(unsafe.Add(a, uint32(g)+12))
+	bd = *(*int32)(unsafe.Add(a, uint32(g)+16))
+	be = *(*int32)(unsafe.Add(a, uint32(g)+4))
+	h = ba
+	I = be
+	ai = bb
+	aj = bc
+	t = bd
 	goto S
 b:
+	bF = m.G2
+	bG = *(*int32)(unsafe.Add(a, uint32(bF)))
+	*(*int32)(unsafe.Add(a, uint32(bG))) = Q
 	bH = m.G2
-	bI = *(*int32)(unsafe.Add(a, uint32(bH)))
-	*(*int32)(unsafe.Add(a, uint32(bI))) = S
-	bJ = m.G2
+	bI = m.G2
+	bJ = *(*int32)(unsafe.Add(a, uint32(bI)))
+	*(*int32)(unsafe.Add(a, uint32(bH))) = bJ + 4
 	bK = m.G2
-	bL = *(*int32)(unsafe.Add(a, uint32(bK)))
-	*(*int32)(unsafe.Add(a, uint32(bJ))) = bL + 4
-	bM = m.G2
-	k = *(*int32)(unsafe.Add(a, uint32(bM)))
-	*(*int32)(unsafe.Add(a, uint32(k))) = P
-	*(*int32)(unsafe.Add(a, uint32(k)+4)) = K
-	*(*int32)(unsafe.Add(a, uint32(k)+8)) = Q
+	k = *(*int32)(unsafe.Add(a, uint32(bK)))
+	*(*int32)(unsafe.Add(a, uint32(k))) = N
+	*(*int32)(unsafe.Add(a, uint32(k)+4)) = I
+	*(*int32)(unsafe.Add(a, uint32(k)+8)) = O
 	*(*int32)(unsafe.Add(a, uint32(k)+12)) = i
-	*(*int32)(unsafe.Add(a, uint32(k)+16)) = R
-	bN = m.G2
-	bO = m.G2
-	bP = *(*int32)(unsafe.Add(a, uint32(bO)))
-	*(*int32)(unsafe.Add(a, uint32(bN))) = bP + 20
+	*(*int32)(unsafe.Add(a, uint32(k)+16)) = P
+	bL = m.G2
+	bM = m.G2
+	bN = *(*int32)(unsafe.Add(a, uint32(bM)))
+	*(*int32)(unsafe.Add(a, uint32(bL))) = bN + 20
 	av = 0
-	goto f
+	goto e
 T:
-	bi = m.G2
+	bg = m.G2
+	bh = m.G2
+	bi = *(*int32)(unsafe.Add(a, uint32(bh)))
+	*(*int32)(unsafe.Add(a, uint32(bg))) = bi - 4
 	bj = m.G2
 	bk = *(*int32)(unsafe.Add(a, uint32(bj)))
-	*(*int32)(unsafe.Add(a, uint32(bi))) = bk - 4
-	bl = m.G2
-	bm = *(*int32)(unsafe.Add(a, uint32(bl)))
-	bn = *(*int32)(unsafe.Add(a, uint32(bm)))
-	v = bn
+	bl = *(*int32)(unsafe.Add(a, uint32(bk)))
+	u = bl
 	goto U
 V:
-	bp = m.G0
-	ak = bp - 16
+	bn = m.G0
+	ak = bn - 16
 	m.G0 = ak
-	w = 0
+	v = 0
 	i = ak
 	goto W
 X:
-	if w != 0 {
-		x = h
-		an = w
+	if v != 0 {
+		w = h
+		an = v
 		goto ac
 	}
 	j = i + 12
@@ -54091,209 +50526,418 @@ X:
 Z:
 	am = 1
 	m.StepsLeft = b - 1
-	bs = Fn12518(m, h, j, 28745620, 28745624, am)
+	bq = Fn12533(m, h, j, 28749332, 28749336, am)
 	a = m.M
 	b = m.StepsLeft
-	bt = m.G1
-	if bt == am {
-		P = h
-		Q = j
-		R = u
-		S = 0
+	br = m.G1
+	if br == am {
+		N = h
+		O = j
+		P = t
+		Q = 0
 		goto b
 	}
-	L = bs
+	J = bq
 	goto aa
 ad:
-	bw = *(*int32)(unsafe.Add(a, _consts[81]))
-	y = i + 12
-	z = bw
+	bu = *(*int32)(unsafe.Add(a, _consts[85]))
+	x = i + 12
+	y = bu
 	goto ae
 af:
 	m.StepsLeft = b - 1
-	by = Fn12545(m, x, y, 28745620, z)
+	bw = Fn12560(m, w, x, 28749332, y)
 	a = m.M
 	b = m.StepsLeft
 	ao = 1
-	bz = m.G1
-	if bz == ao {
-		P = x
-		Q = y
-		R = z
-		S = ao
+	bx = m.G1
+	if bx == ao {
+		N = w
+		O = x
+		P = y
+		Q = ao
 		goto b
 	}
-	ap = by
+	ap = bw
 	goto ag
 ah:
 	as = -1
-	N = as
-	O = base.B2i32(A != as)
+	K = as
+	L = base.B2i32(z != as)
 	goto ai
 aj:
-	if O != 0 {
-		bC = *(*int32)(unsafe.Add(a, _consts[82]))
-		B = bC
+	if L != 0 {
+		bA = *(*int32)(unsafe.Add(a, _consts[86]))
+		A = bA
 		goto ak
 	}
 	*(*int32)(unsafe.Add(a, _consts[6])) = 44
-	au = N
+	au = K
 	goto an
 al:
 	m.StepsLeft = b - 1
-	bE = Fn12499(m, A, B, K)
+	bC = Fn12514(m, z, A, I)
 	a = m.M
 	b = m.StepsLeft
-	bF = m.G1
-	if bF == 1 {
-		P = A
-		Q = B
-		R = O
-		S = 2
+	bD = m.G1
+	if bD == 1 {
+		N = z
+		O = A
+		P = L
+		Q = 2
 		goto b
 	}
-	at = bE
+	at = bC
 	goto am
 ao:
 	m.G0 = i + 16
 	av = au
-	goto f
-p:
-	aw = s
-	goto q
-r:
-	ax = bR
-	goto s
-t:
+	goto e
+o:
+	aw = r
+	goto p
+q:
+	ax = bP
+	goto r
+s:
 	m.StepsLeft = b - 1
-	bU = Fn12629(m, d, c)
+	bS = Fn12644(m, d, c)
 	a = m.M
 	b = m.StepsLeft
 	ay = 1
-	bV = m.G1
-	if bV == ay {
-		W = d
-		X = f
-		Y = ay
+	bT = m.G1
+	if bT == ay {
+		U = d
+		V = f
+		W = ay
 		goto a
 	}
-	l = bU
-	goto u
-v:
-	az = bW
-	goto w
-x:
-	bY = m.G1
-	if bY == 2 {
+	l = bS
+	goto t
+u:
+	az = bU
+	goto v
+w:
+	bW = m.G1
+	if bW == 2 {
 		goto ap
 	}
-	C = d
+	B = d
 aq:
-	b5 = m.G1
-	if b5 == 2 {
+	b3 = m.G1
+	if b3 == 2 {
 		goto ar
 	}
-	T = 0
+	R = 0
 as:
-	cc = m.G1
+	ca = m.G1
 	aA = 0
-	if base.B2i32(cc == aA)|base.B2i32(T == aA) != 0 {
+	if base.B2i32(ca == aA)|base.B2i32(R == aA) != 0 {
 		goto at
 	}
 au:
-	ce = m.G1
-	if base.B2i32(ce == 0)|base.B2i32(T == 1) != 0 {
+	cc = m.G1
+	if base.B2i32(cc == 0)|base.B2i32(R == 1) != 0 {
 		goto av
 	}
-	U = C
+	S = B
 aw:
-	ch = m.G1
-	if ch == 0 {
+	cf = m.G1
+	if cf == 0 {
 		goto ax
 	}
 	base.Wasm_trap_unreachable()
 	for {
 	}
 c:
-	cs = m.G1
-	if cs == 1 {
-		W = d
-		X = l
-		Y = 2
+	cq = m.G1
+	if cq == 1 {
+		U = d
+		V = l
+		W = 2
 		goto a
 	}
-	goto y
+	goto x
 ap:
-	bZ = m.G2
+	bX = m.G2
+	bY = m.G2
+	bZ = *(*int32)(unsafe.Add(a, uint32(bY)))
+	*(*int32)(unsafe.Add(a, uint32(bX))) = bZ - 4
 	b0 = m.G2
 	b1 = *(*int32)(unsafe.Add(a, uint32(b0)))
-	*(*int32)(unsafe.Add(a, uint32(bZ))) = b1 - 4
-	b2 = m.G2
-	b3 = *(*int32)(unsafe.Add(a, uint32(b2)))
-	b4 = *(*int32)(unsafe.Add(a, uint32(b3)))
-	C = b4
+	b2 = *(*int32)(unsafe.Add(a, uint32(b1)))
+	B = b2
 	goto aq
-g:
+f:
+	cg = m.G2
+	ch = *(*int32)(unsafe.Add(a, uint32(cg)))
+	*(*int32)(unsafe.Add(a, uint32(ch))) = aC
 	ci = m.G2
-	cj = *(*int32)(unsafe.Add(a, uint32(ci)))
-	*(*int32)(unsafe.Add(a, uint32(cj))) = aC
-	ck = m.G2
+	cj = m.G2
+	ck = *(*int32)(unsafe.Add(a, uint32(cj)))
+	aD = 4
+	*(*int32)(unsafe.Add(a, uint32(ci))) = ck + aD
 	cl = m.G2
 	cm = *(*int32)(unsafe.Add(a, uint32(cl)))
-	aD = 4
-	*(*int32)(unsafe.Add(a, uint32(ck))) = cm + aD
+	*(*int32)(unsafe.Add(a, uint32(cm))) = B
 	cn = m.G2
-	co = *(*int32)(unsafe.Add(a, uint32(cn)))
-	*(*int32)(unsafe.Add(a, uint32(co))) = C
-	cp = m.G2
-	cq = m.G2
-	cr = *(*int32)(unsafe.Add(a, uint32(cq)))
-	*(*int32)(unsafe.Add(a, uint32(cp))) = cr + aD
+	co = m.G2
+	cp = *(*int32)(unsafe.Add(a, uint32(co)))
+	*(*int32)(unsafe.Add(a, uint32(cn))) = cp + aD
 	goto c
 ar:
-	b6 = m.G2
+	b4 = m.G2
+	b5 = m.G2
+	b6 = *(*int32)(unsafe.Add(a, uint32(b5)))
+	*(*int32)(unsafe.Add(a, uint32(b4))) = b6 - 4
 	b7 = m.G2
 	b8 = *(*int32)(unsafe.Add(a, uint32(b7)))
-	*(*int32)(unsafe.Add(a, uint32(b6))) = b8 - 4
-	b9 = m.G2
-	ca = *(*int32)(unsafe.Add(a, uint32(b9)))
-	cb = *(*int32)(unsafe.Add(a, uint32(ca)))
-	T = cb
+	b9 = *(*int32)(unsafe.Add(a, uint32(b8)))
+	R = b9
 	goto as
 at:
 	m.StepsLeft = b - 1
-	Fn12543(m)
+	Fn12558(m)
 	a = m.M
 	b = m.StepsLeft
-	cd = m.G1
-	if cd == 1 {
+	cb = m.G1
+	if cb == 1 {
 		aC = 0
-		goto g
+		goto f
 	}
 	goto au
 av:
 	m.StepsLeft = b - 1
-	cf = Fn12467(m, C)
+	cd = Fn12482(m, B)
 	a = m.M
 	b = m.StepsLeft
 	aB = 1
-	cg = m.G1
-	if cg == aB {
+	ce = m.G1
+	if ce == aB {
 		aC = aB
-		goto g
+		goto f
 	}
-	U = cf
+	S = cd
 	goto aw
 ax:
-	if U == 0 {
+	if S == 0 {
 		goto c
 	}
-	*(*int32)(unsafe.Add(a, _consts[6])) = U
+	*(*int32)(unsafe.Add(a, _consts[6])) = S
 	goto c
-z:
+y:
 	aE = l
-	goto A
-B:
+	goto z
+A:
 	m.StepsLeft = b
-	return V
+	return T
+}
+func Fn12680(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	a := m.M
+	var g, I, J, K, L, N, c, O, P, Q, R, S, T, U, V, l int32
+	var t, n, h, o, u, p, v, W, X, Y, Z, aa, ab, ac, w, ad int32
+	var ae, q, x, i, j, r, y, z, af, A, e, f, ag, B, ah, ai int32
+	var k, aj, C, D, E, s, F, ak, G, H, al, am, an, ao, ap, aq int32
+	var ar, d, as, at, au int32
+	g = 0
+	I = m.G1
+	if I == 2 {
+		goto a
+	}
+	l = l0
+	t = l1
+	n = l2
+	h = l3
+	o = l4
+	u = g
+	p = g
+	v = g
+b:
+	W = m.G1
+	if W == 2 {
+		goto c
+	}
+	w = g
+d:
+	ad = m.G1
+	ae = m.G1
+	if ae != 0 {
+		goto e
+	}
+	q = base.B2i32(n == 0)
+f:
+	if q != 0 {
+		goto g
+	}
+	x = 1
+h:
+	if x != 0 {
+		goto i
+	}
+	F = p
+j:
+	ak = m.G1
+	if ak != 0 {
+		goto k
+	}
+	G = 0
+l:
+	H = G
+m:
+	al = m.G1
+	if al == 0 {
+		goto n
+	}
+	base.Wasm_trap_unreachable()
+	for {
+	}
+a:
+	J = m.G2
+	K = m.G2
+	L = *(*int32)(unsafe.Add(a, uint32(K)))
+	*(*int32)(unsafe.Add(a, uint32(J))) = L - 32
+	N = m.G2
+	c = *(*int32)(unsafe.Add(a, uint32(N)))
+	O = *(*int32)(unsafe.Add(a, uint32(c)))
+	P = *(*int32)(unsafe.Add(a, uint32(c)+4))
+	Q = *(*int32)(unsafe.Add(a, uint32(c)+8))
+	R = *(*int32)(unsafe.Add(a, uint32(c)+12))
+	S = *(*int32)(unsafe.Add(a, uint32(c)+16))
+	T = *(*int32)(unsafe.Add(a, uint32(c)+20))
+	U = *(*int32)(unsafe.Add(a, uint32(c)+24))
+	V = *(*int32)(unsafe.Add(a, uint32(c)+28))
+	l = O
+	t = P
+	n = Q
+	h = R
+	o = S
+	u = V
+	p = T
+	v = U
+	goto b
+o:
+	am = m.G2
+	an = *(*int32)(unsafe.Add(a, uint32(am)))
+	*(*int32)(unsafe.Add(a, uint32(an))) = 0
+	ao = m.G2
+	ap = m.G2
+	aq = *(*int32)(unsafe.Add(a, uint32(ap)))
+	*(*int32)(unsafe.Add(a, uint32(ao))) = aq + 4
+	ar = m.G2
+	d = *(*int32)(unsafe.Add(a, uint32(ar)))
+	*(*int32)(unsafe.Add(a, uint32(d))) = l
+	*(*int32)(unsafe.Add(a, uint32(d)+4)) = i
+	*(*int32)(unsafe.Add(a, uint32(d)+8)) = j
+	*(*int32)(unsafe.Add(a, uint32(d)+12)) = h
+	*(*int32)(unsafe.Add(a, uint32(d)+16)) = o
+	*(*int32)(unsafe.Add(a, uint32(d)+20)) = e
+	*(*int32)(unsafe.Add(a, uint32(d)+24)) = f
+	*(*int32)(unsafe.Add(a, uint32(d)+28)) = r
+	as = m.G2
+	at = m.G2
+	au = *(*int32)(unsafe.Add(a, uint32(at)))
+	*(*int32)(unsafe.Add(a, uint32(as))) = au + 32
+	m.StepsLeft = b
+	return 0
+c:
+	X = m.G2
+	Y = m.G2
+	Z = *(*int32)(unsafe.Add(a, uint32(Y)))
+	*(*int32)(unsafe.Add(a, uint32(X))) = Z - 4
+	aa = m.G2
+	ab = *(*int32)(unsafe.Add(a, uint32(aa)))
+	ac = *(*int32)(unsafe.Add(a, uint32(ab)))
+	w = ac
+	goto d
+e:
+	q = v
+	goto f
+g:
+	x = ad
+	goto h
+i:
+	i = t
+	j = n
+	r = u
+	y = p
+	z = q
+p:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	af = m.G1
+	if af == 0 {
+		goto q
+	}
+	e = y
+	f = z
+r:
+	ag = m.G1
+	B = 0
+	if base.B2i32(ag == B)|base.B2i32(w == B) != 0 {
+		goto s
+	}
+	k = r
+t:
+	aj = m.G1
+	if aj == 0 {
+		goto u
+	}
+v:
+	F = e
+	goto j
+q:
+	A = int32(uint32(j) >> 1)
+	e = A*h + i
+	f = A
+	goto r
+s:
+	m.StepsLeft = b - 1
+	ah = m.T0[o].(func(*base.Module, int32, int32) int32)(m, l, e)
+	a = m.M
+	b = m.StepsLeft
+	ai = m.G1
+	if ai == 1 {
+		goto o
+	}
+	k = ah
+	goto t
+u:
+	if k < 0 {
+		goto w
+	}
+	if k == 0 {
+		H = e
+		goto m
+	}
+	C = f ^ -1
+	D = h + e
+	E = C
+	s = C + j
+x:
+	if s != 0 {
+		i = D
+		j = s
+		r = k
+		y = e
+		z = E
+		goto p
+	}
+	goto v
+w:
+	D = i
+	E = f
+	s = f
+	goto x
+k:
+	G = F
+	goto l
+n:
+	m.StepsLeft = b
+	return H
 }
