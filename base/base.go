@@ -1818,7 +1818,7 @@ type memTree struct {
 
 // NewMemFS returns an empty in-memory filesystem with a root directory.
 func NewMemFS() *MemFS {
-	return &MemFS{root: &memNode{ino: 1, dir: true, mode: os.ModeDir | 0o755, modTime: time.Unix(0, 0), children: map[string]*memNode{}},
+	return &MemFS{root: &memNode{memInode: &memInode{nlink: 1, ino: 1, mode: os.ModeDir | 0o755, modTime: time.Unix(0, 0)}, dir: true, children: map[string]*memNode{}},
 		memTree: &memTree{maxFileSize: memMaxFileSize, lastIno: 1}}
 }
 
@@ -1834,21 +1834,22 @@ const memDev = 1
 
 // memNode is a file or directory in a MemFS tree.
 type memNode struct {
-	shared   bool // data belongs to an immutable external image
-	ino      uint64
+	*memInode
 	name     string
 	dir      bool
-	mode     os.FileMode
-	modTime  time.Time
-	data     []byte
 	children map[string]*memNode
-	// parent is the directory the node is, or was last, in; nil for the
-	// root.
-	parent *memNode
-	// unlinked is set once the node has no name in the tree any more (it
-	// was removed or replaced), which only its open files can still see:
-	// their stat reports a link count of zero.
-	unlinked bool
+	parent   *memNode
+}
+
+// A hard link has its own directory entry but shares file contents,
+// metadata and locks. Open files keep the inode alive after the last unlink.
+type memInode struct {
+	ino     uint64
+	nlink   uint64
+	mode    os.FileMode
+	modTime time.Time
+	data    []byte
+	shared  bool // data belongs to an immutable external image
 	// locks holds the lock (flockShared or flockExclusive) each open file
 	// that holds one has on the node (Flock).
 	locks map[*memFile]int
@@ -1911,7 +1912,7 @@ func (fsys *MemFS) lookupFollow(name string, follow bool) (*memNode, error) {
 		return nil, err
 	}
 	n := fsys.root
-	if n.unlinked {
+	if n.nlink == 0 {
 		return nil, fs.ErrNotExist
 	}
 	for _, part := range memSplit(name) {
@@ -1941,7 +1942,7 @@ func (fsys *MemFS) lookupParent(name string) (*memNode, string, error) {
 		return nil, "", fs.ErrInvalid
 	}
 	n := fsys.root
-	if n.unlinked {
+	if n.nlink == 0 {
 		return nil, "", fs.ErrNotExist
 	}
 	for _, part := range parts[:len(parts)-1] {
@@ -1990,7 +1991,7 @@ func (fsys *MemFS) OpenFile(name string, flag int, perm os.FileMode) (File, erro
 		if perr != nil {
 			return nil, &fs.PathError{Op: "open", Path: name, Err: perr}
 		}
-		node = &memNode{ino: fsys.newIno(), name: base, mode: perm & 0o777, modTime: time.Now(), parent: parent}
+		node = &memNode{memInode: &memInode{nlink: 1, ino: fsys.newIno(), mode: perm & 0o777, modTime: time.Now()}, name: base, parent: parent}
 		parent.children[base] = node
 	} else {
 		if flag&os.O_EXCL != 0 && flag&os.O_CREATE != 0 {
@@ -2022,7 +2023,7 @@ func (fsys *MemFS) Mkdir(name string, perm os.FileMode) error {
 	if _, ok := parent.children[base]; ok {
 		return &fs.PathError{Op: "mkdir", Path: name, Err: fs.ErrExist}
 	}
-	parent.children[base] = &memNode{ino: fsys.newIno(), name: base, dir: true, mode: os.ModeDir | (perm & 0o777), modTime: time.Now(), children: map[string]*memNode{}, parent: parent}
+	parent.children[base] = &memNode{memInode: &memInode{nlink: 1, ino: fsys.newIno(), mode: os.ModeDir | (perm & 0o777), modTime: time.Now()}, name: base, dir: true, children: map[string]*memNode{}, parent: parent}
 	return nil
 }
 
@@ -2055,7 +2056,7 @@ func (fsys *MemFS) remove(op, name string, dir bool) error {
 		return &fs.PathError{Op: op, Path: name, Err: err}
 	}
 	delete(parent.children, base)
-	n.unlinked = true
+	n.nlink--
 	return nil
 }
 
@@ -2112,6 +2113,9 @@ func (fsys *MemFS) Rename(oldName, newName string) error {
 		return &fs.PathError{Op: "rename", Path: newName, Err: syscall.ENOTDIR}
 	}
 	replaced, exists := np.children[nb]
+	if exists && replaced.memInode == node.memInode {
+		return nil
+	}
 	if exists && replaced != node {
 		switch {
 		case node.dir && !replaced.dir:
@@ -2131,7 +2135,7 @@ func (fsys *MemFS) Rename(oldName, newName string) error {
 	delete(op.children, ob)
 	node.name, node.parent = nb, np
 	if exists && replaced != node {
-		replaced.unlinked = true
+		replaced.nlink--
 	}
 	np.children[nb] = node
 	return nil
@@ -2185,10 +2189,39 @@ func (fsys *MemFS) Symlink(target, name string) error {
 	if _, exists := parent.children[base]; exists {
 		return fs.ErrExist
 	}
-	parent.children[base] = &memNode{ino: fsys.newIno(), name: base, mode: os.ModeSymlink | 0o777, modTime: time.Now(), parent: parent, data: []byte(target)}
+	parent.children[base] = &memNode{memInode: &memInode{nlink: 1, ino: fsys.newIno(), mode: os.ModeSymlink | 0o777, modTime: time.Now(), data: []byte(target)}, name: base, parent: parent}
 	return nil
 }
-func (fsys *MemFS) Link(_, _ string) error { return fs.ErrPermission }
+
+// Link adds a name for an existing file without following a final symlink.
+func (fsys *MemFS) Link(old, name string) error {
+	fsys.mu.Lock()
+	defer fsys.mu.Unlock()
+	n, err := fsys.lookupFollow(old, false)
+	if err != nil {
+		return &fs.PathError{Op: "link", Path: old, Err: err}
+	}
+	if n.dir {
+		return fs.ErrPermission
+	}
+	if strings.HasSuffix(old, "/") {
+		return syscall.ENOTDIR
+	}
+	parent, base, err := fsys.lookupParent(name)
+	if err != nil {
+		return &fs.PathError{Op: "link", Path: name, Err: err}
+	}
+	if _, exists := parent.children[base]; exists {
+		return fs.ErrExist
+	}
+	if strings.HasSuffix(name, "/") {
+		return fs.ErrNotExist
+	}
+	n.nlink++
+	parent.children[base] = &memNode{memInode: n.memInode, name: base, parent: parent}
+	return nil
+}
+
 func (fsys *MemFS) Readlink(name string) (string, error) {
 	fsys.mu.Lock()
 	defer fsys.mu.Unlock()
@@ -2240,7 +2273,7 @@ func (fsys *MemFS) MkdirAll(name string, perm os.FileMode) error {
 	for _, part := range memSplit(name) {
 		c, ok := n.children[part]
 		if !ok {
-			c = &memNode{ino: fsys.newIno(), name: part, dir: true, mode: os.ModeDir | (perm & 0o777), modTime: time.Now(), children: map[string]*memNode{}, parent: n}
+			c = &memNode{memInode: &memInode{nlink: 1, ino: fsys.newIno(), mode: os.ModeDir | (perm & 0o777), modTime: time.Now()}, name: part, dir: true, children: map[string]*memNode{}, parent: n}
 			n.children[part] = c
 		} else if !c.dir {
 			return &fs.PathError{Op: "mkdir", Path: name, Err: syscall.ENOTDIR}
@@ -2294,12 +2327,12 @@ func (fsys *MemFS) putFile(name string, data []byte, perm os.FileMode, shared bo
 		n.data, n.modTime, n.shared = cp, time.Now(), shared
 		return nil
 	}
-	parent.children[base] = &memNode{ino: fsys.newIno(), name: base, mode: perm & 0o777, modTime: time.Now(), data: cp, shared: shared, parent: parent}
+	parent.children[base] = &memNode{memInode: &memInode{nlink: 1, ino: fsys.newIno(), mode: perm & 0o777, modTime: time.Now(), data: cp, shared: shared}, name: base, parent: parent}
 	return nil
 }
 
 func (n *memNode) info() memFileInfo {
-	fi := memFileInfo{ino: n.ino, name: n.name, size: int64(len(n.data)), mode: n.mode & (memModeBits | os.ModeSymlink), modTime: n.modTime, unlinked: n.unlinked}
+	fi := memFileInfo{ino: n.ino, name: n.name, size: int64(len(n.data)), mode: n.mode & (memModeBits | os.ModeSymlink), modTime: n.modTime, nlink: n.nlink}
 	if n.dir {
 		fi.size = 0
 		fi.mode |= os.ModeDir
@@ -2308,12 +2341,12 @@ func (n *memNode) info() memFileInfo {
 }
 
 type memFileInfo struct {
-	ino      uint64
-	name     string
-	size     int64
-	mode     os.FileMode
-	modTime  time.Time
-	unlinked bool
+	ino     uint64
+	name    string
+	size    int64
+	mode    os.FileMode
+	modTime time.Time
+	nlink   uint64
 }
 
 func (fi memFileInfo) Name() string       { return fi.name }
@@ -2322,15 +2355,10 @@ func (fi memFileInfo) Mode() os.FileMode  { return fi.mode }
 func (fi memFileInfo) ModTime() time.Time { return fi.modTime }
 func (fi memFileInfo) IsDir() bool        { return fi.mode.IsDir() }
 
-// Sys reports the file's POSIX metadata: a MemFS has no hard links, so a
-// file has one link until it is removed, and it keeps no owner and no times
-// other than the modification time.
+// Sys reports a snapshot of the inode, link count and modification time.
 func (fi memFileInfo) Sys() any {
-	st := &fileStat{dev: memDev, ino: fi.ino, nlink: 1, atime: fi.modTime, ctime: fi.modTime,
+	st := &fileStat{dev: memDev, ino: fi.ino, nlink: fi.nlink, atime: fi.modTime, ctime: fi.modTime,
 		blksize: memBlockSize, blocks: uint64(fi.size+511) / 512}
-	if fi.unlinked {
-		st.nlink = 0
-	}
 	return st
 }
 
