@@ -32,20 +32,20 @@ func Fn48(*base.Module) int32
 //go:linkname Fn49 github.com/syumai/rubywasm2go/p36.Fn49
 func Fn49(*base.Module)
 
-//go:linkname Fn12749 github.com/syumai/rubywasm2go/p172.Fn12749
-func Fn12749(*base.Module, int32)
-
-//go:linkname Fn12750 github.com/syumai/rubywasm2go/p172.Fn12750
-func Fn12750(*base.Module)
-
-//go:linkname Fn12751 github.com/syumai/rubywasm2go/p172.Fn12751
-func Fn12751(*base.Module, int32)
-
 //go:linkname Fn12752 github.com/syumai/rubywasm2go/p172.Fn12752
-func Fn12752(*base.Module)
+func Fn12752(*base.Module, int32)
 
 //go:linkname Fn12753 github.com/syumai/rubywasm2go/p172.Fn12753
-func Fn12753(*base.Module) int32
+func Fn12753(*base.Module)
+
+//go:linkname Fn12754 github.com/syumai/rubywasm2go/p172.Fn12754
+func Fn12754(*base.Module, int32)
+
+//go:linkname Fn12755 github.com/syumai/rubywasm2go/p172.Fn12755
+func Fn12755(*base.Module)
+
+//go:linkname Fn12756 github.com/syumai/rubywasm2go/p172.Fn12756
+func Fn12756(*base.Module) int32
 
 //go:linkname InitElemSeg_100_0 github.com/syumai/rubywasm2go/p100.InitElemSeg_100_0
 func InitElemSeg_100_0(m *base.Module)
