@@ -5,7 +5,7 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn36 github.com/syumai/rubywasm2go/p169.Fn36
+//go:linkname Fn36 github.com/syumai/rubywasm2go/p171.Fn36
 func Fn36(*base.Module)
 
 //go:linkname Fn37 github.com/syumai/rubywasm2go/p172.Fn37
@@ -32,20 +32,20 @@ func Fn48(*base.Module) int32
 //go:linkname Fn49 github.com/syumai/rubywasm2go/p36.Fn49
 func Fn49(*base.Module)
 
-//go:linkname Fn12766 github.com/syumai/rubywasm2go/p172.Fn12766
-func Fn12766(*base.Module, int32)
-
-//go:linkname Fn12767 github.com/syumai/rubywasm2go/p172.Fn12767
-func Fn12767(*base.Module)
-
 //go:linkname Fn12768 github.com/syumai/rubywasm2go/p172.Fn12768
 func Fn12768(*base.Module, int32)
 
 //go:linkname Fn12769 github.com/syumai/rubywasm2go/p172.Fn12769
 func Fn12769(*base.Module)
 
-//go:linkname Fn12770 github.com/syumai/rubywasm2go/p172.Fn12770
-func Fn12770(*base.Module) int32
+//go:linkname Fn12770 github.com/syumai/rubywasm2go/p170.Fn12770
+func Fn12770(*base.Module, int32)
+
+//go:linkname Fn12771 github.com/syumai/rubywasm2go/p172.Fn12771
+func Fn12771(*base.Module)
+
+//go:linkname Fn12772 github.com/syumai/rubywasm2go/p172.Fn12772
+func Fn12772(*base.Module) int32
 
 //go:linkname InitElemSeg_100_0 github.com/syumai/rubywasm2go/p100.InitElemSeg_100_0
 func InitElemSeg_100_0(m *base.Module)
