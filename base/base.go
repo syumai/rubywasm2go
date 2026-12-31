@@ -22212,3 +22212,11 @@ func (w *WasiStubs) NewMemChild(cfg WASIConfig, mem *MemFS) *WasiStubs {
 	}
 	return child
 }
+
+// LastInode is the high water mark for a mounted image. New files are
+// allocated strictly larger inode numbers, including after an unlink.
+func (fsys *MemFS) LastInode() uint64 {
+	fsys.mu.Lock()
+	defer fsys.mu.Unlock()
+	return fsys.lastIno
+}
