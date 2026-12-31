@@ -5,7 +5,7 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn36 github.com/syumai/rubywasm2go/p171.Fn36
+//go:linkname Fn36 github.com/syumai/rubywasm2go/p169.Fn36
 func Fn36(*base.Module)
 
 //go:linkname Fn37 github.com/syumai/rubywasm2go/p172.Fn37

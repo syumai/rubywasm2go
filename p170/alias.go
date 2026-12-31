@@ -401,6 +401,9 @@ func Fn7364(*base.Module, int32, int32) int32
 //go:linkname Fn7453 github.com/syumai/rubywasm2go/p138.Fn7453
 func Fn7453(*base.Module, int32) int32
 
+//go:linkname Fn7461 github.com/syumai/rubywasm2go/p111.Fn7461
+func Fn7461(*base.Module, int32, int32) int32
+
 //go:linkname Fn7471 github.com/syumai/rubywasm2go/p125.Fn7471
 func Fn7471(*base.Module, int32, int32) int32
 

@@ -722,7 +722,7 @@ func Fn11713(*base.Module)
 //go:linkname Fn11953 github.com/syumai/rubywasm2go/p141.Fn11953
 func Fn11953(*base.Module, int32, int32, int32, int32, int32)
 
-//go:linkname Fn12374 github.com/syumai/rubywasm2go/p172.Fn12374
+//go:linkname Fn12374 github.com/syumai/rubywasm2go/p171.Fn12374
 func Fn12374(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn12428 github.com/syumai/rubywasm2go/p172.Fn12428
