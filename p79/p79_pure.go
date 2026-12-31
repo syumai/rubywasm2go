@@ -7902,7 +7902,7 @@ d1:
 C:
 	switch u {
 	case 0:
-		aC = 28518292
+		aC = 28518308
 		goto d
 	default:
 	case 2:
@@ -7913,18 +7913,18 @@ C:
 	if u&1 != 0 {
 		goto d8
 	}
-	e9 = 28519772
+	e9 = 28519900
 d9:
 	aC = e9
 	goto d
 d7:
-	aC = 28518288
+	aC = 28518304
 	goto d
 d6:
-	aC = 28518284
+	aC = 28518300
 	goto d
 d8:
-	e9 = 28518220
+	e9 = 28518236
 	goto d9
 d2:
 	db = 0
@@ -22631,10 +22631,10 @@ ac:
 	bY = fg
 	goto ad
 ae:
-	fj = 28492408
+	fj = 28492424
 	fk = *(*int32)(unsafe.Add(a, _consts[34]))
 	*(*int32)(unsafe.Add(a, _consts[34])) = fk - bY
-	fl = 28492444
+	fl = 28492460
 	fm = *(*int32)(unsafe.Add(a, _consts[35]))
 	c8 = fm - 1
 	*(*int32)(unsafe.Add(a, _consts[35])) = c8
@@ -23427,10 +23427,10 @@ a5:
 	cj = ht
 	goto a6
 a7:
-	hw = 28492408
+	hw = 28492424
 	hx = *(*int32)(unsafe.Add(a, _consts[34]))
 	*(*int32)(unsafe.Add(a, _consts[34])) = hx - cj
-	hy = 28492444
+	hy = 28492460
 	hz = *(*int32)(unsafe.Add(a, _consts[35]))
 	dK = hz - 1
 	*(*int32)(unsafe.Add(a, _consts[35])) = dK
@@ -25778,7 +25778,7 @@ al:
 	bw = dT
 	goto am
 an:
-	dW = 28492408
+	dW = 28492424
 	dX = *(*int32)(unsafe.Add(a, _consts[34]))
 	bx = dX + bw
 	*(*int32)(unsafe.Add(a, _consts[34])) = bx
@@ -25787,7 +25787,7 @@ an:
 		goto a6
 	}
 a7:
-	dZ = 28492444
+	dZ = 28492460
 	d0 = *(*int32)(unsafe.Add(a, _consts[35]))
 	by = d0 + 1
 	*(*int32)(unsafe.Add(a, _consts[35])) = by
@@ -26061,10 +26061,10 @@ bm:
 	bD = eu
 	goto bn
 bo:
-	ex = 28492408
+	ex = 28492424
 	ey = *(*int32)(unsafe.Add(a, _consts[34]))
 	*(*int32)(unsafe.Add(a, _consts[34])) = ey - bD
-	ez = 28492444
+	ez = 28492460
 	eA = *(*int32)(unsafe.Add(a, _consts[35]))
 	cs = eA - 1
 	*(*int32)(unsafe.Add(a, _consts[35])) = cs
@@ -26207,10 +26207,10 @@ aP:
 	bG = eX
 	goto aQ
 aR:
-	e0 = 28492408
+	e0 = 28492424
 	e1 = *(*int32)(unsafe.Add(a, _consts[34]))
 	*(*int32)(unsafe.Add(a, _consts[34])) = e1 - bG
-	e2 = 28492444
+	e2 = 28492460
 	e3 = *(*int32)(unsafe.Add(a, _consts[35]))
 	cy = e3 - 1
 	*(*int32)(unsafe.Add(a, _consts[35])) = cy
@@ -26834,7 +26834,7 @@ bf:
 	bS = c + 416
 	ba = c + 420
 bh:
-	bT = 28492804
+	bT = 28492820
 	aC = *(*int32)(unsafe.Add(a, uint32(bS)))
 	ds = base.B2i32(aC == 0)
 	if aC == 0 {
@@ -27244,10 +27244,10 @@ ab:
 	bn = d4
 	goto ac
 ad:
-	d7 = 28492408
+	d7 = 28492424
 	d8 = *(*int32)(unsafe.Add(a, _consts[34]))
 	*(*int32)(unsafe.Add(a, _consts[34])) = d8 - bn
-	d9 = 28492444
+	d9 = 28492460
 	ea = *(*int32)(unsafe.Add(a, _consts[35]))
 	b9 = ea - 1
 	*(*int32)(unsafe.Add(a, _consts[35])) = b9
@@ -31005,7 +31005,7 @@ ar:
 	}
 	ec = *(*int32)(unsafe.Add(a, uint32(G)))
 	*(*int32)(unsafe.Add(a, _consts[58])) = ec
-	ed = 28492780
+	ed = 28492796
 	ci = *(*int32)(unsafe.Add(a, _consts[59]))
 	*(*int32)(unsafe.Add(a, _consts[59])) = ci - 1
 	bj = *(*int32)(unsafe.Add(a, _consts[60]))
@@ -31015,7 +31015,7 @@ ar:
 		goto ba
 	}
 bb:
-	ef = 28492412
+	ef = 28492428
 	eg = *(*int32)(unsafe.Add(a, _consts[62]))
 	an = eg + 1
 	*(*int32)(unsafe.Add(a, _consts[62])) = an
@@ -31105,7 +31105,7 @@ az:
 		goto bd
 	}
 be:
-	es = 28492416
+	es = 28492432
 	cm = *(*int32)(unsafe.Add(a, _consts[64]))
 	aK = cm + bn
 	*(*int32)(unsafe.Add(a, _consts[64])) = aK
@@ -38142,7 +38142,7 @@ bT:
 m:
 	switch w {
 	case 0:
-		aA = 28518292
+		aA = 28518308
 		goto c
 	default:
 	case 2:
@@ -38153,18 +38153,18 @@ m:
 	if w&1 != 0 {
 		goto b1
 	}
-	e0 = 28519772
+	e0 = 28519900
 b2:
 	aA = e0
 	goto c
 b0:
-	aA = 28518288
+	aA = 28518304
 	goto c
 bZ:
-	aA = 28518284
+	aA = 28518300
 	goto c
 b1:
-	e0 = 28518220
+	e0 = 28518236
 	goto b2
 bV:
 	e3 = 0
@@ -39119,7 +39119,7 @@ dd:
 v:
 	switch ai {
 	case 0:
-		aI = 28518292
+		aI = 28518308
 		goto d
 	default:
 	case 2:
@@ -39130,18 +39130,18 @@ v:
 	if ai&1 != 0 {
 		goto dl
 	}
-	fY = 28519772
+	fY = 28519900
 dm:
 	aI = fY
 	goto d
 dk:
-	aI = 28518288
+	aI = 28518304
 	goto d
 dj:
-	aI = 28518284
+	aI = 28518300
 	goto d
 dl:
-	fY = 28518220
+	fY = 28518236
 	goto dm
 df:
 	f1 = 0
@@ -43645,7 +43645,7 @@ c:
 E:
 	switch L {
 	case 0:
-		aA = 28518292
+		aA = 28518308
 		goto c
 	default:
 	case 2:
@@ -43656,18 +43656,18 @@ E:
 	if L&1 != 0 {
 		goto ea
 	}
-	eL = 28519772
+	eL = 28519900
 eb:
 	aA = eL
 	goto c
 d9:
-	aA = 28518288
+	aA = 28518304
 	goto c
 d8:
-	aA = 28518284
+	aA = 28518300
 	goto c
 ea:
-	eL = 28518220
+	eL = 28518236
 	goto eb
 d1:
 	m.StepsLeft = b - 1
@@ -44044,7 +44044,7 @@ bv:
 	bw = d - 2
 	switch bw {
 	case 0:
-		aE = 28518284
+		aE = 28518300
 		bx = bw
 		goto e
 	default:
@@ -44054,17 +44054,17 @@ bv:
 	if d&1 != 0 {
 		goto eD
 	}
-	e4 = 28519772
+	e4 = 28519900
 eE:
 	e5 = e4
 	e6 = bw
 	goto bw
 eC:
-	aE = 28518288
+	aE = 28518304
 	bx = bw
 	goto e
 eD:
-	e4 = 28518220
+	e4 = 28518236
 	goto eE
 bx:
 	e7 = *(*int32)(unsafe.Add(a, uint32(aE)))
@@ -45193,7 +45193,7 @@ d:
 X:
 	switch P {
 	case 0:
-		aL = 28518292
+		aL = 28518308
 		goto d
 	default:
 	case 2:
@@ -45204,18 +45204,18 @@ X:
 	if P&1 != 0 {
 		goto gd
 	}
-	fT = 28519772
+	fT = 28519900
 ge:
 	aL = fT
 	goto d
 gc:
-	aL = 28518288
+	aL = 28518304
 	goto d
 gb:
-	aL = 28518284
+	aL = 28518300
 	goto d
 gd:
-	fT = 28518220
+	fT = 28518236
 	goto ge
 f4:
 	m.StepsLeft = b - 1
@@ -46669,7 +46669,7 @@ V:
 	f7 = m.G0
 	bs = f7 - 16
 	m.G0 = bs
-	f8 = 28526660
+	f8 = 28526788
 	f9 = *(*int32)(unsafe.Add(a, _consts[84]))
 	*(*int32)(unsafe.Add(a, _consts[84])) = int32(int64(f9) | int64(int32(1)<<(uint(aV)%32)))
 	ga = *(*int32)(unsafe.Add(a, _consts[79]))
@@ -56473,7 +56473,7 @@ e:
 P:
 	switch ar {
 	case 0:
-		G = 28518292
+		G = 28518308
 		goto e
 	default:
 	case 2:
@@ -56484,18 +56484,18 @@ P:
 	if ar&1 != 0 {
 		goto fA
 	}
-	e5 = 28519772
+	e5 = 28519900
 fB:
 	G = e5
 	goto e
 fz:
-	G = 28518288
+	G = 28518304
 	goto e
 fy:
-	G = 28518284
+	G = 28518300
 	goto e
 fA:
-	e5 = 28518220
+	e5 = 28518236
 	goto fB
 bK:
 	e6 = 0
@@ -56624,7 +56624,7 @@ f:
 S:
 	switch as {
 	case 0:
-		H = 28518292
+		H = 28518308
 		goto f
 	default:
 	case 2:
@@ -56635,18 +56635,18 @@ S:
 	if as&1 != 0 {
 		goto fL
 	}
-	fb = 28519772
+	fb = 28519900
 fM:
 	H = fb
 	goto f
 fK:
-	H = 28518288
+	H = 28518304
 	goto f
 fJ:
-	H = 28518284
+	H = 28518300
 	goto f
 fL:
-	fb = 28518220
+	fb = 28518236
 	goto fM
 bO:
 	fc = 0
@@ -62844,7 +62844,7 @@ ca:
 	a6 = dM
 	goto cb
 cg:
-	b4 = 28502384
+	b4 = 28502400
 	goto n
 cc:
 	m.StepsLeft = b - 1
@@ -63331,7 +63331,7 @@ db:
 	bc = ef
 	goto dc
 dh:
-	ce = 28502384
+	ce = 28502400
 	goto v
 dd:
 	m.StepsLeft = b - 1
@@ -63990,7 +63990,7 @@ d7:
 		goto d8
 	}
 	*(*int32)(unsafe.Add(a, uint32(cx&-2))) = 0
-	k1 = 28521296
+	k1 = 28521424
 	pQ = *(*int64)(unsafe.Add(a, _consts[97]))
 	*(*int64)(unsafe.Add(a, _consts[97])) = pQ + 1
 	m.StepsLeft = b - 1
@@ -64013,7 +64013,7 @@ d9:
 	}
 	goto ea
 eb:
-	k7 = 28521296
+	k7 = 28521424
 	pR = *(*int64)(unsafe.Add(a, _consts[97]))
 	pS = int64(*(*uint32)(unsafe.Add(a, uint32(ay+12))))
 	*(*int64)(unsafe.Add(a, _consts[97])) = pR + pS
@@ -66543,7 +66543,7 @@ e:
 p:
 	switch d {
 	case 0:
-		aC = 28518292
+		aC = 28518308
 		goto e
 	default:
 	case 2:
@@ -66554,18 +66554,18 @@ p:
 	if d&1 != 0 {
 		goto bT
 	}
-	cS = 28519772
+	cS = 28519900
 bU:
 	aC = cS
 	goto e
 bS:
-	aC = 28518288
+	aC = 28518304
 	goto e
 bR:
-	aC = 28518284
+	aC = 28518300
 	goto e
 bT:
-	cS = 28518220
+	cS = 28518236
 	goto bU
 an:
 	m.StepsLeft = b - 1

@@ -14892,10 +14892,10 @@ y:
 	z = aE
 	goto z
 A:
-	aH = 28492408
+	aH = 28492424
 	aI = *(*int32)(unsafe.Add(a, _consts[18]))
 	*(*int32)(unsafe.Add(a, _consts[18])) = aI - z
-	aJ = 28492444
+	aJ = 28492460
 	aK = *(*int32)(unsafe.Add(a, _consts[19]))
 	J = aK - 1
 	*(*int32)(unsafe.Add(a, _consts[19])) = J
@@ -20507,7 +20507,7 @@ G:
 H:
 	switch g {
 	case 0:
-		s = 28518292
+		s = 28518308
 		t = p
 		h = g
 		u = q
@@ -20522,26 +20522,26 @@ H:
 	if g&1 != 0 {
 		goto aQ
 	}
-	bc = 28519772
+	bc = 28519900
 aR:
 	bd = bc
 	goto I
 aP:
-	s = 28518288
+	s = 28518304
 	t = p
 	h = g
 	u = q
 	k = r
 	goto a
 aO:
-	s = 28518284
+	s = 28518300
 	t = p
 	h = g
 	u = q
 	k = r
 	goto a
 aQ:
-	bc = 28518220
+	bc = 28518236
 	goto aR
 J:
 	ay = s
@@ -20893,7 +20893,7 @@ y:
 	}
 	V = A << 4
 	aO = *(*int32)(unsafe.Add(a, uint32(V)+uint32(_consts[38])))
-	W = V + 28506676
+	W = V + 28506692
 	X = aO
 	goto z
 A:
@@ -34264,7 +34264,7 @@ W:
 d:
 	switch d {
 	case 0:
-		q = 28518292
+		q = 28518308
 		goto b
 	default:
 	case 2:
@@ -34275,18 +34275,18 @@ d:
 	if d&1 != 0 {
 		goto Z
 	}
-	aJ = 28519772
+	aJ = 28519900
 aa:
 	q = aJ
 	goto b
 Y:
-	q = 28518288
+	q = 28518304
 	goto b
 X:
-	q = 28518284
+	q = 28518300
 	goto b
 Z:
-	aJ = 28518220
+	aJ = 28518236
 	goto aa
 T:
 	aM = 0
@@ -41171,7 +41171,7 @@ an:
 f:
 	switch c {
 	case 0:
-		p = 28518292
+		p = 28518308
 		goto b
 	default:
 	case 2:
@@ -41182,18 +41182,18 @@ f:
 	if c&1 != 0 {
 		goto aq
 	}
-	aD = 28519772
+	aD = 28519900
 ar:
 	p = aD
 	goto b
 ap:
-	p = 28518288
+	p = 28518304
 	goto b
 ao:
-	p = 28518284
+	p = 28518300
 	goto b
 aq:
-	aD = 28518220
+	aD = 28518236
 	goto ar
 ak:
 	aG = 0
@@ -42563,7 +42563,7 @@ ak:
 f:
 	switch d {
 	case 0:
-		u = 28518292
+		u = 28518308
 		goto b
 	default:
 	case 2:
@@ -42574,18 +42574,18 @@ f:
 	if d&1 != 0 {
 		goto an
 	}
-	aM = 28519772
+	aM = 28519900
 ao:
 	u = aM
 	goto b
 am:
-	u = 28518288
+	u = 28518304
 	goto b
 al:
-	u = 28518284
+	u = 28518300
 	goto b
 an:
-	aM = 28518220
+	aM = 28518236
 	goto ao
 ah:
 	aP = 0
@@ -58538,7 +58538,7 @@ n:
 p:
 	ae = 1
 	m.StepsLeft = b - 1
-	bj = Fn12573(m, t, u, 28757368, 28757372, ae)
+	bj = Fn12573(m, t, u, 28757496, 28757500, ae)
 	a = m.M
 	b = m.StepsLeft
 	bk = m.G1

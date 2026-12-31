@@ -38005,11 +38005,11 @@ abE:
 	}
 	aDZ = int32(*(*uint16)(unsafe.Add(a, uint32(nN<<1)+uint32(_consts[13]))))
 	if aDZ != 0 {
-		aaw = aDZ + 28491179
+		aaw = aDZ + 28491195
 		goto eK
 	}
 abL:
-	aD0 = 28491380
+	aD0 = 28491396
 	if nN < 128 {
 		aaw = aD0
 		goto eK
@@ -38809,11 +38809,11 @@ ab6:
 	}
 	aEB = int32(*(*uint16)(unsafe.Add(a, uint32(nQ<<1)+uint32(_consts[13]))))
 	if aEB != 0 {
-		abD = aEB + 28491179
+		abD = aEB + 28491195
 		goto eN
 	}
 acd:
-	aEC = 28491380
+	aEC = 28491396
 	if nQ < 128 {
 		abD = aEC
 		goto eN
@@ -44001,11 +44001,11 @@ af2:
 	}
 	aJx = int32(*(*uint16)(unsafe.Add(a, uint32(pb<<1)+uint32(_consts[13]))))
 	if aJx != 0 {
-		ad8 = aJx + 28491179
+		ad8 = aJx + 28491195
 		goto e8
 	}
 af9:
-	aJy = 28491380
+	aJy = 28491396
 	if pb < 128 {
 		ad8 = aJy
 		goto e8
@@ -44400,11 +44400,11 @@ ags:
 	}
 	aJP = int32(*(*uint16)(unsafe.Add(a, uint32(pd<<1)+uint32(_consts[13]))))
 	if aJP != 0 {
-		aem = aJP + 28491179
+		aem = aJP + 28491195
 		goto fb
 	}
 agz:
-	aJQ = 28491380
+	aJQ = 28491396
 	if pd < 128 {
 		aem = aJQ
 		goto fb

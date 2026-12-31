@@ -1929,7 +1929,7 @@ N:
 d:
 	switch c {
 	case 0:
-		l = 28518292
+		l = 28518308
 		goto b
 	default:
 	case 2:
@@ -1940,18 +1940,18 @@ d:
 	if c&1 != 0 {
 		goto Q
 	}
-	L = 28519772
+	L = 28519900
 R:
 	l = L
 	goto b
 P:
-	l = 28518288
+	l = 28518304
 	goto b
 O:
-	l = 28518284
+	l = 28518300
 	goto b
 Q:
-	L = 28518220
+	L = 28518236
 	goto R
 K:
 	P = 0
@@ -11542,10 +11542,10 @@ z:
 	r = ap
 	goto A
 B:
-	as = 28492408
+	as = 28492424
 	at = *(*int32)(unsafe.Add(a, _consts[15]))
 	*(*int32)(unsafe.Add(a, _consts[15])) = at - r
-	au = 28492444
+	au = 28492460
 	av = *(*int32)(unsafe.Add(a, _consts[16]))
 	B = av - 1
 	*(*int32)(unsafe.Add(a, _consts[16])) = B
@@ -24570,7 +24570,7 @@ aj:
 	W = aM
 	goto A
 ag:
-	aJ = 28757444
+	aJ = 28757572
 	*(*int32)(unsafe.Add(a, _consts[40])) = aJ
 	aK = aJ
 	goto ah
@@ -27431,7 +27431,7 @@ P:
 e:
 	switch c {
 	case 0:
-		p = 28518292
+		p = 28518308
 		goto b
 	default:
 	case 2:
@@ -27442,18 +27442,18 @@ e:
 	if c&1 != 0 {
 		goto S
 	}
-	ad = 28519772
+	ad = 28519900
 T:
 	p = ad
 	goto b
 R:
-	p = 28518288
+	p = 28518304
 	goto b
 Q:
-	p = 28518284
+	p = 28518300
 	goto b
 S:
-	ad = 28518220
+	ad = 28518236
 	goto T
 M:
 	ag = 0
@@ -29936,7 +29936,7 @@ Q:
 S:
 	bf = 1
 	m.StepsLeft = b - 1
-	cG = Fn12573(m, o, q, 28757396, 28757400, bf)
+	cG = Fn12573(m, o, q, 28757524, 28757528, bf)
 	a = m.M
 	b = m.StepsLeft
 	cH = m.G1
@@ -29956,7 +29956,7 @@ W:
 	goto X
 Y:
 	m.StepsLeft = b - 1
-	cM = Fn12600(m, H, I, 28757396, J)
+	cM = Fn12600(m, H, I, 28757524, J)
 	a = m.M
 	b = m.StepsLeft
 	bh = 1
@@ -30323,7 +30323,7 @@ aA:
 aC:
 	bC = 1
 	m.StepsLeft = b - 1
-	d2 = Fn12573(m, u, w, 28757396, 28757400, bC)
+	d2 = Fn12573(m, u, w, 28757524, 28757528, bC)
 	a = m.M
 	b = m.StepsLeft
 	d3 = m.G1
@@ -30343,7 +30343,7 @@ aG:
 	goto aH
 aI:
 	m.StepsLeft = b - 1
-	d8 = Fn12600(m, X, Y, 28757396, Z)
+	d8 = Fn12600(m, X, Y, 28757524, Z)
 	a = m.M
 	b = m.StepsLeft
 	bE = 1
@@ -40935,7 +40935,7 @@ m:
 	goto n
 o:
 	m.StepsLeft = b - 1
-	dE = Fn8574(m, 28518948, 20, c)
+	dE = Fn8574(m, 28518964, 20, c)
 	a = m.M
 	b = m.StepsLeft
 	dF = m.G1
@@ -41096,7 +41096,7 @@ w:
 	ei = *(*int32)(unsafe.Add(a, uint32(c)))
 	ej = *(*int32)(unsafe.Add(a, uint32(c)+24))
 	*(*int32)(unsafe.Add(a, uint32(c))) = base.I32_wrap_i64(int64(uint64(dm)>>32)) ^ (ei ^ ej)
-	ek = 28518976
+	ek = 28518992
 	bb = *(*int32)(unsafe.Add(a, _consts[68]))
 	bc = 1
 	*(*int32)(unsafe.Add(a, _consts[68])) = bb + bc
@@ -46762,7 +46762,7 @@ x:
 	goto y
 z:
 	m.StepsLeft = c - 1
-	a3 = Fn9522(m, 28519728, C, D)
+	a3 = Fn9522(m, 28519856, C, D)
 	a = m.M
 	c = m.StepsLeft
 	a4 = m.G1

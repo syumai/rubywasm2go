@@ -35331,7 +35331,7 @@ p:
 aX:
 	switch gR {
 	case 0:
-		k5 = 28518292
+		k5 = 28518308
 		goto p
 	default:
 	case 2:
@@ -35342,18 +35342,18 @@ aX:
 	if gR&1 != 0 {
 		goto wz
 	}
-	Nf = 28519772
+	Nf = 28519900
 wA:
 	k5 = Nf
 	goto p
 wy:
-	k5 = 28518288
+	k5 = 28518304
 	goto p
 wx:
-	k5 = 28518284
+	k5 = 28518300
 	goto p
 wz:
-	Nf = 28518220
+	Nf = 28518236
 	goto wA
 wt:
 	m.StepsLeft = b - 1
@@ -52884,7 +52884,7 @@ hQ:
 	vy = cw
 	goto hR
 hm:
-	vB = 28757444
+	vB = 28757572
 	*(*int32)(unsafe.Add(a, _consts[39])) = vB
 	vC = vB
 	goto hn

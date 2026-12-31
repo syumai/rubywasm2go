@@ -60,7 +60,7 @@ e:
 	t = *(*int32)(unsafe.Add(a, _consts[0]))
 	if t == 0 {
 		*(*int32)(unsafe.Add(a, _consts[0])) = 1
-		c = 28757472
+		c = 28757600
 		*(*int32)(unsafe.Add(a, _consts[1])) = c
 		*(*int32)(unsafe.Add(a, _consts[2])) = 0
 		f = 25165824
@@ -366,7 +366,7 @@ E:
 e:
 	switch d {
 	case 0:
-		f = 28518292
+		f = 28518308
 		goto a
 	default:
 	case 2:
@@ -377,18 +377,18 @@ e:
 	if d&1 != 0 {
 		goto H
 	}
-	C = 28519772
+	C = 28519900
 I:
 	f = C
 	goto a
 G:
-	f = 28518288
+	f = 28518304
 	goto a
 F:
-	f = 28518284
+	f = 28518300
 	goto a
 H:
-	C = 28518220
+	C = 28518236
 	goto I
 x:
 	l = 0
@@ -411,7 +411,7 @@ J:
 f:
 	switch c {
 	case 0:
-		g = 28518292
+		g = 28518308
 		goto b
 	default:
 	case 2:
@@ -422,18 +422,18 @@ f:
 	if c&1 != 0 {
 		goto M
 	}
-	F = 28519772
+	F = 28519900
 N:
 	g = F
 	goto b
 L:
-	g = 28518288
+	g = 28518304
 	goto b
 K:
-	g = 28518284
+	g = 28518300
 	goto b
 M:
-	F = 28518220
+	F = 28518236
 	goto N
 B:
 	v = 0
@@ -10720,10 +10720,10 @@ m:
 	l = X
 	goto n
 o:
-	aa = 28492408
+	aa = 28492424
 	ab = *(*int32)(unsafe.Add(a, _consts[38]))
 	*(*int32)(unsafe.Add(a, _consts[38])) = ab - l
-	ac = 28492444
+	ac = 28492460
 	ad = *(*int32)(unsafe.Add(a, _consts[39]))
 	s = ad - 1
 	*(*int32)(unsafe.Add(a, _consts[39])) = s
@@ -20457,7 +20457,7 @@ C:
 E:
 	ar = 1
 	m.StepsLeft = b - 1
-	bB = Fn12573(m, h, j, 28757396, 28757400, ar)
+	bB = Fn12573(m, h, j, 28757524, 28757528, ar)
 	a = m.M
 	b = m.StepsLeft
 	bC = m.G1
@@ -20477,7 +20477,7 @@ I:
 	goto J
 K:
 	m.StepsLeft = b - 1
-	bH = Fn12600(m, z, A, 28757396, B)
+	bH = Fn12600(m, z, A, 28757524, B)
 	a = m.M
 	b = m.StepsLeft
 	at = 1
@@ -20694,7 +20694,7 @@ aa:
 ac:
 	aF = 1
 	m.StepsLeft = b - 1
-	cn = Fn12573(m, n, p, 28757396, 28757400, aF)
+	cn = Fn12573(m, n, p, 28757524, 28757528, aF)
 	a = m.M
 	b = m.StepsLeft
 	co = m.G1
@@ -20714,7 +20714,7 @@ ag:
 	goto ah
 ai:
 	m.StepsLeft = b - 1
-	ct = Fn12600(m, I, J, 28757396, K)
+	ct = Fn12600(m, I, J, 28757524, K)
 	a = m.M
 	b = m.StepsLeft
 	aH = 1
@@ -27440,7 +27440,7 @@ K:
 	ad = 8
 	goto L
 m:
-	t = 28757364
+	t = 28757492
 	u = base.B2i32(s != -1)
 	goto n
 o:
@@ -28012,7 +28012,7 @@ K:
 	ad = 8
 	goto L
 m:
-	t = 28757364
+	t = 28757492
 	u = base.B2i32(s != -1)
 	goto n
 o:
@@ -37589,7 +37589,7 @@ b:
 g:
 	switch b {
 	case 0:
-		h = 28518292
+		h = 28518308
 		goto b
 	default:
 	case 2:
@@ -37600,18 +37600,18 @@ g:
 	if b&1 != 0 {
 		goto T
 	}
-	Z = 28519772
+	Z = 28519900
 U:
 	h = Z
 	goto b
 S:
-	h = 28518288
+	h = 28518304
 	goto b
 R:
-	h = 28518284
+	h = 28518300
 	goto b
 T:
-	Z = 28518220
+	Z = 28518236
 	goto U
 t:
 	m.StepsLeft = c - 1
@@ -42958,7 +42958,7 @@ I:
 e:
 	switch d {
 	case 0:
-		g = 28518292
+		g = 28518308
 		goto b
 	default:
 	case 2:
@@ -42969,18 +42969,18 @@ e:
 	if d&1 != 0 {
 		goto L
 	}
-	J = 28519772
+	J = 28519900
 M:
 	g = J
 	goto b
 K:
-	g = 28518288
+	g = 28518304
 	goto b
 J:
-	g = 28518284
+	g = 28518300
 	goto b
 L:
-	J = 28518220
+	J = 28518236
 	goto M
 x:
 	N = 0
@@ -43003,7 +43003,7 @@ N:
 f:
 	switch c {
 	case 0:
-		h = 28518292
+		h = 28518308
 		goto c
 	default:
 	case 2:
@@ -43014,18 +43014,18 @@ f:
 	if c&1 != 0 {
 		goto Q
 	}
-	O = 28519772
+	O = 28519900
 R:
 	h = O
 	goto c
 P:
-	h = 28518288
+	h = 28518304
 	goto c
 O:
-	h = 28518284
+	h = 28518300
 	goto c
 Q:
-	O = 28518220
+	O = 28518236
 	goto R
 B:
 	R = 0
@@ -43508,7 +43508,7 @@ I:
 e:
 	switch d {
 	case 0:
-		g = 28518292
+		g = 28518308
 		goto b
 	default:
 	case 2:
@@ -43519,18 +43519,18 @@ e:
 	if d&1 != 0 {
 		goto L
 	}
-	J = 28519772
+	J = 28519900
 M:
 	g = J
 	goto b
 K:
-	g = 28518288
+	g = 28518304
 	goto b
 J:
-	g = 28518284
+	g = 28518300
 	goto b
 L:
-	J = 28518220
+	J = 28518236
 	goto M
 x:
 	N = 0
@@ -43553,7 +43553,7 @@ N:
 f:
 	switch c {
 	case 0:
-		h = 28518292
+		h = 28518308
 		goto c
 	default:
 	case 2:
@@ -43564,18 +43564,18 @@ f:
 	if c&1 != 0 {
 		goto Q
 	}
-	O = 28519772
+	O = 28519900
 R:
 	h = O
 	goto c
 P:
-	h = 28518288
+	h = 28518304
 	goto c
 O:
-	h = 28518284
+	h = 28518300
 	goto c
 Q:
-	O = 28518220
+	O = 28518236
 	goto R
 B:
 	R = 0
@@ -48207,7 +48207,7 @@ I:
 	v = af
 	goto J
 O:
-	F = 28502384
+	F = 28502400
 	goto g
 K:
 	m.StepsLeft = b - 1
@@ -55811,7 +55811,7 @@ E:
 G:
 	ak = 1
 	m.StepsLeft = b - 1
-	bq = Fn12573(m, g, i, 28757396, 28757400, ak)
+	bq = Fn12573(m, g, i, 28757524, 28757528, ak)
 	a = m.M
 	b = m.StepsLeft
 	br = m.G1
@@ -55831,7 +55831,7 @@ K:
 	goto L
 M:
 	m.StepsLeft = b - 1
-	bw = Fn12600(m, r, s, 28757396, t)
+	bw = Fn12600(m, r, s, 28757524, t)
 	a = m.M
 	b = m.StepsLeft
 	am = 1

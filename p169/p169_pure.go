@@ -14450,7 +14450,7 @@ A:
 C:
 	R = 1
 	m.StepsLeft = b - 1
-	aN = Fn12573(m, d, f, 28757396, 28757400, R)
+	aN = Fn12573(m, d, f, 28757524, 28757528, R)
 	a = m.M
 	b = m.StepsLeft
 	aO = m.G1
@@ -14470,7 +14470,7 @@ G:
 	goto H
 I:
 	m.StepsLeft = b - 1
-	aT = Fn12600(m, n, o, 28757396, p)
+	aT = Fn12600(m, n, o, 28757524, p)
 	a = m.M
 	b = m.StepsLeft
 	T = 1
@@ -15953,12 +15953,12 @@ l:
 	}
 	goto h
 k:
-	i = 28658760
+	i = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = i
 	*(*int32)(unsafe.Add(a, _consts[25])) = i
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	D = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -21401,12 +21401,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -26592,12 +26592,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -29830,12 +29830,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -33020,12 +33020,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -33239,12 +33239,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -34109,7 +34109,7 @@ p:
 b:
 	switch c {
 	case 0:
-		d = 28518292
+		d = 28518308
 		goto a
 	default:
 	case 2:
@@ -34120,18 +34120,18 @@ b:
 	if c&1 != 0 {
 		goto s
 	}
-	l = 28519772
+	l = 28519900
 t:
 	d = l
 	goto a
 r:
-	d = 28518288
+	d = 28518304
 	goto a
 q:
-	d = 28518284
+	d = 28518300
 	goto a
 s:
-	l = 28518220
+	l = 28518236
 	goto t
 m:
 	p = 0
@@ -38293,12 +38293,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -41750,12 +41750,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -43075,12 +43075,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))
@@ -46767,12 +46767,12 @@ l:
 	}
 	goto h
 k:
-	h = 28658760
+	h = 28658888
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24]))) = h
 	*(*int32)(unsafe.Add(a, _consts[25])) = h
 	*(*int32)(unsafe.Add(a, _consts[26])) = c
-	*(*int32)(unsafe.Add(a, _consts[27])) = 28757072
-	*(*int32)(unsafe.Add(a, _consts[28])) = 28658768
+	*(*int32)(unsafe.Add(a, _consts[27])) = 28757200
+	*(*int32)(unsafe.Add(a, _consts[28])) = 28658896
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[29]))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[23]))) = 3
 	C = *(*int32)(unsafe.Add(a, uint32(c)+uint32(_consts[24])))

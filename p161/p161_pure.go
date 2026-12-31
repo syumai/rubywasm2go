@@ -5212,11 +5212,11 @@ h:
 	}
 	q = int32(*(*uint16)(unsafe.Add(a, uint32(c<<1)+uint32(_consts[8]))))
 	if q != 0 {
-		j = q + 28491179
+		j = q + 28491195
 		goto a
 	}
 o:
-	r = 28491380
+	r = 28491396
 	if c < 128 {
 		j = r
 		goto a
@@ -10917,10 +10917,10 @@ k:
 	g = O
 	goto l
 m:
-	R = 28492408
+	R = 28492424
 	S = *(*int32)(unsafe.Add(a, _consts[25]))
 	*(*int32)(unsafe.Add(a, _consts[25])) = S - g
-	T = 28492444
+	T = 28492460
 	U = *(*int32)(unsafe.Add(a, _consts[29]))
 	n = U - 1
 	*(*int32)(unsafe.Add(a, _consts[29])) = n
@@ -11563,10 +11563,10 @@ k:
 	g = O
 	goto l
 m:
-	R = 28492408
+	R = 28492424
 	S = *(*int32)(unsafe.Add(a, _consts[25]))
 	*(*int32)(unsafe.Add(a, _consts[25])) = S - g
-	T = 28492444
+	T = 28492460
 	U = *(*int32)(unsafe.Add(a, _consts[29]))
 	n = U - 1
 	*(*int32)(unsafe.Add(a, _consts[29])) = n
@@ -14225,10 +14225,10 @@ k:
 	g = O
 	goto l
 m:
-	R = 28492408
+	R = 28492424
 	S = *(*int32)(unsafe.Add(a, _consts[25]))
 	*(*int32)(unsafe.Add(a, _consts[25])) = S - g
-	T = 28492444
+	T = 28492460
 	U = *(*int32)(unsafe.Add(a, _consts[29]))
 	n = U - 1
 	*(*int32)(unsafe.Add(a, _consts[29])) = n
@@ -14387,10 +14387,10 @@ k:
 	g = O
 	goto l
 m:
-	R = 28492408
+	R = 28492424
 	S = *(*int32)(unsafe.Add(a, _consts[25]))
 	*(*int32)(unsafe.Add(a, _consts[25])) = S - g
-	T = 28492444
+	T = 28492460
 	U = *(*int32)(unsafe.Add(a, _consts[29]))
 	n = U - 1
 	*(*int32)(unsafe.Add(a, _consts[29])) = n
@@ -15013,10 +15013,10 @@ k:
 	g = O
 	goto l
 m:
-	R = 28492408
+	R = 28492424
 	S = *(*int32)(unsafe.Add(a, _consts[25]))
 	*(*int32)(unsafe.Add(a, _consts[25])) = S - g
-	T = 28492444
+	T = 28492460
 	U = *(*int32)(unsafe.Add(a, _consts[29]))
 	n = U - 1
 	*(*int32)(unsafe.Add(a, _consts[29])) = n
@@ -16495,7 +16495,7 @@ J:
 e:
 	switch c {
 	case 0:
-		g = 28518292
+		g = 28518308
 		goto a
 	default:
 	case 2:
@@ -16506,18 +16506,18 @@ e:
 	if c&1 != 0 {
 		goto M
 	}
-	E = 28519772
+	E = 28519900
 N:
 	g = E
 	goto a
 L:
-	g = 28518288
+	g = 28518304
 	goto a
 K:
-	g = 28518284
+	g = 28518300
 	goto a
 M:
-	E = 28518220
+	E = 28518236
 	goto N
 G:
 	t = 0
@@ -28484,7 +28484,7 @@ e:
 	goto o
 H:
 	e = n
-	V = 28514944
+	V = 28514960
 	goto J
 K:
 	W = *(*int32)(unsafe.Add(a, _consts[15]))
@@ -51945,7 +51945,7 @@ f:
 m:
 	m.G0 = d + 16
 	m.StepsLeft = b
-	return 28520384
+	return 28520512
 a:
 	*(*int32)(unsafe.Add(a, uint32(d))) = p
 	g = d

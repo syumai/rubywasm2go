@@ -22195,3 +22195,20 @@ func (op *wasiOpen) nonblocking() bool {
 	defer op.mu.Unlock()
 	return op.fdflags&wasiFdflagNonblock != 0
 }
+
+// NewMemChild creates an independent instance with only open files belonging
+// to mem inherited at the same guest descriptors. The caller must pause the
+// parent until the copy is complete. No service files or sockets are copied.
+func (w *WasiStubs) NewMemChild(cfg WASIConfig, mem *MemFS) *WasiStubs {
+	child := NewWASI(cfg)
+	w.mu.Lock()
+	defer w.mu.Unlock()
+	child.mu.Lock()
+	defer child.mu.Unlock()
+	for fd, op := range w.fdsLocked() {
+		if f, ok := op.f.(*memFile); ok && f.fsys == mem && child.fdsLocked()[fd] == nil {
+			child.setSlotLocked(fd, op)
+		}
+	}
+	return child
+}

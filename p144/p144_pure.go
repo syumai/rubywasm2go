@@ -4627,7 +4627,7 @@ u:
 d:
 	switch d {
 	case 0:
-		f = 28518292
+		f = 28518308
 		goto b
 	default:
 	case 2:
@@ -4638,7 +4638,7 @@ d:
 	if d&1 != 0 {
 		goto z
 	}
-	D = 28519772
+	D = 28519900
 A:
 	f = D
 	goto b
@@ -4646,13 +4646,13 @@ v:
 	m.StepsLeft = b
 	return 2
 y:
-	f = 28518288
+	f = 28518304
 	goto b
 x:
-	f = 28518284
+	f = 28518300
 	goto b
 z:
-	D = 28518220
+	D = 28518236
 	goto A
 w:
 	m.StepsLeft = b
@@ -4663,7 +4663,7 @@ m:
 	}
 	switch e - 2 {
 	case 0:
-		j = 28518284
+		j = 28518300
 		goto c
 	default:
 	case 4:
@@ -4672,7 +4672,7 @@ m:
 	if e&1 != 0 {
 		goto D
 	}
-	E = 28519772
+	E = 28519900
 E:
 	j = E
 c:
@@ -4693,10 +4693,10 @@ B:
 	j = e + 4
 	goto c
 C:
-	j = 28518288
+	j = 28518304
 	goto c
 D:
-	E = 28518220
+	E = 28518236
 	goto E
 o:
 	k = 0
@@ -6096,11 +6096,11 @@ W:
 	}
 	ak = int32(*(*uint16)(unsafe.Add(a, uint32(i<<1)+uint32(_consts[23]))))
 	if ak != 0 {
-		O = ak + 28491179
+		O = ak + 28491195
 		goto c
 	}
 ad:
-	al = 28491380
+	al = 28491396
 	if i < 128 {
 		O = al
 		goto c
@@ -14616,10 +14616,10 @@ v:
 	v = aq
 	goto w
 x:
-	at = 28492408
+	at = 28492424
 	au = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, _consts[36])) = au - v
-	av = 28492444
+	av = 28492460
 	aw = *(*int32)(unsafe.Add(a, _consts[37]))
 	F = aw - 1
 	*(*int32)(unsafe.Add(a, _consts[37])) = F
@@ -15664,10 +15664,10 @@ t:
 	q = ah
 	goto u
 v:
-	ak = 28492408
+	ak = 28492424
 	al = *(*int32)(unsafe.Add(a, _consts[36]))
 	*(*int32)(unsafe.Add(a, _consts[36])) = al - q
-	am = 28492444
+	am = 28492460
 	an = *(*int32)(unsafe.Add(a, _consts[37]))
 	w = an - 1
 	*(*int32)(unsafe.Add(a, _consts[37])) = w
@@ -16457,7 +16457,7 @@ u:
 	if ai == 0 {
 		goto v
 	}
-	f = 28492824
+	f = 28492840
 w:
 	y = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
 	if y != 177 {
@@ -21295,7 +21295,7 @@ g:
 q:
 	switch d {
 	case 0:
-		w = 28518292
+		w = 28518308
 		goto g
 	default:
 	case 2:
@@ -21306,18 +21306,18 @@ q:
 	if d&1 != 0 {
 		goto aV
 	}
-	bi = 28519772
+	bi = 28519900
 aW:
 	w = bi
 	goto g
 aU:
-	w = 28518288
+	w = 28518304
 	goto g
 aT:
-	w = 28518284
+	w = 28518300
 	goto g
 aV:
-	bi = 28518220
+	bi = 28518236
 	goto aW
 aO:
 	m.StepsLeft = b - 1
@@ -27739,7 +27739,7 @@ v:
 	if N != 0 {
 		goto W
 	}
-	O = 28513384
+	O = 28513400
 X:
 	*(*int32)(unsafe.Add(a, uint32(O))) = e
 	W = O
@@ -27757,7 +27757,7 @@ W:
 		goto Y
 	}
 	*(*int32)(unsafe.Add(a, _consts[52])) = e
-	O = 28513380
+	O = 28513396
 	goto X
 x:
 	Q = 0
@@ -36064,7 +36064,7 @@ as:
 	goto at
 au:
 	m.StepsLeft = b - 1
-	cA = Fn9522(m, 28519728, R, ak)
+	cA = Fn9522(m, 28519856, R, ak)
 	a = m.M
 	b = m.StepsLeft
 	cB = m.G1
@@ -37973,7 +37973,7 @@ a7:
 	goto a8
 a9:
 	m.StepsLeft = b - 1
-	es = Fn9522(m, 28519728, af, aH)
+	es = Fn9522(m, 28519856, af, aH)
 	a = m.M
 	b = m.StepsLeft
 	et = m.G1
@@ -38941,7 +38941,7 @@ aK:
 	goto aL
 aM:
 	m.StepsLeft = b - 1
-	dR = Fn9522(m, 28519728, S, au)
+	dR = Fn9522(m, 28519856, S, au)
 	a = m.M
 	b = m.StepsLeft
 	dS = m.G1
@@ -39925,7 +39925,7 @@ aO:
 	goto aP
 aQ:
 	m.StepsLeft = b - 1
-	dz = Fn9522(m, 28519728, Z, ax)
+	dz = Fn9522(m, 28519856, Z, ax)
 	a = m.M
 	b = m.StepsLeft
 	dA = m.G1
@@ -43771,7 +43771,7 @@ b:
 k:
 	switch e {
 	case 0:
-		p = 28518292
+		p = 28518308
 		goto b
 	default:
 	case 2:
@@ -43782,18 +43782,18 @@ k:
 	if e&1 != 0 {
 		goto ai
 	}
-	aM = 28519772
+	aM = 28519900
 aj:
 	p = aM
 	goto b
 ah:
-	p = 28518288
+	p = 28518304
 	goto b
 ag:
-	p = 28518284
+	p = 28518300
 	goto b
 ai:
-	aM = 28518220
+	aM = 28518236
 	goto aj
 ac:
 	m.StepsLeft = b - 1
