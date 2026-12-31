@@ -656,7 +656,7 @@ func AsyncifyStartUnwind(m *base.Module, l0 int32) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12788(m, l0)
+	Fn12789(m, l0)
 }
 func AsyncifyStopUnwind(m *base.Module) {
 	defer func(old bool) {
@@ -665,7 +665,7 @@ func AsyncifyStopUnwind(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12789(m)
+	Fn12790(m)
 }
 func AsyncifyStartRewind(m *base.Module, l0 int32) {
 	defer func(old bool) {
@@ -674,7 +674,7 @@ func AsyncifyStartRewind(m *base.Module, l0 int32) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12790(m, l0)
+	Fn12791(m, l0)
 }
 func AsyncifyStopRewind(m *base.Module) {
 	defer func(old bool) {
@@ -683,7 +683,7 @@ func AsyncifyStopRewind(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn12791(m)
+	Fn12792(m)
 }
 func AsyncifyGetState(m *base.Module) int32 {
 	defer func(old bool) {
@@ -692,7 +692,7 @@ func AsyncifyGetState(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn12792(m)
+	return Fn12793(m)
 }
 func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
