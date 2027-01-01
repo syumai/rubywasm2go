@@ -5,7 +5,7 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn36 github.com/syumai/rubywasm2go/p171.Fn36
+//go:linkname Fn36 github.com/syumai/rubywasm2go/p153.Fn36
 func Fn36(*base.Module)
 
 //go:linkname Fn37 github.com/syumai/rubywasm2go/p172.Fn37
@@ -29,13 +29,13 @@ func Fn46(*base.Module, int32, int32) int64
 //go:linkname Fn48 github.com/syumai/rubywasm2go/p172.Fn48
 func Fn48(*base.Module) int32
 
-//go:linkname Fn49 github.com/syumai/rubywasm2go/p36.Fn49
+//go:linkname Fn49 github.com/syumai/rubywasm2go/p42.Fn49
 func Fn49(*base.Module)
 
 //go:linkname Fn12795 github.com/syumai/rubywasm2go/p172.Fn12795
 func Fn12795(*base.Module, int32)
 
-//go:linkname Fn12796 github.com/syumai/rubywasm2go/p158.Fn12796
+//go:linkname Fn12796 github.com/syumai/rubywasm2go/p172.Fn12796
 func Fn12796(*base.Module)
 
 //go:linkname Fn12797 github.com/syumai/rubywasm2go/p172.Fn12797
@@ -278,6 +278,9 @@ func InitElemSeg_172_2(m *base.Module)
 //go:linkname InitElemSeg_18_0 github.com/syumai/rubywasm2go/p18.InitElemSeg_18_0
 func InitElemSeg_18_0(m *base.Module)
 
+//go:linkname InitElemSeg_19_0 github.com/syumai/rubywasm2go/p19.InitElemSeg_19_0
+func InitElemSeg_19_0(m *base.Module)
+
 //go:linkname InitElemSeg_20_0 github.com/syumai/rubywasm2go/p20.InitElemSeg_20_0
 func InitElemSeg_20_0(m *base.Module)
 
@@ -308,14 +311,14 @@ func InitElemSeg_31_0(m *base.Module)
 //go:linkname InitElemSeg_32_0 github.com/syumai/rubywasm2go/p32.InitElemSeg_32_0
 func InitElemSeg_32_0(m *base.Module)
 
-//go:linkname InitElemSeg_33_0 github.com/syumai/rubywasm2go/p33.InitElemSeg_33_0
-func InitElemSeg_33_0(m *base.Module)
-
 //go:linkname InitElemSeg_34_0 github.com/syumai/rubywasm2go/p34.InitElemSeg_34_0
 func InitElemSeg_34_0(m *base.Module)
 
 //go:linkname InitElemSeg_35_0 github.com/syumai/rubywasm2go/p35.InitElemSeg_35_0
 func InitElemSeg_35_0(m *base.Module)
+
+//go:linkname InitElemSeg_36_0 github.com/syumai/rubywasm2go/p36.InitElemSeg_36_0
+func InitElemSeg_36_0(m *base.Module)
 
 //go:linkname InitElemSeg_38_0 github.com/syumai/rubywasm2go/p38.InitElemSeg_38_0
 func InitElemSeg_38_0(m *base.Module)

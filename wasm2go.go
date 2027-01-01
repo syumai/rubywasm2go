@@ -45,6 +45,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_7_0(m)
 	InitElemSeg_12_0(m)
 	InitElemSeg_18_0(m)
+	InitElemSeg_19_0(m)
 	InitElemSeg_20_0(m)
 	InitElemSeg_23_0(m)
 	InitElemSeg_24_0(m)
@@ -55,9 +56,9 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_30_0(m)
 	InitElemSeg_31_0(m)
 	InitElemSeg_32_0(m)
-	InitElemSeg_33_0(m)
 	InitElemSeg_34_0(m)
 	InitElemSeg_35_0(m)
+	InitElemSeg_36_0(m)
 	InitElemSeg_38_0(m)
 	InitElemSeg_39_0(m)
 	InitElemSeg_40_0(m)
@@ -195,7 +196,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_172_0(m)
 	InitElemSeg_172_1(m)
 	InitElemSeg_172_2(m)
-	m.DataEnd = 28487428
+	m.DataEnd = 28487460
 	initData_0(m)
 	return m
 }
@@ -248,6 +249,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	InitElemSeg_7_0(m)
 	InitElemSeg_12_0(m)
 	InitElemSeg_18_0(m)
+	InitElemSeg_19_0(m)
 	InitElemSeg_20_0(m)
 	InitElemSeg_23_0(m)
 	InitElemSeg_24_0(m)
@@ -258,9 +260,9 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	InitElemSeg_30_0(m)
 	InitElemSeg_31_0(m)
 	InitElemSeg_32_0(m)
-	InitElemSeg_33_0(m)
 	InitElemSeg_34_0(m)
 	InitElemSeg_35_0(m)
+	InitElemSeg_36_0(m)
 	InitElemSeg_38_0(m)
 	InitElemSeg_39_0(m)
 	InitElemSeg_40_0(m)
@@ -398,7 +400,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	InitElemSeg_172_0(m)
 	InitElemSeg_172_1(m)
 	InitElemSeg_172_2(m)
-	m.DataEnd = 28487428
+	m.DataEnd = 28487460
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, memory []byte, memSize uint64, globals []uint64) *base.Module {
@@ -430,6 +432,7 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_7_0(m)
 	InitElemSeg_12_0(m)
 	InitElemSeg_18_0(m)
+	InitElemSeg_19_0(m)
 	InitElemSeg_20_0(m)
 	InitElemSeg_23_0(m)
 	InitElemSeg_24_0(m)
@@ -440,9 +443,9 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_30_0(m)
 	InitElemSeg_31_0(m)
 	InitElemSeg_32_0(m)
-	InitElemSeg_33_0(m)
 	InitElemSeg_34_0(m)
 	InitElemSeg_35_0(m)
+	InitElemSeg_36_0(m)
 	InitElemSeg_38_0(m)
 	InitElemSeg_39_0(m)
 	InitElemSeg_40_0(m)
@@ -580,13 +583,13 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_172_0(m)
 	InitElemSeg_172_1(m)
 	InitElemSeg_172_2(m)
-	m.DataEnd = 28487428
+	m.DataEnd = 28487460
 	base.RestoreGlobals(m, globals)
 	return m
 }
 func initData_0(m *base.Module) {
-	copy(m.Memory[25165824:], wasm2goData_data_bin[0:434197])
-	copy(m.Memory[25601568:], wasm2goData_data_bin[434197:3320057])
+	copy(m.Memory[25165824:], wasm2goData_data_bin[0:434229])
+	copy(m.Memory[25601600:], wasm2goData_data_bin[434229:3320089])
 }
 
 // InstallDataSegments copies the module's active data segments into

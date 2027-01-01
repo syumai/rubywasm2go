@@ -6937,7 +6937,7 @@ eB:
 	goto eC
 eD:
 	m.StepsLeft = b - 1
-	Fn2362(m, d, 25360992, rt)
+	Fn2362(m, d, 25361032, rt)
 	a = m.M
 	b = m.StepsLeft
 	aiG = m.G1
@@ -32951,7 +32951,7 @@ u6:
 	}
 	base.MemoryFill(m, SA, int32(255), aUg)
 co:
-	*(*int32)(unsafe.Add(a, uint32(Sz+8))) = 27871609
+	*(*int32)(unsafe.Add(a, uint32(Sz+8))) = 27871641
 	*(*int64)(unsafe.Add(a, uint32(Sz))) = 1
 	*(*int32)(unsafe.Add(a, uint32(c1)+120)) = aco
 	by6 = *(*int32)(unsafe.Add(a, uint32(c1)+112))

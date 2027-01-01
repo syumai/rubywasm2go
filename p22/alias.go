@@ -14,7 +14,7 @@ func Fn620(*base.Module, int32, int32, int32, int32) int32
 //go:linkname Fn4236 github.com/syumai/rubywasm2go/p132.Fn4236
 func Fn4236(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn4422 github.com/syumai/rubywasm2go/p79.Fn4422
+//go:linkname Fn4422 github.com/syumai/rubywasm2go/p154.Fn4422
 func Fn4422(*base.Module, int32, int32, int32)
 
 //go:linkname Fn4433 github.com/syumai/rubywasm2go/p126.Fn4433
@@ -68,7 +68,7 @@ func Fn5243(*base.Module, int32)
 //go:linkname Fn5273 github.com/syumai/rubywasm2go/p171.Fn5273
 func Fn5273(*base.Module, int32)
 
-//go:linkname Fn5318 github.com/syumai/rubywasm2go/p159.Fn5318
+//go:linkname Fn5318 github.com/syumai/rubywasm2go/p172.Fn5318
 func Fn5318(*base.Module) int32
 
 //go:linkname Fn5506 github.com/syumai/rubywasm2go/p31.Fn5506
@@ -101,7 +101,7 @@ func Fn7656(*base.Module, int32) int32
 //go:linkname Fn7675 github.com/syumai/rubywasm2go/p125.Fn7675
 func Fn7675(*base.Module, int32, int32) int32
 
-//go:linkname Fn7679 github.com/syumai/rubywasm2go/p169.Fn7679
+//go:linkname Fn7679 github.com/syumai/rubywasm2go/p160.Fn7679
 func Fn7679(*base.Module, int32) int32
 
 //go:linkname Fn7689 github.com/syumai/rubywasm2go/p149.Fn7689
@@ -170,7 +170,7 @@ func Fn10658(*base.Module, int32) int32
 //go:linkname Fn10659 github.com/syumai/rubywasm2go/p168.Fn10659
 func Fn10659(*base.Module, int32)
 
-//go:linkname Fn10665 github.com/syumai/rubywasm2go/p132.Fn10665
+//go:linkname Fn10665 github.com/syumai/rubywasm2go/p133.Fn10665
 func Fn10665(*base.Module, int32, int32, int32) int32
 
 //go:linkname Fn10680 github.com/syumai/rubywasm2go/p143.Fn10680
@@ -191,7 +191,7 @@ func Fn10739(*base.Module, int32)
 //go:linkname Fn10743 github.com/syumai/rubywasm2go/p125.Fn10743
 func Fn10743(*base.Module, int32, int32, int32) int32
 
-//go:linkname Fn10817 github.com/syumai/rubywasm2go/p121.Fn10817
+//go:linkname Fn10817 github.com/syumai/rubywasm2go/p143.Fn10817
 func Fn10817(*base.Module, int32, int32, int32)
 
 //go:linkname Fn10873 github.com/syumai/rubywasm2go/p149.Fn10873
