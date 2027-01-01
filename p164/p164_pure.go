@@ -9806,54 +9806,6 @@ func Fn1715(m *base.Module, l0 int64) int64 {
 	m.StepsLeft = b
 	return d
 }
-func Fn1721(m *base.Module, l0 int64) int64 {
-	e := m.StepsLeft
-	c := m.M
-	var b, k, l, f, g, d, h, a, n, o, i, j int64
-	if guarded && uint64(l0) >= 1073741824 || !guarded && uint64(l0)|(m.MemSize.Load()-uint64(l0+72)) >= 1<<48 {
-		panic(oob{})
-	}
-	b = *(*int64)(unsafe.Add(c, uint64(l0)+64))
-	if guarded && uint64(b) >= 1073741824 || !guarded && uint64(b)|(m.MemSize.Load()-uint64(b+16)) >= 1<<48 {
-		panic(oob{})
-	}
-	k = *(*int64)(unsafe.Add(c, uint64(b)+8))
-	l = *(*int64)(unsafe.Add(c, uint64(l0)))
-	f = k - l
-	g = l0 + 16
-	if g != b {
-		d = b
-		h = f
-		for {
-			e--
-			if e < 0 {
-				e = base.StepsOut(m, e)
-			}
-			if guarded && uint64(d) >= 1073741824 || !guarded && uint64(d)|(m.MemSize.Load()-uint64(d+32)) >= 1<<48 {
-				panic(oob{})
-			}
-			a = *(*int64)(unsafe.Add(c, uint64(d)+24))
-			if guarded && uint64(a) >= 1073741824 || !guarded && uint64(a)|(m.MemSize.Load()-uint64(a+16)) >= 1<<48 {
-				panic(oob{})
-			}
-			n = *(*int64)(unsafe.Add(c, uint64(a)+8))
-			o = *(*int64)(unsafe.Add(c, uint64(a)))
-			i = n - o + h
-			if g != a {
-				d = a
-				h = i
-				continue
-			}
-			break
-			break
-		}
-		j = i
-	} else {
-		j = f
-	}
-	m.StepsLeft = e
-	return j
-}
 func Fn1753(m *base.Module, l0 int64) int64 {
 	b := m.M
 	var a int64
@@ -20299,6 +20251,48 @@ func Fn7003(m *base.Module, l0 int64) {
 }
 func Fn7013(m *base.Module, l0 int64) int64 {
 	return l0 + 40
+}
+func Fn7065(m *base.Module, l0 int64) {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	c := m.M
+	var a, d, e, f int64
+	a = 8
+	if guarded && uint64(l0+a) >= 1073741824 || !guarded && uint64(l0+a)|(m.MemSize.Load()-uint64(l0+a+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	d = *(*int64)(unsafe.Add(c, uint64(l0+a)))
+	if guarded && uint64(l0) >= 1073741824 || !guarded && uint64(l0)|(m.MemSize.Load()-uint64(l0+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	e = *(*int64)(unsafe.Add(c, uint64(l0)))
+	if guarded && uint64(d) >= 1073741824 || !guarded && uint64(d)|(m.MemSize.Load()-uint64(d+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*int64)(unsafe.Add(c, uint64(d))) = e
+	if guarded && uint64(e+a) >= 1073741824 || !guarded && uint64(e+a)|(m.MemSize.Load()-uint64(e+a+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	*(*int64)(unsafe.Add(c, uint64(e+a))) = d
+	if !guarded && uint64(l0+96)|(m.MemSize.Load()-uint64(l0+96+8)) >= 1<<48 {
+		panic(oob{})
+	}
+	f = *(*int64)(unsafe.Add(c, uint64(l0+96)))
+	if f != 0 {
+		m.StepsLeft = b - 1
+		Fn10237(m, f)
+		c = m.M
+		b = m.StepsLeft
+	} else {
+	}
+	m.StepsLeft = b - 1
+	Fn10237(m, l0)
+	c = m.M
+	b = m.StepsLeft
+	m.StepsLeft = b
+	return
 }
 func Fn7079(m *base.Module, l0 int64, l1 int64) int64 {
 	c := m.M

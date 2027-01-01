@@ -407,7 +407,7 @@ func Fn7992(*base.Module, int64, int64, int64) int64
 //go:linkname Fn7993 github.com/syumai/rubywasm2go/p81.Fn7993
 func Fn7993(*base.Module, int64, int64, int64) int64
 
-//go:linkname Fn8001 github.com/syumai/rubywasm2go/p59.Fn8001
+//go:linkname Fn8001 github.com/syumai/rubywasm2go/p99.Fn8001
 func Fn8001(*base.Module, int64, int64, int64, int32, int32) int64
 
 //go:linkname Fn8003 github.com/syumai/rubywasm2go/p112.Fn8003

@@ -1,6 +1,6 @@
 # rubywasm2go
 
-This experimental branch uses [Memory64 CRuby](https://github.com/syumai/ruby-wasm/tree/2ce9075/experimental/wasm64) and the matching [go-ruby bridge](https://github.com/syumai/go-ruby/tree/wasm64-wasi). Its pointer ABI differs from the main branch. Include the additional [runtime notices](licenses/wasm64/).
+This experimental branch uses [Memory64 CRuby](https://github.com/syumai/ruby-wasm/tree/c3f73ba/experimental/wasm64) and the matching [go-ruby bridge](https://github.com/syumai/go-ruby/tree/wasm64-wasi). Its pointer ABI differs from the main branch. Include the additional [runtime notices](licenses/wasm64/).
 
 [CRuby 4.1.0](https://github.com/ruby/ruby) compiled to WASI by
 [ruby-wasm](https://github.com/syumai/ruby-wasm) and translated into Go
