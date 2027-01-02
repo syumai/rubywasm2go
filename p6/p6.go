@@ -4,7 +4,7 @@ import (
 	base "github.com/syumai/rubywasm2go/base"
 )
 
-var _consts = [2]uint64{28522752, 28522744}
+var _consts = [2]uint64{53688656, 53688648}
 
 const guarded = base.GuardedLinearMemory
 

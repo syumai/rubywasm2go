@@ -3,7 +3,7 @@ package base
 // The bounds of the linear memory's reservation (see linearmem_guard.go).
 const (
 	// linearMemoryLimit is the most bytes the linear memory may grow to.
-	linearMemoryLimit uint64 = 1073741824
+	linearMemoryLimit uint64 = 3221225472
 	// linearMemoryGuard is how far the reservation runs past the limit.
 	linearMemoryGuard uint64 = 4295032832
 	// linearMemoryInstanceLimit reports whether each instance's memory has a
